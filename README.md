@@ -1,6 +1,11 @@
-# Complex-Estimation-Lean v1.0.0
+# Complex-Estimation-Lean v1.0.1
 
-Local publication candidate only. The author has confirmed that the Lean formalization of Theorem 4.1 is consistent with the corresponding theorem in the manuscript. Publication has not been authorized or performed.
+This repository hosts the public v1.0.1 release of the
+Lean formalization of Theorem 4.1.
+
+The author has confirmed that the Lean formalization
+of Theorem 4.1 is consistent with the corresponding
+theorem in the manuscript.
 
 ## Formalized scope
 
@@ -41,16 +46,20 @@ The Windows clean-checkout run used a targeted official cache request for the 27
 
 ## Verification evidence and trust boundary
 
-The validation input was the frozen PreRelease-v1 ZIP with SHA-256 `e9ea965e3ac8f5d8416072e706b62c499cab68b70b6a864bea1e1a26de3a8a4b`. This candidate has a different archive hash recorded in its external `.sha256` file. All 52 project modules, the downstream consumer and all shipped build configuration files are byte-identical to that input; see `verification/BUILD_IDENTITY.tsv`. No full rebuild was repeated for this documentation/licensing packaging step.
+The validation input was the frozen PreRelease-v1 ZIP with SHA-256 `e9ea965e3ac8f5d8416072e706b62c499cab68b70b6a864bea1e1a26de3a8a4b`. The v1.0.1 source archive hash is recorded in its external `.sha256` file. All 52 project modules, the downstream consumer and all shipped build configuration files are byte-identical to that input; see `verification/BUILD_IDENTITY.tsv`. No full rebuild was repeated for this documentation/licensing packaging step.
 
 Historical R22/R28/R34/R40/R44 records describe earlier layouts and selected project-source rebuilds/kernel replay over pinned external artifacts. The new Windows fresh-checkout records validate the reorganized frozen package with the official upstream cache and compilation of project and consumer sources. A separate consumer process is not a separate human verifier.
 
 The final theorem's observed axiom set is exactly `propext`, `Classical.choice`, `Quot.sound`; no `sorryAx` or additional axiom was reported. See `verification/AXIOM_AUDIT.md`, the five records under `verification/clean-checkout/`, `verification/VERIFICATION_REPORT.md`, and `verification/REDACTION_REPORT.md`. Sanitized historical hashes still identify their original raw files, not rewritten public copies. Some historical links refer to omitted original archives/drivers and are not runnable from this package.
 
+## Release history
+
+v1.0.1 is a documentation, citation and publication-status-only patch to v1.0.0. All 52 Lean source modules, downstream source files and build configuration files are unchanged.
+
 ## Citation, attribution and license
 
-Software author and maintainer: Jianchao Zhang. Preferred academic citation: Jianchao Zhang and Masahito Hayashi, *Complex Estimation and Low-Dimensional Exactness of the Nagaoka Bound*. `CITATION.cff` separates software and paper authors. No DOI, ORCID, publication status or release date is asserted. The proposed canonical repository URL is `https://github.com/ZHANGJianchao97/Complex-Estimation-Lean`, using the GitHub username confirmed by the author. Repository existence and publication are not asserted.
+Software author and maintainer: Jianchao Zhang. Preferred academic citation: Jianchao Zhang and Masahito Hayashi, *Complex Estimation and Low-Dimensional Exactness of the Nagaoka Bound*. `CITATION.cff` separates software and paper authors. No DOI, ORCID or paper publication details are asserted. The public canonical repository is `https://github.com/ZHANGJianchao97/Complex-Estimation-Lean`.
 
 The author approved Apache-2.0 for the software. `LICENSE` is the verbatim official Apache License 2.0. Existing third-party ownership and attribution remain intact, including Physical Superintelligence PBC's notice in `NormalSpectrum.lean`; see `NOTICE`, `third-party/oqp/` and `verification/LICENSE_PROVENANCE.md`. Dependencies and papers retain their own rights. No license is granted here to the private manuscript, original research archives, or material outside the software author's authority. No blanket sole-ownership claim is made.
 
-The package contains source, build configuration, documentation and selected sanitized evidence; no original research archives, raw manuscript, dependency caches, compiled objects, `.git` or unrelated work. Before publication, resolve any outstanding attribution/rights questions identified in the license audit and obtain explicit publication authorization.
+The package contains source, build configuration, documentation and selected sanitized evidence; no original research archives, raw manuscript, dependency caches, compiled objects, `.git` or unrelated work.

@@ -1,8 +1,8 @@
-# Verification evidence for the local v1.0.0 candidate
+# Verification evidence for public v1.0.1
 
-Packaging revision: supersedes pending-build wording in the pre-release report.
+v1.0.0 is the initial public release. v1.0.1 changes documentation and publication metadata only. All 58 build-relevant files are byte-identical to the previously tested v1.0.0 release; no new Lean build was performed.
 
-The frozen validation input SHA-256 is `e9ea965e3ac8f5d8416072e706b62c499cab68b70b6a864bea1e1a26de3a8a4b`. It was checked before extraction and again after packaging. New candidate archive identity is reported separately in the external checksum file.
+The frozen validation input SHA-256 is `e9ea965e3ac8f5d8416072e706b62c499cab68b70b6a864bea1e1a26de3a8a4b`. It was checked before extraction and again after packaging. The v1.0.1 source archive identity is reported separately in its external checksum file.
 
 ## Historical verification
 
@@ -14,8 +14,8 @@ The five actual evidence records under `clean-checkout/` record successful final
 
 ## Final packaging checks
 
-`BUILD_IDENTITY.tsv` compares every shipped build-relevant file against the frozen input. All are byte-identical, so no full rebuild was repeated. `SOURCE_HASHES.sha256` lists current public files except itself, using package-root relative paths. `PROVENANCE_LICENSE_CHECK.json` verifies every source provenance row against the actual original local archive member. `REDACTION_REPORT.md`, `REDACTIONS.json`, and `PUBLIC_EVIDENCE_AUDIT.json` document public-copy changes and content review. Raw evidence is preserved separately in a private local archive, excluded from the candidate.
+`BUILD_IDENTITY.tsv` compares every shipped build-relevant file against the frozen input. All are byte-identical, so no full rebuild was repeated. `SOURCE_HASHES.sha256` lists current public files except itself, using package-root relative paths. `PROVENANCE_LICENSE_CHECK.json` verifies every source provenance row against the actual original local archive member. `REDACTION_REPORT.md`, `REDACTIONS.json`, and `PUBLIC_EVIDENCE_AUDIT.json` document public-copy changes and content review. Raw evidence is preserved separately in a private local archive, excluded from the public releases.
 
 The author has confirmed that the Lean formalization of Theorem 4.1 is consistent with the corresponding theorem in the manuscript.
 
-The proposed canonical repository URL is https://github.com/ZHANGJianchao97/Complex-Estimation-Lean. Repository existence is not asserted. Publication requires resolution of any outstanding rights/privacy questions and explicit publication authorization. No publication or GitHub operation was performed.
+The public canonical repository is https://github.com/ZHANGJianchao97/Complex-Estimation-Lean. The successful v1.0.0 clean-checkout and downstream verification results remain applicable to the unchanged build-relevant files in v1.0.1.
