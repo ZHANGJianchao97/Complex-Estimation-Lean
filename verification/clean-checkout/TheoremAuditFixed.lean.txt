@@ -1,0 +1,29 @@
+import ComplexEstimation.Theorem41
+
+#check CETheorem.theorem_4_1
+#print CETheorem.theorem_4_1
+#print axioms CETheorem.theorem_4_1
+
+set_option autoImplicit false
+noncomputable section
+universe u v
+open Matrix ComplexEstimation CEWeighted CEGeneral CEApprox CEProjection Filter Topology Set
+open scoped Matrix ComplexOrder MatrixOrder Matrix.Norms.L2Operator
+variable {n : Type*} [Fintype n] [DecidableEq n]
+
+theorem frozen_signature_check {κ : Type*} [Fintype κ] (P : κ → CEGeneral.Op n)
+    (hH : ∀ s, (P s).IsHermitian) (hP : ∀ s, P s * P s = P s)
+    (horth : ∀ s t, s ≠ t → P s * P t = 0) (hsum : ∑ s, P s = 1)
+    (hsmall : ∀ s, (P s).rank ≤ 3)
+    {Θ : Set Label} (hopen : IsOpen Θ) (h0 : 0 ∈ Θ)
+    {state : Label → CEGeneral.Op n} {der : Label →L[ℝ] CEGeneral.Op n}
+    (hd : HasFDerivWithinAt state der Θ 0) (hp : ∀ x ∈ Θ, (state x).PosSemidef)
+    (ht : ∀ x ∈ Θ, (state x).trace = 1)
+    (hcρ : ∀ s, Commute (P s) (state 0)) (hcD : ∀ s b, Commute (P s) (der (Pi.single b 1)))
+    (hfeas : (weightedGeneralValues.{v} 1 (hp 0 h0) (fun b => der (Pi.single b 1))).Nonempty) :
+    ∀ W : Weight, W.PosDef →
+      sInf (weightedGeneralValues.{u} W (hp 0 h0) (fun b => der (Pi.single b 1))) =
+        sInf (weightedNagaokaValues W (state 0) (fun b => der (Pi.single b 1))) := by
+  exact @CETheorem.theorem_4_1 n _ _ κ _ P hH hP horth hsum hsmall Θ hopen h0 state der hd hp ht hcρ hcD hfeas
+
+#check frozen_signature_check

@@ -1,0 +1,239 @@
+CEApprox.Cells.{u_3} (Ω : Type u_3) [MeasurableSpace Ω] : Type u_3
+'CEApprox.Cells' does not depend on any axioms
+CEApprox.Cells.cell.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (P : Cells Ω) (k : Fin P.count) : Set Ω
+'CEApprox.Cells.cell' does not depend on any axioms
+CEApprox.Cells.effects.{u_1, u_2} {Ω : Type u_1} {n : Type u_2} [MeasurableSpace Ω] [Fintype n] [DecidableEq n]
+  (P : Cells Ω) (M : POVM Ω n) (k : Fin P.count) : Matrix n n ℂ
+'CEApprox.Cells.effects' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.Cells.measurable.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (P : Cells Ω) (k : Fin P.count) :
+  MeasurableSet (P.cell k)
+'CEApprox.Cells.measurable' does not depend on any axioms
+CEApprox.Cells.positive.{u_1, u_2} {Ω : Type u_1} {n : Type u_2} [MeasurableSpace Ω] [Fintype n] [DecidableEq n]
+  (P : Cells Ω) (M : POVM Ω n) (k : Fin P.count) : (P.effects M k).PosSemidef
+'CEApprox.Cells.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.Cells.normalized.{u_1, u_2} {Ω : Type u_1} {n : Type u_2} [MeasurableSpace Ω] [Fintype n] [DecidableEq n]
+  (P : Cells Ω) (M : POVM Ω n) : ∑ k, P.effects M k = 1
+'CEApprox.Cells.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.pair_cells.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (f : Fin 2 → SimpleFunc Ω ℝ) :
+  ∃ P z, ∀ (x : Ω) (j : Fin 2), z (P.code x) j = (f j) x
+'CEApprox.pair_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.Cells.integral_label_mul.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (P : Cells Ω) (c : Fin P.count → ℝ)
+  {μ : Measure Ω} {w : Ω → ℝ} (hw : Integrable w μ) :
+  ∫ (x : Ω), c (P.code x) * w x ∂μ = ∑ k, c k * ∫ (x : Ω) in P.cell k, w x ∂μ
+'CEApprox.Cells.integral_label_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.Cells.integral_label.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (P : Cells Ω) (c : Fin P.count → ℝ)
+  (μ : Measure Ω) [IsFiniteMeasure μ] : ∫ (x : Ω), c (P.code x) ∂μ = ∑ k, c k * μ.real (P.cell k)
+'CEApprox.Cells.integral_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.trace_coordinate.{u_2} {n : Type u_2} [Fintype n] [DecidableEq n] {r : ℕ} (z : Fin r → Label)
+  (M : Fin r → CEGeneral.Op n) (T : CEGeneral.Op n) (j : Fin 2) :
+  realTrace (T * coordinateMoment z M j) = ∑ k, z k j * realTrace (T * M k)
+'CEApprox.trace_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.Cells.mean_eq.{u_1, u_2} {Ω : Type u_1} {n : Type u_2} [MeasurableSpace Ω] [Fintype n] [DecidableEq n]
+  (P : Cells Ω) (M : POVM Ω n) {ρ : CEGeneral.Op n} (hρ : PosSemidef ρ) (z : Fin P.count → Label) (j : Fin 2) :
+  realTrace (ρ * coordinateMoment z (P.effects M) j) = ∫ (x : Ω), z (P.code x) j ∂M.law hρ
+'CEApprox.Cells.mean_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.Cells.response_eq.{u_1, u_2} {Ω : Type u_1} {n : Type u_2} [MeasurableSpace Ω] [Fintype n] [DecidableEq n]
+  (P : Cells Ω) (M : POVM Ω n) {μ : Measure Ω} (D : CEGeneral.Op n) {h : Ω → ℝ} (hi : Integrable h μ)
+  (hd : μ.withDensityᵥ h = M.scalar D) (z : Fin P.count → Label) (j : Fin 2) :
+  realTrace (D * coordinateMoment z (P.effects M) j) = ∫ (x : Ω), z (P.code x) j * h x ∂μ
+'CEApprox.Cells.response_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.Cells.risk_eq.{u_1, u_2} {Ω : Type u_1} {n : Type u_2} [MeasurableSpace Ω] [Fintype n] [DecidableEq n]
+  (P : Cells Ω) (M : POVM Ω n) {ρ : CEGeneral.Op n} (hρ : PosSemidef ρ) (W : Weight) (z : Fin P.count → Label) :
+  finiteRisk W ρ z (P.effects M) = ∫ (x : Ω), quadratic W (z (P.code x)) ∂M.law hρ
+'CEApprox.Cells.risk_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.Cells.null_tangent.{u_1, u_2} {Ω : Type u_1} {n : Type u_2} [MeasurableSpace Ω] [Fintype n] [DecidableEq n]
+  (P : Cells Ω) (M : POVM Ω n) {μ : Measure Ω} {D : CEGeneral.Op n} (hac : M.scalar D ≪ᵥ μ.toENNRealVectorMeasure)
+  {k : Fin P.count} (hk : μ (P.cell k) = 0) : realTrace (D * P.effects M k) = 0
+'CEApprox.Cells.null_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.moments.{u_2} {n : Type u_2} [Fintype n] {r : ℕ} (T : CEGeneral.Op n) (z : Fin r → Label)
+  (E : Fin r → CEGeneral.Op n) : Label
+'CEApprox.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.responseMatrix.{u_2} {n : Type u_2} [Fintype n] {r : ℕ} (D : Fin 2 → CEGeneral.Op n) (z : Fin r → Label)
+  (E : Fin r → CEGeneral.Op n) : Weight
+'CEApprox.responseMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.corrected {r : ℕ} (R : Weight) (m : Label) (z : Fin r → Label) : Fin r → Label
+'CEApprox.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.centered_moment.{u_2} {n : Type u_2} [Fintype n] [DecidableEq n] {r : ℕ} (T : CEGeneral.Op n)
+  (z : Fin r → Label) (E : Fin r → CEGeneral.Op n) (hs : ∑ k, E k = 1) (m : Label) (j : Fin 2) :
+  moments T (fun k => z k - m) E j = moments T z E j - m j * realTrace T
+'CEApprox.centered_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.mix_moment.{u_2} {n : Type u_2} [Fintype n] [DecidableEq n] {r : ℕ} (T : CEGeneral.Op n) (A : Weight)
+  (z : Fin r → Label) (E : Fin r → CEGeneral.Op n) (j : Fin 2) :
+  moments T (fun k => mix A (z k)) E j = mix A (moments T z E) j
+'CEApprox.mix_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.corrected_affine.{u_2} {n : Type u_2} [Fintype n] [DecidableEq n] {r : ℕ} {ρ : CEGeneral.Op n}
+  {D : Fin 2 → CEGeneral.Op n} (hρ : realTrace ρ = 1) (hD : ∀ (b : Fin 2), realTrace (D b) = 0) (z : Fin r → Label)
+  (E : Fin r → CEGeneral.Op n) (hs : ∑ k, E k = 1) (hi : det (responseMatrix D z E) ≠ 0) :
+  affine ρ D (coordinateMoment (corrected (responseMatrix D z E) (moments ρ z E) z) E)
+'CEApprox.corrected_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.inverse_limits {R : ℕ → Weight} (hR : Tendsto R atTop (𝓝 1)) :
+  (∀ᶠ (k : ℕ) in atTop, det (R k) ≠ 0) ∧ Tendsto (fun k => (R k)⁻¹) atTop (𝓝 1)
+'CEApprox.inverse_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.Approximation.correct.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} [IsFiniteMeasure μ]
+  {f : Ω → Label} {hf : ∀ (j : Fin 2), MemLp (fun x => f x j) 2 μ} (A : Approximation f hf) {m : ℕ → Label}
+  {R : ℕ → Weight} (hm : Tendsto m atTop (𝓝 0)) (hR : Tendsto R atTop (𝓝 1)) :
+  ∃ B,
+    B.partition = A.partition ∧
+      ∀ (k : ℕ) (x : Ω),
+        B.labels k ((B.partition k).code x) = corrected (R k) (m k) (A.labels k) ((A.partition k).code x)
+'CEApprox.Approximation.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.trace_derivative.{u_2} {n : Type u_2} [Fintype n] [DecidableEq n] {state : Label → CEGeneral.Op n}
+  {der : Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivAt state der 0) (ht : ∀ᶠ (x : Label) in 𝓝 0, trace (state x) = 1)
+  (v : Label) : realTrace (der v) = 0
+'CEApprox.trace_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.total_masses.{u_1, u_2} {Ω : Type u_1} {n : Type u_2} [MeasurableSpace Ω] [Fintype n] [DecidableEq n]
+  (M : POVM Ω n) {state : Label → CEGeneral.Op n} {der : Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivAt state der 0)
+  (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x)) (ht : ∀ᶠ (x : Label) in 𝓝 0, trace (state x) = 1) :
+  (M.law ⋯).real univ = 1 ∧ ∀ (b : Fin 2), ↑(M.scalar (der (Pi.single b 1))) univ = 0
+'CEApprox.total_masses' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.GeneralLU.{u_1, u_2} {Ω : Type u_1} {n : Type u_2} [MeasurableSpace Ω] [Fintype n] [DecidableEq n]
+  (M : POVM Ω n) {ρ : CEGeneral.Op n} (hρ : PosSemidef ρ) (D : Fin 2 → CEGeneral.Op n) (W : Weight) (f : Ω → Label) :
+  Prop
+'CEApprox.GeneralLU' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.finite_limits.{u_1, u_2} {Ω : Type u_1} {n : Type u_2} [MeasurableSpace Ω] [Fintype n] [DecidableEq n]
+  (M : POVM Ω n) {state : Label → CEGeneral.Op n} {der : Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivAt state der 0)
+  (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x)) {W : Weight} {f : Ω → Label}
+  (lu : GeneralLU M ⋯ (fun b => der (Pi.single b 1)) W f) {hf : ∀ (j : Fin 2), MemLp (fun x => f x j) 2 (M.law ⋯)}
+  (A : Approximation f hf) :
+  Tendsto (fun k => moments (state 0) (A.labels k) ((A.partition k).effects M)) atTop (𝓝 0) ∧
+    Tendsto (fun k => responseMatrix (fun b => der (Pi.single b 1)) (A.labels k) ((A.partition k).effects M)) atTop
+      (𝓝 1)
+'CEApprox.finite_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.finite_approximation.{u_1, u_2} {Ω : Type u_1} {n : Type u_2} [MeasurableSpace Ω] [Fintype n] [DecidableEq n]
+  (M : POVM Ω n) {state : Label → CEGeneral.Op n} {der : Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivAt state der 0)
+  (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x)) (ht : ∀ᶠ (x : Label) in 𝓝 0, trace (state x) = 1) {W : Weight}
+  (hW : PosDef W) (f : Ω → Label) (lu : GeneralLU M ⋯ (fun b => der (Pi.single b 1)) W f) :
+  ∃ P g,
+    (∀ᶠ (k : ℕ) in atTop, affine (state 0) (fun b => der (Pi.single b 1)) (coordinateMoment (g k) ((P k).effects M))) ∧
+      Tendsto (fun k => finiteRisk W (state 0) (g k) ((P k).effects M)) atTop
+        (𝓝 (∫ (x : Ω), quadratic W (f x) ∂M.law ⋯))
+'CEApprox.finite_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.risk_mem_closure_finite.{u_1, u_2} {Ω : Type u_1} {n : Type u_2} [MeasurableSpace Ω] [Fintype n]
+  [DecidableEq n] (M : POVM Ω n) {state : Label → CEGeneral.Op n} {der : Label →L[ℝ] CEGeneral.Op n}
+  (hd : HasFDerivAt state der 0) (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x))
+  (ht : ∀ᶠ (x : Label) in 𝓝 0, trace (state x) = 1) {W : Weight} (hW : PosDef W) (f : Ω → Label)
+  (lu : GeneralLU M ⋯ (fun b => der (Pi.single b 1)) W f) :
+  ∫ (x : Ω), quadratic W (f x) ∂M.law ⋯ ∈ closure (weightedFiniteValues W (state 0) fun b => der (Pi.single b 1))
+'CEApprox.risk_mem_closure_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.discretePOVM.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {ι : Type u_2} [Fintype ι]
+  [MeasurableSpace ι] [MeasurableSingletonClass ι] (E : ι → CEGeneral.Op n) (hp : ∀ (i : ι), PosSemidef (E i))
+  (hs : ∑ i, E i = 1) : POVM ι n
+'CEApprox.discretePOVM' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.discretePOVM_singleton.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {ι : Type u_2} [Fintype ι]
+  [MeasurableSpace ι] [MeasurableSingletonClass ι] (E : ι → CEGeneral.Op n) (hp : ∀ (i : ι), PosSemidef (E i))
+  (hs : ∑ i, E i = 1) (i : ι) : ↑(discretePOVM E hp hs).effect {i} = E i
+'CEApprox.discretePOVM_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.weightedGeneralValues.{u, u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (W : Weight) {ρ : CEGeneral.Op n}
+  (hρ : PosSemidef ρ) (D : Fin 2 → CEGeneral.Op n) : Set ℝ
+'CEApprox.weightedGeneralValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.finite_subset_general.{u, u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {state : Label → CEGeneral.Op n}
+  {der : Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivAt state der 0) (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x))
+  (W : Weight) :
+  (weightedFiniteValues W (state 0) fun b => der (Pi.single b 1)) ⊆
+    weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)
+'CEApprox.finite_subset_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.general_subset_closure_finite.{u, u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  {state : Label → CEGeneral.Op n} {der : Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivAt state der 0)
+  (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x)) (ht : ∀ᶠ (x : Label) in 𝓝 0, trace (state x) = 1) {W : Weight}
+  (hW : PosDef W) :
+  (weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)) ⊆
+    closure (weightedFiniteValues W (state 0) fun b => der (Pi.single b 1))
+'CEApprox.general_subset_closure_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.general_finite_infimum.{u, u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {state : Label → CEGeneral.Op n}
+  {der : Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivAt state der 0) (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x))
+  (ht : ∀ᶠ (x : Label) in 𝓝 0, trace (state x) = 1) {W : Weight} (hW : PosDef W) :
+  sInf (weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)) =
+    sInf (weightedFiniteValues W (state 0) fun b => der (Pi.single b 1))
+'CEApprox.general_finite_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.feasible_finite_iff_general.{u, u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  {state : Label → CEGeneral.Op n} {der : Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivAt state der 0)
+  (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x)) (ht : ∀ᶠ (x : Label) in 𝓝 0, trace (state x) = 1) {W : Weight}
+  (hW : PosDef W) :
+  (weightedFiniteValues W (state 0) fun b => der (Pi.single b 1)).Nonempty ↔
+    (weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)).Nonempty
+'CEApprox.feasible_finite_iff_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.finite_strategy_sequence.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {Ω : Type u_2}
+  [MeasurableSpace Ω] (M : POVM Ω n) {state : Label → CEGeneral.Op n} {der : Label →L[ℝ] CEGeneral.Op n}
+  (hd : HasFDerivAt state der 0) (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x))
+  (ht : ∀ᶠ (x : Label) in 𝓝 0, trace (state x) = 1) {W : Weight} (hW : PosDef W) (f : Ω → Label)
+  (lu : GeneralLU M ⋯ (fun b => der (Pi.single b 1)) W f) :
+  ∃ P g,
+    (∀ (k : ℕ), affine (state 0) (fun b => der (Pi.single b 1)) (coordinateMoment (g k) ((P k).effects M))) ∧
+      Tendsto (fun k => finiteRisk W (state 0) (g k) ((P k).effects M)) atTop
+        (𝓝 (∫ (x : Ω), quadratic W (f x) ∂M.law ⋯))
+'CEApprox.finite_strategy_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.general_common_block_isometries.{u, u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hsmall : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ) (hiso : ∀ (s : Fin r), (J s)ᴴ * J s = 1)
+  (horth : ∀ (s t : Fin r), s ≠ t → (J s)ᴴ * J t = 0) (hsum : ∑ s, J s * (J s)ᴴ = 1) {state : Label → CEGeneral.Op n}
+  {der : Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivAt state der 0) (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x))
+  (ht : ∀ᶠ (x : Label) in 𝓝 0, trace (state x) = 1) {W : Weight} (hW : PosDef W)
+  (hcρ : ∀ (s : Fin r), Commute (state 0) (J s * (J s)ᴴ))
+  (hcD : ∀ (b : Fin 2) (s : Fin r), Commute (der (Pi.single b 1)) (J s * (J s)ᴴ))
+  (hfeas : (weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)).Nonempty) :
+  sInf (weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)) =
+    sInf (weightedNagaokaValues W (state 0) fun b => der (Pi.single b 1))
+'CEApprox.general_common_block_isometries' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.memLp_of_weighted_risk.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} {W : Weight} (hW : PosDef W)
+  {f : Ω → Label} (hm : ∀ (j : Fin 2), Measurable fun x => f x j) (hr : Integrable (fun x => quadratic W (f x)) μ)
+  (j : Fin 2) : MemLp (fun x => f x j) 2 μ
+'CEApprox.memLp_of_weighted_risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.response_toLp.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} {u h : Ω → ℝ} (hu : MemLp u 2 μ)
+  (hh : MemLp h 2 μ) : (responseFunctional hh) (MemLp.toLp u hu) = ∫ (x : Ω), u x * h x ∂μ
+'CEApprox.response_toLp' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.product_toLp.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} {u v : Ω → ℝ} (hu : MemLp u 2 μ)
+  (hv : MemLp v 2 μ) : inner ℝ (MemLp.toLp v hv) (MemLp.toLp u hu) = ∫ (x : Ω), u x * v x ∂μ
+'CEApprox.product_toLp' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.quadratic_toLp.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} (W : Weight) {f : Ω → Label}
+  (hf : ∀ (j : Fin 2), MemLp (fun x => f x j) 2 μ) :
+  ∫ (x : Ω), quadratic W (f x) ∂μ =
+    ∑ i, ∑ j, W i j * inner ℝ (MemLp.toLp (fun x => f x j) ⋯) (MemLp.toLp (fun x => f x i) ⋯)
+'CEApprox.quadratic_toLp' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.Approximation.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} (f : Ω → Label)
+  (hf : ∀ (j : Fin 2), MemLp (fun x => f x j) 2 μ) : Type u_1
+'CEApprox.Approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.approximate.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} {f : Ω → Label}
+  (hm : ∀ (j : Fin 2), Measurable fun x => f x j) (hf : ∀ (j : Fin 2), MemLp (fun x => f x j) 2 μ) : Approximation f hf
+'CEApprox.approximate' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.Approximation.mean.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} {f : Ω → Label}
+  {hf : ∀ (j : Fin 2), MemLp (fun x => f x j) 2 μ} [IsFiniteMeasure μ] (A : Approximation f hf) (j : Fin 2) :
+  Tendsto (fun k => ∫ (x : Ω), A.labels k ((A.partition k).code x) j ∂μ) atTop (𝓝 (∫ (x : Ω), f x j ∂μ))
+'CEApprox.Approximation.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.Approximation.risk.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} {f : Ω → Label}
+  {hf : ∀ (j : Fin 2), MemLp (fun x => f x j) 2 μ} (A : Approximation f hf) (W : Weight) :
+  Tendsto (fun k => ∫ (x : Ω), quadratic W (A.labels k ((A.partition k).code x)) ∂μ) atTop
+    (𝓝 (∫ (x : Ω), quadratic W (f x) ∂μ))
+'CEApprox.Approximation.risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.Approximation.response.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} {f : Ω → Label}
+  {hf : ∀ (j : Fin 2), MemLp (fun x => f x j) 2 μ} (A : Approximation f hf) {h : Ω → ℝ} (hh : MemLp h 2 μ) (j : Fin 2) :
+  Tendsto (fun k => ∫ (x : Ω), A.labels k ((A.partition k).code x) j * h x ∂μ) atTop (𝓝 (∫ (x : Ω), f x j * h x ∂μ))
+'CEApprox.Approximation.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEGeneral.POVM.coordinate_score.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {n : Type u_2} [Fintype n] [DecidableEq n]
+  (M : POVM Ω n) {state : (Fin 2 → ℝ) → CEGeneral.Op n} {der : (Fin 2 → ℝ) →L[ℝ] CEGeneral.Op n}
+  (hd : HasFDerivAt state der 0) (hp : ∀ᶠ (x : Fin 2 → ℝ) in 𝓝 0, PosSemidef (state x)) (b : Fin 2) :
+  have ρ := state 0;
+  have D := der (Pi.single b 1);
+  have μ := M.law ⋯;
+  have σ := M.scalar D;
+  ∃ L,
+    IsHermitian L ∧
+      2 • D = L * ρ + ρ * L ∧
+        σ ≪ᵥ μ.toENNRealVectorMeasure ∧
+          MemLp (σ.rnDeriv μ) 2 μ ∧
+            μ.withDensityᵥ (σ.rnDeriv μ) = σ ∧ ∫ (x : Ω), σ.rnDeriv μ x ^ 2 ∂μ ≤ realTrace (ρ * L ^ 2)
+'CEGeneral.POVM.coordinate_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.finite_common_block_exactness.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hd : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ) (hiso : ∀ (s : Fin r), (J s)ᴴ * J s = 1)
+  (horth : ∀ (s t : Fin r), s ≠ t → (J s)ᴴ * J t = 0) (hsum : ∑ s, J s * (J s)ᴴ = 1) {ρ : CEWeighted.Op n}
+  (D : Fin 2 → CEWeighted.Op n) (W : Weight) (hρ : PosSemidef ρ) (hD : ∀ (j : Fin 2), IsHermitian (D j)) (hW : PosDef W)
+  (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s)ᴴ)) (hcD : ∀ (j : Fin 2) (s : Fin r), Commute (D j) (J s * (J s)ᴴ))
+  (hfeas : (weightedFiniteValues W ρ D).Nonempty) :
+  sInf (weightedFiniteValues W ρ D) = sInf (weightedNagaokaValues W ρ D)
+'CEWeighted.finite_common_block_exactness' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.finite_common_block_exactness.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hd : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ) (hiso : ∀ (s : Fin r), (J s)ᴴ * J s = 1)
+  (horth : ∀ (s t : Fin r), s ≠ t → (J s)ᴴ * J t = 0) (hsum : ∑ s, J s * (J s)ᴴ = 1) {ρ E₁ E₂ : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) (hE₁ : E₁.IsHermitian) (hE₂ : E₂.IsHermitian) (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s)ᴴ))
+  (hc₁ : ∀ (s : Fin r), Commute E₁ (J s * (J s)ᴴ)) (hc₂ : ∀ (s : Fin r), Commute E₂ (J s * (J s)ᴴ))
+  (hfeas : (finitePhysicalValues ρ (wirtingerMinus E₁ E₂) (wirtingerPlus E₁ E₂)).Nonempty) :
+  sInf (finitePhysicalValues ρ (wirtingerMinus E₁ E₂) (wirtingerPlus E₁ E₂)) = sInf (nagaokaProgramValues ρ E₁ E₂)
+'CEPPT.finite_common_block_exactness' depends on axioms: [propext, Classical.choice, Quot.sound]

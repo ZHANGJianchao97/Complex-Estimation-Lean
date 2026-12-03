@@ -1,0 +1,283 @@
+{
+  "lean": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+  "r28_manifest_sha256": "933289a20de8c0459c2bce97237a8426718fa0a33880f81a2b5289f32d461878",
+  "r34_manifest_sha256": "63084732378722e20bb1b7b8052fa1f98891d4b2ea0d55ca7a5c851731dd1d5b",
+  "local_sha256": {
+    "CoarseGraining.lean": "189097281f875789a87cd626b1fb23626792eeb59fb2ab6cc32881b2841b6d4c",
+    "CoarseGraining.olean": "1b8187c137ec275327e4399a610895d263849f3d11dcb43cfc5b92ed378b573b",
+    "SimpleApproximation.lean": "f18100e6029f91296aa48358f7f2d0e9d3903460ee6b1176e24490ad95dc8af6",
+    "SimpleApproximation.olean": "53e696fbf249de05b076fc791c484184820310c2e2732a69ca0601d06a1ad8c5",
+    "FiniteCorrection.lean": "3f89b1969e78d0d5e3fd0d46144601d7bd19e499f1fe4403ffb308fa897e1e5d",
+    "FiniteCorrection.olean": "6a57d35e43cbda367b7897e64efcd054e12107e117a408ff50936d9917ad38be",
+    "GeneralOutcomeApproximation.lean": "034bf63a948a7ecb2d96ff2cdc26e5a8c9cc457266e6d5417a10c7168e824e68",
+    "GeneralOutcomeApproximation.olean": "d1e5dc638d6a032b3b51a56a4c8a3a5ce912a24f6020e89ab89df8c46482bf1e",
+    "OutcomeInfimum.lean": "8691749cd1ae2225c33f882b7cafd35a4840c3dcbfbc2a2fedca077a79b5f5d5",
+    "OutcomeInfimum.olean": "eb03387c1aa274c5528cbe132293fced5bb2cf9eea74311c2e220f11415867f7",
+    "R40Checks.lean": "cedd9a7adcfba3518a29bb140b255db17dc246d3ac4b8080ec2067d5163d66cc",
+    "R40Checks.olean": "4ae105c264f05bd5663d05d647b619775920417f9a15c55d42598653fbcd823a",
+    "KernelAudit.lean": "be0e77d480b4120da04d130282726fb03029705fdaf0570ebcba4a05e8fe4202",
+    "lakefile.lean": "2985dbd926c2bdca6723dede40fc557abc3072a16eb1aef8a2fe4ffc719d16b0",
+    "lean-toolchain": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434",
+    "verify_r40.py": "8de1144648552fb86831d98465f617688832eb916095c935870f435d60a3f875",
+    "proof-dependencies.json": "3716116d662768b1ec7957f907378a773b0fe78df556220e5ca6a23a39da9f5f",
+    "R40Checks.log": "ad5dc44b199a0cbb1d1303d7f25d186237d54314607368d3cafa1da79752ffb3",
+    "kernel-replay.log": "f4e12c81d3bce3a2e07f887e48a07cbe2d0c80da4fb0ed5cfca604dd292b5117"
+  },
+  "axioms": {
+    "CEApprox.Cells": [],
+    "CEApprox.Cells.cell": [],
+    "CEApprox.Cells.effects": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.Cells.measurable": [],
+    "CEApprox.Cells.positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.Cells.normalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.pair_cells": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.Cells.integral_label_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.Cells.integral_label": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.trace_coordinate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.Cells.mean_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.Cells.response_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.Cells.risk_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.Cells.null_tangent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.responseMatrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.corrected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.centered_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.mix_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.corrected_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.inverse_limits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.Approximation.correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.trace_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.total_masses": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.GeneralLU": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.finite_limits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.finite_approximation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.risk_mem_closure_finite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.discretePOVM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.discretePOVM_singleton": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.weightedGeneralValues": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.finite_subset_general": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.general_subset_closure_finite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.general_finite_infimum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.feasible_finite_iff_general": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.finite_strategy_sequence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.general_common_block_isometries": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.memLp_of_weighted_risk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.response_toLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.product_toLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.quadratic_toLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.Approximation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.approximate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.Approximation.mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.Approximation.risk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.Approximation.response": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEGeneral.POVM.coordinate_score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEWeighted.finite_common_block_exactness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEPPT.finite_common_block_exactness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "main_project_constants": 493,
+  "graph_project_constants": 495,
+  "replayed_new_constants": 78,
+  "required_chain": [
+    "CEApprox.general_finite_infimum",
+    "CEApprox.finite_subset_general",
+    "CEApprox.finite_approximation",
+    "CEApprox.corrected_affine",
+    "CEApprox.Approximation.correct",
+    "CEApprox.Approximation.risk",
+    "CEApprox.pair_cells",
+    "CEApprox.finite_limits",
+    "CEApprox.total_masses",
+    "CEApprox.trace_derivative",
+    "CEApprox.memLp_of_weighted_risk",
+    "CEGeneral.POVM.coordinate_score",
+    "CEGeneral.exists_sld",
+    "Checkpoint.sld_cell_quadratic",
+    "CEWeighted.finite_common_block_exactness",
+    "CEPPT.finite_common_block_exactness"
+  ]
+}

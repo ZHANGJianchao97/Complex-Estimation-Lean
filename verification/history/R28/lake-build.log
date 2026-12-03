@@ -1,0 +1,7 @@
+ℹ [1/1] Ran ceWeighted/WeightedWhitening
+info: elaboration.log: exit 0
+signatures-axioms.log: exit 0
+proof-audit.log: exit 0
+Verified R22 source/object closure, compilation, downstream import and axiom audit.
+
+Build completed successfully (1 job).

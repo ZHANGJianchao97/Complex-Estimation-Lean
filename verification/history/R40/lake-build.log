@@ -1,0 +1,12 @@
+info: ceGeneralApproximation: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+ℹ [1/1] Ran ceGeneralApproximation/OutcomeInfimum
+info: checked CoarseGraining
+checked SimpleApproximation
+checked FiniteCorrection
+checked GeneralOutcomeApproximation
+checked OutcomeInfimum
+checked R40Checks
+Checked 49 axiom reports and replayed 78 new declarations.
+
+Build completed successfully (1 job).

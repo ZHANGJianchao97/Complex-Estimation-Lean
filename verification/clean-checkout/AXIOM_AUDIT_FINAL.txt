@@ -1,0 +1,147 @@
+
+Working directory: [LOCAL_ROOT]\Complex-Estimation-Lean-CleanCheckout-20261203\Complex-Estimation-Lean-PreRelease-v1
+Command: [LOCAL_ROOT]\Complex-Estimation-Lean-CleanCheckout-20261203\_toolchain\lean-4.24.0-windows\bin\lake.exe env lean --root=.. ../TheoremAudit.lean
+
+CETheorem.theorem_4_1.{u, v, u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {κ : Type u_2} [Fintype κ]
+  (P : κ → CEGeneral.Op n) (hH : ∀ (s : κ), Matrix.IsHermitian (P s)) (hP : ∀ (s : κ), P s * P s = P s)
+  (horth : ∀ (s t : κ), s ≠ t → P s * P t = 0) (hsum : ∑ s, P s = 1) (hsmall : ∀ (s : κ), Matrix.rank (P s) ≤ 3)
+  {Θ : Set CEWeighted.Label} (hopen : IsOpen Θ) (h0 : 0 ∈ Θ) {state : CEWeighted.Label → CEGeneral.Op n}
+  {der : CEWeighted.Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivWithinAt state der Θ 0)
+  (hp : ∀ x ∈ Θ, Matrix.PosSemidef (state x)) (ht : ∀ x ∈ Θ, Matrix.trace (state x) = 1)
+  (hcρ : ∀ (s : κ), Commute (P s) (state 0)) (hcD : ∀ (s : κ) (b : Fin 2), Commute (P s) (der (Pi.single b 1)))
+  (hfeas : (CEApprox.weightedGeneralValues 1 ⋯ fun b => der (Pi.single b 1)).Nonempty) (W : CEWeighted.Weight) :
+  Matrix.PosDef W →
+    sInf (CEApprox.weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)) =
+      sInf (CEWeighted.weightedNagaokaValues W (state 0) fun b => der (Pi.single b 1))
+theorem CETheorem.theorem_4_1.{u, v, u_1, u_2} : ∀ {n : Type u_1} [inst : Fintype n] [inst_1 : DecidableEq n]
+  {κ : Type u_2} [inst_2 : Fintype κ] (P : κ → CEGeneral.Op n),
+  (∀ (s : κ), Matrix.IsHermitian (P s)) →
+    (∀ (s : κ), P s * P s = P s) →
+      (∀ (s t : κ), s ≠ t → P s * P t = 0) →
+        ∑ s, P s = 1 →
+          (∀ (s : κ), Matrix.rank (P s) ≤ 3) →
+            ∀ {Θ : Set CEWeighted.Label},
+              IsOpen Θ →
+                ∀ (h0 : 0 ∈ Θ) {state : CEWeighted.Label → CEGeneral.Op n}
+                  {der : CEWeighted.Label →L[ℝ] CEGeneral.Op n},
+                  HasFDerivWithinAt state der Θ 0 →
+                    ∀ (hp : ∀ x ∈ Θ, Matrix.PosSemidef (state x)),
+                      (∀ x ∈ Θ, Matrix.trace (state x) = 1) →
+                        (∀ (s : κ), Commute (P s) (state 0)) →
+                          (∀ (s : κ) (b : Fin 2), Commute (P s) (der (Pi.single b 1))) →
+                            (CEApprox.weightedGeneralValues 1 ⋯ fun b => der (Pi.single b 1)).Nonempty →
+                              ∀ (W : CEWeighted.Weight),
+                                Matrix.PosDef W →
+                                  sInf (CEApprox.weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)) =
+                                    sInf (CEWeighted.weightedNagaokaValues W (state 0) fun b => der (Pi.single b 1)) :=
+fun {n} [Fintype n] [DecidableEq n] {κ} [Fintype κ] P hH hP horth hsum hsmall {Θ} hopen h0 {state} {der} hd hp ht hcρ
+    hcD hfeas W hW =>
+  have hn := IsOpen.mem_nhds hopen h0;
+  have hm := HasFDerivWithinAt.hasFDerivAt hd hn;
+  have pos := Filter.mp_mem hn (Filter.univ_mem' (id fun x hx => hp x hx));
+  have tr := Filter.mp_mem hn (Filter.univ_mem' (id fun x hx => ht x hx));
+  Exists.casesOn (CEProjection.partition_isometries P hH hP horth hsum) fun J h =>
+    And.casesOn h fun hJ right =>
+      And.casesOn right fun hJJ right =>
+        And.casesOn right fun ho hnorm =>
+          let e := (Fintype.equivFin κ).symm;
+          CEApprox.general_common_block_isometries (fun s => Matrix.rank (P (e s))) (fun s => hsmall (e s))
+            (fun s => J (e s)) (fun s => hJ (e s))
+            (fun s t hst => ho (e s) (e t) (Function.Injective.ne (Equiv.injective e) hst))
+            (Eq.trans (Equiv.sum_comp e fun s => J s * (J s).conjTranspose) hnorm) hm pos tr hW
+            (fun s => Eq.mpr (id (congrArg (fun _a => Commute (state 0) _a) (hJJ (e s)))) (Commute.symm (hcρ (e s))))
+            (fun b s =>
+              Eq.mpr (id (congrArg (fun _a => Commute (der (Pi.single b 1)) _a) (hJJ (e s))))
+                (Commute.symm (hcD (e s) b)))
+            (CETheorem.general_feasible_change_weight hm pos tr Matrix.PosDef.one hW hfeas)
+'CETheorem.theorem_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+../TheoremAudit.lean:27:67: error: Application type mismatch: The argument
+  hopen
+has type
+  IsOpen Θ
+of sort `Prop` but is expected to have type
+  Set Label
+of sort `Type` in the application
+  @CETheorem.theorem_4_1 n inst✝² inst✝¹ κ inst✝ P hH hP horth hsum hsmall hopen
+frozen_signature_check.{u, v, u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {κ : Type u_2} [Fintype κ]
+  (P : κ → CEGeneral.Op n) (hH : ∀ (s : κ), IsHermitian (P s)) (hP : ∀ (s : κ), P s * P s = P s)
+  (horth : ∀ (s t : κ), s ≠ t → P s * P t = 0) (hsum : ∑ s, P s = 1) (hsmall : ∀ (s : κ), rank (P s) ≤ 3)
+  {Θ : Set Label} (hopen : IsOpen Θ) (h0 : 0 ∈ Θ) {state : Label → CEGeneral.Op n} {der : Label →L[ℝ] CEGeneral.Op n}
+  (hd : HasFDerivWithinAt state der Θ 0) (hp : ∀ x ∈ Θ, PosSemidef (state x)) (ht : ∀ x ∈ Θ, trace (state x) = 1)
+  (hcρ : ∀ (s : κ), Commute (P s) (state 0)) (hcD : ∀ (s : κ) (b : Fin 2), Commute (P s) (der (Pi.single b 1)))
+  (hfeas : (weightedGeneralValues 1 ⋯ fun b => der (Pi.single b 1)).Nonempty) (W : Weight) :
+  PosDef W →
+    sInf (weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)) =
+      sInf (weightedNagaokaValues W (state 0) fun b => der (Pi.single b 1))
+
+Exit code: 1
+
+Corrected audit harness: pass the theorem’s implicit arguments explicitly under @.
+Working directory: [LOCAL_ROOT]\Complex-Estimation-Lean-CleanCheckout-20261203\Complex-Estimation-Lean-PreRelease-v1
+Command: [LOCAL_ROOT]\Complex-Estimation-Lean-CleanCheckout-20261203\_toolchain\lean-4.24.0-windows\bin\lake.exe env lean --root=.. ../TheoremAuditFixed.lean
+
+CETheorem.theorem_4_1.{u, v, u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {κ : Type u_2} [Fintype κ]
+  (P : κ → CEGeneral.Op n) (hH : ∀ (s : κ), Matrix.IsHermitian (P s)) (hP : ∀ (s : κ), P s * P s = P s)
+  (horth : ∀ (s t : κ), s ≠ t → P s * P t = 0) (hsum : ∑ s, P s = 1) (hsmall : ∀ (s : κ), Matrix.rank (P s) ≤ 3)
+  {Θ : Set CEWeighted.Label} (hopen : IsOpen Θ) (h0 : 0 ∈ Θ) {state : CEWeighted.Label → CEGeneral.Op n}
+  {der : CEWeighted.Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivWithinAt state der Θ 0)
+  (hp : ∀ x ∈ Θ, Matrix.PosSemidef (state x)) (ht : ∀ x ∈ Θ, Matrix.trace (state x) = 1)
+  (hcρ : ∀ (s : κ), Commute (P s) (state 0)) (hcD : ∀ (s : κ) (b : Fin 2), Commute (P s) (der (Pi.single b 1)))
+  (hfeas : (CEApprox.weightedGeneralValues 1 ⋯ fun b => der (Pi.single b 1)).Nonempty) (W : CEWeighted.Weight) :
+  Matrix.PosDef W →
+    sInf (CEApprox.weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)) =
+      sInf (CEWeighted.weightedNagaokaValues W (state 0) fun b => der (Pi.single b 1))
+theorem CETheorem.theorem_4_1.{u, v, u_1, u_2} : ∀ {n : Type u_1} [inst : Fintype n] [inst_1 : DecidableEq n]
+  {κ : Type u_2} [inst_2 : Fintype κ] (P : κ → CEGeneral.Op n),
+  (∀ (s : κ), Matrix.IsHermitian (P s)) →
+    (∀ (s : κ), P s * P s = P s) →
+      (∀ (s t : κ), s ≠ t → P s * P t = 0) →
+        ∑ s, P s = 1 →
+          (∀ (s : κ), Matrix.rank (P s) ≤ 3) →
+            ∀ {Θ : Set CEWeighted.Label},
+              IsOpen Θ →
+                ∀ (h0 : 0 ∈ Θ) {state : CEWeighted.Label → CEGeneral.Op n}
+                  {der : CEWeighted.Label →L[ℝ] CEGeneral.Op n},
+                  HasFDerivWithinAt state der Θ 0 →
+                    ∀ (hp : ∀ x ∈ Θ, Matrix.PosSemidef (state x)),
+                      (∀ x ∈ Θ, Matrix.trace (state x) = 1) →
+                        (∀ (s : κ), Commute (P s) (state 0)) →
+                          (∀ (s : κ) (b : Fin 2), Commute (P s) (der (Pi.single b 1))) →
+                            (CEApprox.weightedGeneralValues 1 ⋯ fun b => der (Pi.single b 1)).Nonempty →
+                              ∀ (W : CEWeighted.Weight),
+                                Matrix.PosDef W →
+                                  sInf (CEApprox.weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)) =
+                                    sInf (CEWeighted.weightedNagaokaValues W (state 0) fun b => der (Pi.single b 1)) :=
+fun {n} [Fintype n] [DecidableEq n] {κ} [Fintype κ] P hH hP horth hsum hsmall {Θ} hopen h0 {state} {der} hd hp ht hcρ
+    hcD hfeas W hW =>
+  have hn := IsOpen.mem_nhds hopen h0;
+  have hm := HasFDerivWithinAt.hasFDerivAt hd hn;
+  have pos := Filter.mp_mem hn (Filter.univ_mem' (id fun x hx => hp x hx));
+  have tr := Filter.mp_mem hn (Filter.univ_mem' (id fun x hx => ht x hx));
+  Exists.casesOn (CEProjection.partition_isometries P hH hP horth hsum) fun J h =>
+    And.casesOn h fun hJ right =>
+      And.casesOn right fun hJJ right =>
+        And.casesOn right fun ho hnorm =>
+          let e := (Fintype.equivFin κ).symm;
+          CEApprox.general_common_block_isometries (fun s => Matrix.rank (P (e s))) (fun s => hsmall (e s))
+            (fun s => J (e s)) (fun s => hJ (e s))
+            (fun s t hst => ho (e s) (e t) (Function.Injective.ne (Equiv.injective e) hst))
+            (Eq.trans (Equiv.sum_comp e fun s => J s * (J s).conjTranspose) hnorm) hm pos tr hW
+            (fun s => Eq.mpr (id (congrArg (fun _a => Commute (state 0) _a) (hJJ (e s)))) (Commute.symm (hcρ (e s))))
+            (fun b s =>
+              Eq.mpr (id (congrArg (fun _a => Commute (der (Pi.single b 1)) _a) (hJJ (e s))))
+                (Commute.symm (hcD (e s) b)))
+            (CETheorem.general_feasible_change_weight hm pos tr Matrix.PosDef.one hW hfeas)
+'CETheorem.theorem_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+frozen_signature_check.{u, v, u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {κ : Type u_2} [Fintype κ]
+  (P : κ → CEGeneral.Op n) (hH : ∀ (s : κ), IsHermitian (P s)) (hP : ∀ (s : κ), P s * P s = P s)
+  (horth : ∀ (s t : κ), s ≠ t → P s * P t = 0) (hsum : ∑ s, P s = 1) (hsmall : ∀ (s : κ), rank (P s) ≤ 3)
+  {Θ : Set Label} (hopen : IsOpen Θ) (h0 : 0 ∈ Θ) {state : Label → CEGeneral.Op n} {der : Label →L[ℝ] CEGeneral.Op n}
+  (hd : HasFDerivWithinAt state der Θ 0) (hp : ∀ x ∈ Θ, PosSemidef (state x)) (ht : ∀ x ∈ Θ, trace (state x) = 1)
+  (hcρ : ∀ (s : κ), Commute (P s) (state 0)) (hcD : ∀ (s : κ) (b : Fin 2), Commute (P s) (der (Pi.single b 1)))
+  (hfeas : (weightedGeneralValues 1 ⋯ fun b => der (Pi.single b 1)).Nonempty) (W : Weight) :
+  PosDef W →
+    sInf (weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)) =
+      sInf (weightedNagaokaValues W (state 0) fun b => der (Pi.single b 1))
+
+Exit code: 0

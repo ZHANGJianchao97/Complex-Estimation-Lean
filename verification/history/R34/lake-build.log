@@ -1,0 +1,30 @@
+ℹ [1/1] Ran ceGeneralDensity/ScalarResponse
+info: Pinned Mathlib source modules needed: 20
+ready Mathlib.MeasureTheory.Function.StronglyMeasurable.ENNReal
+ready Mathlib.MeasureTheory.Function.StronglyMeasurable.Inner
+ready Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions
+ready Mathlib.MeasureTheory.Function.StronglyMeasurable.Lp
+ready Mathlib.MeasureTheory.Measure.Decomposition.Hahn
+ready Mathlib.MeasureTheory.Measure.Sub
+ready Mathlib.Order.Filter.Germ.OrderedMonoid
+ready Mathlib.MeasureTheory.VectorMeasure.Basic
+ready Mathlib.MeasureTheory.Function.AEEqOfLIntegral
+ready Mathlib.MeasureTheory.Measure.Complex
+ready Mathlib.MeasureTheory.Function.L2Space
+ready Mathlib.Order.Filter.Ring
+ready Mathlib.MeasureTheory.VectorMeasure.Decomposition.Hahn
+ready Mathlib.MeasureTheory.Function.AEEqOfIntegral
+ready Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
+ready Mathlib.MeasureTheory.VectorMeasure.Decomposition.Jordan
+ready Mathlib.MeasureTheory.VectorMeasure.WithDensity
+ready Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
+ready Mathlib.MeasureTheory.VectorMeasure.Decomposition.Lebesgue
+ready Mathlib.MeasureTheory.VectorMeasure.Decomposition.RadonNikodym
+checked Checkpoint
+checked ScalarPOVM
+checked TangentSLD
+checked ScalarResponse
+checked R34Checks
+Verified 19 axiom reports, 44 density dependencies and 52 replayed declarations.
+
+Build completed successfully (1 job).

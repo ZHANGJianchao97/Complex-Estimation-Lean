@@ -1,0 +1,134 @@
+{
+  "lean": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+  "r40_manifest_sha256": "40664b1a9cc64613274c18001ac8c4d1f21e5dcbc7537000f111e39f55b847aa",
+  "r28_manifest_sha256": "933289a20de8c0459c2bce97237a8426718fa0a33880f81a2b5289f32d461878",
+  "r34_manifest_sha256": "63084732378722e20bb1b7b8052fa1f98891d4b2ea0d55ca7a5c851731dd1d5b",
+  "manuscript_receipt_sha256": "50c479d5622b8ceb6a010720c2db663bdc72365b80ac7c1fa531edbbd4558959",
+  "manuscript": "[REDACTED: private manuscript metadata]",
+  "local_sha256": {
+    "ProjectionPartition.lean": "e05228e2898499e8a5cc1b8adc1e8f9c58557fe1a54678d949f0aba254c81c39",
+    "ProjectionPartition.olean": "ae66d543c3a2ea953fd0ee2cd713ebc834220a9f8d8c4f5e3f9eb43c86b93932",
+    "ProjectionPartition.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Theorem41.lean": "f32cdf7a59e47a56f6e17bc4057055c2c82c5f718800524f6d0dd1b2178269d3",
+    "Theorem41.olean": "88bf7c01753a3bed1d1e18d65545c8bc04c65340fb0a6ccf3ae0dfd6e3334834",
+    "Theorem41.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "R44Checks.lean": "735093823d7327bdbe76000b86ad1d68392c7d0c8bd222d0e58dd9d687c5d66a",
+    "R44Checks.olean": "ce21639d539db833a8eb1d17a51beca778b61416bedf10d5c82ad032c9ce5918",
+    "R44Checks.log": "2a2713a410763fa535839051bb6c3a368f9612255f441b2d8d9fdcc1e2040781",
+    "KernelAudit.lean": "9e06c48c574af7fdc0695859364b25528b89b08ddc73e685b8555d9a0e4822c3",
+    "lakefile.lean": "5ca07ac5f2c07d84e9713b2e4a6a0fb9726c195a39ec84f99842397ca0a72e7b",
+    "lean-toolchain": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434",
+    "verify_r44.py": "57f09fd02ab0e3e1369c7f11d524abcb88ca3886bff884648329b09a4f71797e",
+    "kernel-replay.log": "dd65aeaf41ebfb064223f580422d59ea12a2003ab82051123410c9f8c9faf021",
+    "proof-dependencies.json": "79ab83fbf6f0b94f000b2d11e86d40357f9c89f3c626712baaba8ebc2e03bed7",
+    "reference/Complex_Estimation_Integrated_v2.tex": "695ca8a4335894136b4ce55ba16420e2247423c8542277b5518cd442c8ca5a6d"
+  },
+  "axioms": {
+    "CEProjection.range_isometry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEProjection.partition_isometries": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CETheorem.finite_feasible_change_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CETheorem.general_feasible_change_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CETheorem.theorem_4_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.finite_subset_general": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.general_subset_closure_finite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.general_finite_infimum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.finite_strategy_sequence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEApprox.general_common_block_isometries": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEGeneral.POVM.coordinate_score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEWeighted.finite_common_block_exactness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEPPT.finite_common_block_exactness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "final_reachable_project_constants": 498,
+  "project_graph_size": 498,
+  "replayed_continuation_constants": 168,
+  "required_dependencies": {
+    "CETheorem.theorem_4_1": [
+      "CEProjection.range_isometry",
+      "CEProjection.partition_isometries",
+      "CETheorem.general_feasible_change_weight",
+      "CEApprox.general_common_block_isometries",
+      "CEApprox.feasible_finite_iff_general",
+      "CEApprox.general_finite_infimum",
+      "CEWeighted.finite_common_block_exactness",
+      "CEPPT.finite_common_block_exactness",
+      "CEPPT.low_dim_ppt_to_sep",
+      "CEPPT.two_by_three_ppt_to_sep",
+      "CEPPT.two_by_two_ppt_to_sep"
+    ],
+    "CEApprox.general_finite_infimum": [
+      "CEApprox.finite_subset_general",
+      "CEApprox.general_subset_closure_finite"
+    ],
+    "CEApprox.finite_subset_general": [
+      "CEApprox.discretePOVM",
+      "CEApprox.Cells.risk_eq"
+    ],
+    "CEApprox.general_subset_closure_finite": [
+      "CEApprox.risk_mem_closure_finite",
+      "CEApprox.finite_approximation",
+      "CEApprox.corrected_affine",
+      "CEGeneral.POVM.coordinate_score",
+      "CEGeneral.exists_sld",
+      "CEGeneral.score_of_cells"
+    ],
+    "CEWeighted.finite_common_block_exactness": [
+      "CEWeighted.finite_values_gram",
+      "CEWeighted.nagaoka_values_gram",
+      "CEWeighted.objective_gram",
+      "CEPPT.finite_common_block_exactness"
+    ]
+  }
+}

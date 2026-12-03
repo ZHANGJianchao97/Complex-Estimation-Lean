@@ -1,0 +1,11 @@
+# Local candidate readiness
+
+This is a prepared local publication candidate, not a published release. The author has confirmed that the Lean formalization of Theorem 4.1 is consistent with the corresponding theorem in the manuscript. Explicit publication authorization is still required. The author-confirmed GitHub username is ZHANGJianchao97; the proposed canonical URL is https://github.com/ZHANGJianchao97/Complex-Estimation-Lean. Repository existence is not asserted.
+
+All 58 shipped build-relevant files, including 52 Lean project modules, are byte-identical to the frozen validation input. No build-relevant change was necessary, and no full rebuild was rerun. The public main theorem axiom set recorded by the successful Windows fresh-checkout audit is exactly propext, Classical.choice and Quot.sound. Official upstream cache artifacts supplied the dependencies. See README and VERIFICATION_REPORT.md for limitations.
+
+Licensing: the author's Apache-2.0 approval is applied to material within that authority. Official license text, existing PSI source attribution and upstream root/result NOTICE/LICENSE files are retained. The spectral source receipt's working-tree/blob difference is fully explained by CRLF/LF conversion. No specific incompatible source notice or unresolved known privacy leak was detected. Local source provenance alone cannot independently establish ownership/authority over all contributions; resolve any additional rights issue known to the author before publication. No third-party ownership or private manuscript license is asserted.
+
+Final packaging changes are documentation, citation/license/NOTICE, selected third-party notices and sanitized evidence only. CHANGES.tsv enumerates each added/modified file against the frozen input. No pre-release file was deleted. SOURCE_HASHES.sha256 lists all final public files except itself. Raw evidence, original research archives, caches, compiled objects, version-control metadata and unrelated work are excluded.
+
+The candidate ZIP's separate checksum and file-tree report identify the archive. The private raw evidence archive is a separate local-only artifact and must not be published with the candidate. No GitHub operation was performed.

@@ -1,0 +1,784 @@
+
+Working directory: [LOCAL_ROOT]\Complex-Estimation-Lean-CleanCheckout-20261203\Complex-Estimation-Lean-PreRelease-v1\downstream
+Command: [LOCAL_ROOT]\Complex-Estimation-Lean-CleanCheckout-20261203\_toolchain\lean-4.24.0-windows\bin\lake.exe exe cache get Mathlib.Algebra.QuadraticDiscriminant Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Continuity Mathlib.Analysis.CStarAlgebra.Matrix Mathlib.Analysis.Calculus.Deriv.Slope Mathlib.Analysis.Convex.Combination Mathlib.Analysis.InnerProductSpace.JointEigenspace Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional Mathlib.Analysis.Matrix.Order Mathlib.LinearAlgebra.FiniteDimensional.Lemmas Mathlib.LinearAlgebra.Matrix.Hermitian Mathlib.LinearAlgebra.Matrix.Kronecker Mathlib.LinearAlgebra.Matrix.NonsingularInverse Mathlib.LinearAlgebra.Matrix.PosDef Mathlib.LinearAlgebra.Matrix.Rank Mathlib.LinearAlgebra.Matrix.Trace Mathlib.MeasureTheory.Function.AEEqOfIntegral Mathlib.MeasureTheory.Function.L2Space Mathlib.MeasureTheory.Function.SimpleFuncDenseLp Mathlib.MeasureTheory.VectorMeasure.Basic Mathlib.MeasureTheory.VectorMeasure.Decomposition.RadonNikodym Mathlib.Tactic.Linarith Mathlib.Tactic.LinearCombination Mathlib.Tactic.Module Mathlib.Tactic.NormNum Mathlib.Tactic.Ring
+
+info: complexEstimationConsumer: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+info: mathlib: cloning https://github.com/leanprover-community/mathlib4.git
+info: mathlib: checking out revision 'f897ebcf72cd16f89ab4577d0c826cd14afaafc7'
+info: plausible: cloning https://github.com/leanprover-community/plausible
+info: plausible: checking out revision 'dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805'
+info: LeanSearchClient: cloning https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision '99657ad92e23804e279f77ea6dbdeebaa1317b98'
+info: importGraph: cloning https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision 'd768126816be17600904726ca7976b185786e6b9'
+info: proofwidgets: cloning https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision '556caed0eadb7901e068131d1be208dd907d07a2'
+info: aesop: cloning https://github.com/leanprover-community/aesop
+info: aesop: checking out revision '725ac8cd67acd70a7beaf47c3725e23484c1ef50'
+info: Qq: cloning https://github.com/leanprover-community/quote4
+info: Qq: checking out revision 'dea6a3361fa36d5a13f87333dc506ada582e025c'
+info: batteries: cloning https://github.com/leanprover-community/batteries
+info: batteries: checking out revision '8da40b72fece29b7d3fe3d768bac4c8910ce9bee'
+info: Cli: cloning https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision '91c18fa62838ad0ab7384c03c9684d99d306e1da'
+info: mathlib: running post-update hooks
+✔ [2/20] Built Cache.Lean (1.4s)
+✔ [3/20] Built Cache.IO (2.3s)
+✔ [4/20] Built Cache.Lean:c.o (2.2s)
+✔ [5/20] Built Cache.IO:c.o (1.0s)
+✔ [6/20] Built Cache.Hashing (2.0s)
+✔ [7/20] Built Cache.Hashing:c.o (462ms)
+✔ [13/20] Built Batteries.Data.Array.Match:c.o (2.4s)
+✔ [14/20] Built Batteries.Data.String.Basic:c.o (2.4s)
+✔ [15/20] Built Batteries.Data.String.Matcher:c.o (2.4s)
+✔ [16/20] Built Cache.Requests (2.4s)
+✔ [17/20] Built Cache.Requests:c.o (1.8s)
+✔ [18/20] Built Cache.Main (1.9s)
+✔ [19/20] Built Cache.Main:c.o (516ms)
+✔ [20/20] Built cache:exe (1.5s)
+Fetching ProofWidgets cloud release... done!
+Current branch: HEAD
+Using cache (Azure) from origin: leanprover-community/mathlib4
+Attempting to download 4550 file(s) from leanprover-community/mathlib4 cache
+Downloaded: 1 file(s) [attempted 1/4550 = 0%, 12 KB/s]Downloaded: 5 file(s) [attempted 5/4550 = 0%, 5 KB/s]Downloaded: 14 file(s) [attempted 14/4550 = 0%, 1 KB/s]Downloaded: 22 file(s) [attempted 22/4550 = 0%, 7 KB/s]Downloaded: 37 file(s) [attempted 37/4550 = 0%, 2 KB/s]Downloaded: 46 file(s) [attempted 46/4550 = 1%, 12 KB/s]Downloaded: 59 file(s) [attempted 59/4550 = 1%, 10 KB/s]Downloaded: 68 file(s) [attempted 68/4550 = 1%, 71 KB/s]Downloaded: 81 file(s) [attempted 81/4550 = 1%, 111 KB/s]Downloaded: 93 file(s) [attempted 93/4550 = 2%, 29 KB/s]Downloaded: 111 file(s) [attempted 111/4550 = 2%, 45 KB/s]Downloaded: 123 file(s) [attempted 123/4550 = 2%, 25 KB/s]Downloaded: 138 file(s) [attempted 138/4550 = 3%, 62 KB/s]Downloaded: 158 file(s) [attempted 158/4550 = 3%, 23 KB/s]Downloaded: 171 file(s) [attempted 171/4550 = 3%, 11 KB/s]Downloaded: 178 file(s) [attempted 178/4550 = 3%, 9 KB/s]Downloaded: 198 file(s) [attempted 198/4550 = 4%, 49 KB/s]Downloaded: 221 file(s) [attempted 221/4550 = 4%, 63 KB/s]Downloaded: 233 file(s) [attempted 233/4550 = 5%, 29 KB/s]Downloaded: 258 file(s) [attempted 258/4550 = 5%, 144 KB/s]Downloaded: 272 file(s) [attempted 272/4550 = 5%, 19 KB/s]Downloaded: 288 file(s) [attempted 288/4550 = 6%, 51 KB/s]Downloaded: 307 file(s) [attempted 307/4550 = 6%, 96 KB/s]Downloaded: 325 file(s) [attempted 325/4550 = 7%, 182 KB/s]Downloaded: 341 file(s) [attempted 341/4550 = 7%, 40 KB/s]Downloaded: 360 file(s) [attempted 360/4550 = 7%, 80 KB/s]Downloaded: 388 file(s) [attempted 388/4550 = 8%, 13 KB/s]Downloaded: 397 file(s) [attempted 397/4550 = 8%, 207 KB/s]Downloaded: 418 file(s) [attempted 418/4550 = 9%, 29 KB/s]Downloaded: 438 file(s) [attempted 438/4550 = 9%, 161 KB/s]Downloaded: 452 file(s) [attempted 452/4550 = 9%, 16 KB/s]Downloaded: 473 file(s) [attempted 473/4550 = 10%, 404 KB/s]Downloaded: 490 file(s) [attempted 490/4550 = 10%, 34 KB/s]Downloaded: 505 file(s) [attempted 505/4550 = 11%, 25 KB/s]Downloaded: 522 file(s) [attempted 522/4550 = 11%, 15 KB/s]Downloaded: 545 file(s) [attempted 545/4550 = 11%, 40 KB/s]Downloaded: 556 file(s) [attempted 556/4550 = 12%, 401 KB/s]Downloaded: 573 file(s) [attempted 574/4550 = 12%, 162 KB/s], 1 failedDownloaded: 590 file(s) [attempted 591/4550 = 12%, 11 KB/s], 1 failedDownloaded: 603 file(s) [attempted 604/4550 = 13%, 13 KB/s], 1 failedDownloaded: 618 file(s) [attempted 619/4550 = 13%, 130 KB/s], 1 failedDownloaded: 638 file(s) [attempted 639/4550 = 14%, 47 KB/s], 1 failedDownloaded: 655 file(s) [attempted 656/4550 = 14%, 11 KB/s], 1 failedDownloaded: 668 file(s) [attempted 669/4550 = 14%, 239 KB/s], 1 failedDownloaded: 689 file(s) [attempted 690/4550 = 15%, 257 KB/s], 1 failedDownloaded: 712 file(s) [attempted 713/4550 = 15%, 213 KB/s], 1 failedDownloaded: 726 file(s) [attempted 727/4550 = 15%, 27 KB/s], 1 failedDownloaded: 758 file(s) [attempted 759/4550 = 16%, 44 KB/s], 1 failedDownloaded: 772 file(s) [attempted 773/4550 = 16%, 113 KB/s], 1 failedDownloaded: 798 file(s) [attempted 799/4550 = 17%, 80 KB/s], 1 failedDownloaded: 817 file(s) [attempted 818/4550 = 17%, 73 KB/s], 1 failedDownloaded: 828 file(s) [attempted 829/4550 = 18%, 198 KB/s], 1 failedDownloaded: 849 file(s) [attempted 850/4550 = 18%, 118 KB/s], 1 failedDownloaded: 870 file(s) [attempted 871/4550 = 19%, 35 KB/s], 1 failedDownloaded: 886 file(s) [attempted 887/4550 = 19%, 162 KB/s], 1 failedDownloaded: 902 file(s) [attempted 903/4550 = 19%, 15 KB/s], 1 failedDownloaded: 928 file(s) [attempted 929/4550 = 20%, 37 KB/s], 1 failedDownloaded: 942 file(s) [attempted 943/4550 = 20%, 259 KB/s], 1 failedDownloaded: 958 file(s) [attempted 959/4550 = 21%, 180 KB/s], 1 failedDownloaded: 981 file(s) [attempted 982/4550 = 21%, 167 KB/s], 1 failedDownloaded: 999 file(s) [attempted 1000/4550 = 21%, 168 KB/s], 1 failedDownloaded: 1012 file(s) [attempted 1013/4550 = 22%, 24 KB/s], 1 failedDownloaded: 1035 file(s) [attempted 1036/4550 = 22%, 41 KB/s], 1 failedDownloaded: 1050 file(s) [attempted 1051/4550 = 23%, 29 KB/s], 1 failedDownloaded: 1080 file(s) [attempted 1081/4550 = 23%, 49 KB/s], 1 failedDownloaded: 1092 file(s) [attempted 1093/4550 = 24%, 275 KB/s], 1 failedDownloaded: 1104 file(s) [attempted 1105/4550 = 24%, 242 KB/s], 1 failedDownloaded: 1124 file(s) [attempted 1125/4550 = 24%, 162 KB/s], 1 failedDownloaded: 1142 file(s) [attempted 1143/4550 = 25%, 159 KB/s], 1 failedDownloaded: 1158 file(s) [attempted 1159/4550 = 25%, 105 KB/s], 1 failedDownloaded: 1172 file(s) [attempted 1173/4550 = 25%, 107 KB/s], 1 failedDownloaded: 1188 file(s) [attempted 1189/4550 = 26%, 139 KB/s], 1 failedDownloaded: 1202 file(s) [attempted 1203/4550 = 26%, 6 KB/s], 1 failedDownloaded: 1212 file(s) [attempted 1213/4550 = 26%, 66 KB/s], 1 failedDownloaded: 1228 file(s) [attempted 1229/4550 = 27%, 402 KB/s], 1 failedDownloaded: 1242 file(s) [attempted 1243/4550 = 27%, 151 KB/s], 1 failedDownloaded: 1260 file(s) [attempted 1261/4550 = 27%, 277 KB/s], 1 failedDownloaded: 1278 file(s) [attempted 1279/4550 = 28%, 10 KB/s], 1 failedDownloaded: 1297 file(s) [attempted 1298/4550 = 28%, 134 KB/s], 1 failedDownloaded: 1313 file(s) [attempted 1314/4550 = 28%, 55 KB/s], 1 failedDownloaded: 1331 file(s) [attempted 1332/4550 = 29%, 48 KB/s], 1 failedDownloaded: 1350 file(s) [attempted 1351/4550 = 29%, 64 KB/s], 1 failedDownloaded: 1368 file(s) [attempted 1369/4550 = 30%, 92 KB/s], 1 failedDownloaded: 1389 file(s) [attempted 1390/4550 = 30%, 68 KB/s], 1 failedDownloaded: 1405 file(s) [attempted 1406/4550 = 30%, 50 KB/s], 1 failedDownloaded: 1423 file(s) [attempted 1424/4550 = 31%, 77 KB/s], 1 failedDownloaded: 1440 file(s) [attempted 1441/4550 = 31%, 319 KB/s], 1 failedDownloaded: 1458 file(s) [attempted 1459/4550 = 32%, 231 KB/s], 1 failedDownloaded: 1480 file(s) [attempted 1481/4550 = 32%, 94 KB/s], 1 failedDownloaded: 1493 file(s) [attempted 1494/4550 = 32%, 82 KB/s], 1 failedDownloaded: 1511 file(s) [attempted 1512/4550 = 33%, 18 KB/s], 1 failedDownloaded: 1532 file(s) [attempted 1533/4550 = 33%, 289 KB/s], 1 failedDownloaded: 1548 file(s) [attempted 1549/4550 = 34%, 52 KB/s], 1 failedDownloaded: 1572 file(s) [attempted 1573/4550 = 34%, 28 KB/s], 1 failedDownloaded: 1594 file(s) [attempted 1595/4550 = 35%, 47 KB/s], 1 failedDownloaded: 1604 file(s) [attempted 1605/4550 = 35%, 29 KB/s], 1 failedDownloaded: 1629 file(s) [attempted 1630/4550 = 35%, 26 KB/s], 1 failedDownloaded: 1645 file(s) [attempted 1646/4550 = 36%, 71 KB/s], 1 failedDownloaded: 1657 file(s) [attempted 1658/4550 = 36%, 162 KB/s], 1 failedDownloaded: 1680 file(s) [attempted 1681/4550 = 36%, 21 KB/s], 1 failedDownloaded: 1700 file(s) [attempted 1701/4550 = 37%, 161 KB/s], 1 failedDownloaded: 1707 file(s) [attempted 1708/4550 = 37%, 38 KB/s], 1 failedDownloaded: 1742 file(s) [attempted 1743/4550 = 38%, 96 KB/s], 1 failedDownloaded: 1754 file(s) [attempted 1755/4550 = 38%, 106 KB/s], 1 failedDownloaded: 1767 file(s) [attempted 1768/4550 = 38%, 39 KB/s], 1 failedDownloaded: 1788 file(s) [attempted 1789/4550 = 39%, 126 KB/s], 1 failedDownloaded: 1807 file(s) [attempted 1808/4550 = 39%, 186 KB/s], 1 failedDownloaded: 1825 file(s) [attempted 1826/4550 = 40%, 123 KB/s], 1 failedDownloaded: 1846 file(s) [attempted 1847/4550 = 40%, 24 KB/s], 1 failedDownloaded: 1862 file(s) [attempted 1863/4550 = 40%, 168 KB/s], 1 failedDownloaded: 1883 file(s) [attempted 1884/4550 = 41%, 63 KB/s], 1 failedDownloaded: 1899 file(s) [attempted 1900/4550 = 41%, 42 KB/s], 1 failedDownloaded: 1917 file(s) [attempted 1918/4550 = 42%, 393 KB/s], 1 failedDownloaded: 1931 file(s) [attempted 1932/4550 = 42%, 30 KB/s], 1 failedDownloaded: 1954 file(s) [attempted 1955/4550 = 42%, 100 KB/s], 1 failedDownloaded: 1973 file(s) [attempted 1974/4550 = 43%, 97 KB/s], 1 failedDownloaded: 1993 file(s) [attempted 1994/4550 = 43%, 284 KB/s], 1 failedDownloaded: 2016 file(s) [attempted 2017/4550 = 44%, 176 KB/s], 1 failedDownloaded: 2033 file(s) [attempted 2034/4550 = 44%, 245 KB/s], 1 failedDownloaded: 2046 file(s) [attempted 2047/4550 = 44%, 171 KB/s], 1 failedDownloaded: 2070 file(s) [attempted 2071/4550 = 45%, 94 KB/s], 1 failedDownloaded: 2090 file(s) [attempted 2091/4550 = 45%, 149 KB/s], 1 failedDownloaded: 2095 file(s) [attempted 2096/4550 = 46%, 362 KB/s], 1 failedDownloaded: 2109 file(s) [attempted 2110/4550 = 46%, 225 KB/s], 1 failedDownloaded: 2128 file(s) [attempted 2129/4550 = 46%, 8 KB/s], 1 failedDownloaded: 2150 file(s) [attempted 2151/4550 = 47%, 303 KB/s], 1 failedDownloaded: 2162 file(s) [attempted 2163/4550 = 47%, 59 KB/s], 1 failedDownloaded: 2185 file(s) [attempted 2186/4550 = 48%, 260 KB/s], 1 failedDownloaded: 2210 file(s) [attempted 2211/4550 = 48%, 245 KB/s], 1 failedDownloaded: 2217 file(s) [attempted 2218/4550 = 48%, 50 KB/s], 1 failedDownloaded: 2242 file(s) [attempted 2243/4550 = 49%, 92 KB/s], 1 failedDownloaded: 2263 file(s) [attempted 2264/4550 = 49%, 120 KB/s], 1 failedDownloaded: 2272 file(s) [attempted 2273/4550 = 49%, 58 KB/s], 1 failedDownloaded: 2300 file(s) [attempted 2301/4550 = 50%, 210 KB/s], 1 failedDownloaded: 2316 file(s) [attempted 2317/4550 = 50%, 50 KB/s], 1 failedDownloaded: 2330 file(s) [attempted 2331/4550 = 51%, 265 KB/s], 1 failedDownloaded: 2346 file(s) [attempted 2347/4550 = 51%, 489 KB/s], 1 failedDownloaded: 2369 file(s) [attempted 2370/4550 = 52%, 134 KB/s], 1 failedDownloaded: 2385 file(s) [attempted 2386/4550 = 52%, 429 KB/s], 1 failedDownloaded: 2402 file(s) [attempted 2403/4550 = 52%, 100 KB/s], 1 failedDownloaded: 2425 file(s) [attempted 2426/4550 = 53%, 241 KB/s], 1 failedDownloaded: 2439 file(s) [attempted 2440/4550 = 53%, 17 KB/s], 1 failedDownloaded: 2452 file(s) [attempted 2453/4550 = 53%, 20 KB/s], 1 failedDownloaded: 2475 file(s) [attempted 2476/4550 = 54%, 197 KB/s], 1 failedDownloaded: 2492 file(s) [attempted 2493/4550 = 54%, 26 KB/s], 1 failedDownloaded: 2505 file(s) [attempted 2506/4550 = 55%, 537 KB/s], 1 failedDownloaded: 2526 file(s) [attempted 2527/4550 = 55%, 80 KB/s], 1 failedDownloaded: 2549 file(s) [attempted 2550/4550 = 56%, 351 KB/s], 1 failedDownloaded: 2558 file(s) [attempted 2559/4550 = 56%, 87 KB/s], 1 failedDownloaded: 2579 file(s) [attempted 2580/4550 = 56%, 11 KB/s], 1 failedDownloaded: 2605 file(s) [attempted 2606/4550 = 57%, 294 KB/s], 1 failedDownloaded: 2614 file(s) [attempted 2615/4550 = 57%, 104 KB/s], 1 failedDownloaded: 2630 file(s) [attempted 2631/4550 = 57%, 8 KB/s], 1 failedDownloaded: 2658 file(s) [attempted 2659/4550 = 58%, 154 KB/s], 1 failedDownloaded: 2665 file(s) [attempted 2666/4550 = 58%, 84 KB/s], 1 failedDownloaded: 2684 file(s) [attempted 2685/4550 = 59%, 45 KB/s], 1 failedDownloaded: 2708 file(s) [attempted 2709/4550 = 59%, 167 KB/s], 1 failedDownloaded: 2720 file(s) [attempted 2721/4550 = 59%, 68 KB/s], 1 failedDownloaded: 2745 file(s) [attempted 2746/4550 = 60%, 141 KB/s], 1 failedDownloaded: 2768 file(s) [attempted 2769/4550 = 60%, 56 KB/s], 1 failedDownloaded: 2787 file(s) [attempted 2788/4550 = 61%, 406 KB/s], 1 failedDownloaded: 2803 file(s) [attempted 2804/4550 = 61%, 82 KB/s], 1 failedDownloaded: 2826 file(s) [attempted 2827/4550 = 62%, 119 KB/s], 1 failedDownloaded: 2840 file(s) [attempted 2841/4550 = 62%, 160 KB/s], 1 failedDownloaded: 2856 file(s) [attempted 2857/4550 = 62%, 59 KB/s], 1 failedDownloaded: 2872 file(s) [attempted 2873/4550 = 63%, 58 KB/s], 1 failedDownloaded: 2895 file(s) [attempted 2896/4550 = 63%, 43 KB/s], 1 failedDownloaded: 2907 file(s) [attempted 2908/4550 = 63%, 70 KB/s], 1 failedDownloaded: 2923 file(s) [attempted 2924/4550 = 64%, 222 KB/s], 1 failedDownloaded: 2946 file(s) [attempted 2947/4550 = 64%, 105 KB/s], 1 failedDownloaded: 2960 file(s) [attempted 2961/4550 = 65%, 77 KB/s], 1 failedDownloaded: 2976 file(s) [attempted 2977/4550 = 65%, 38 KB/s], 1 failedDownloaded: 2994 file(s) [attempted 2995/4550 = 65%, 163 KB/s], 1 failedDownloaded: 3017 file(s) [attempted 3018/4550 = 66%, 64 KB/s], 1 failedDownloaded: 3029 file(s) [attempted 3030/4550 = 66%, 173 KB/s], 1 failedDownloaded: 3045 file(s) [attempted 3046/4550 = 66%, 25 KB/s], 1 failedDownloaded: 3070 file(s) [attempted 3071/4550 = 67%, 128 KB/s], 1 failedDownloaded: 3084 file(s) [attempted 3085/4550 = 67%, 438 KB/s], 1 failedDownloaded: 3100 file(s) [attempted 3101/4550 = 68%, 208 KB/s], 1 failedDownloaded: 3121 file(s) [attempted 3122/4550 = 68%, 62 KB/s], 1 failedDownloaded: 3132 file(s) [attempted 3133/4550 = 68%, 223 KB/s], 1 failedDownloaded: 3144 file(s) [attempted 3145/4550 = 69%, 795 KB/s], 1 failedDownloaded: 3165 file(s) [attempted 3166/4550 = 69%, 115 KB/s], 1 failedDownloaded: 3183 file(s) [attempted 3184/4550 = 69%, 233 KB/s], 1 failedDownloaded: 3195 file(s) [attempted 3196/4550 = 70%, 111 KB/s], 1 failedDownloaded: 3223 file(s) [attempted 3224/4550 = 70%, 15 KB/s], 1 failedDownloaded: 3241 file(s) [attempted 3242/4550 = 71%, 18 KB/s], 1 failedDownloaded: 3250 file(s) [attempted 3251/4550 = 71%, 118 KB/s], 1 failedDownloaded: 3271 file(s) [attempted 3272/4550 = 71%, 28 KB/s], 1 failedDownloaded: 3287 file(s) [attempted 3288/4550 = 72%, 390 KB/s], 1 failedDownloaded: 3308 file(s) [attempted 3309/4550 = 72%, 329 KB/s], 1 failedDownloaded: 3324 file(s) [attempted 3325/4550 = 73%, 153 KB/s], 1 failedDownloaded: 3343 file(s) [attempted 3344/4550 = 73%, 181 KB/s], 1 failedDownloaded: 3363 file(s) [attempted 3364/4550 = 73%, 106 KB/s], 1 failedDownloaded: 3377 file(s) [attempted 3378/4550 = 74%, 191 KB/s], 1 failedDownloaded: 3396 file(s) [attempted 3397/4550 = 74%, 19 KB/s], 1 failedDownloaded: 3421 file(s) [attempted 3422/4550 = 75%, 238 KB/s], 1 failedDownloaded: 3436 file(s) [attempted 3437/4550 = 75%, 18 KB/s], 1 failedDownloaded: 3449 file(s) [attempted 3450/4550 = 75%, 57 KB/s], 1 failedDownloaded: 3469 file(s) [attempted 3470/4550 = 76%, 104 KB/s], 1 failedDownloaded: 3486 file(s) [attempted 3487/4550 = 76%, 69 KB/s], 1 failedDownloaded: 3504 file(s) [attempted 3505/4550 = 77%, 27 KB/s], 1 failedDownloaded: 3529 file(s) [attempted 3530/4550 = 77%, 84 KB/s], 1 failedDownloaded: 3543 file(s) [attempted 3544/4550 = 77%, 125 KB/s], 1 failedDownloaded: 3557 file(s) [attempted 3558/4550 = 78%, 37 KB/s], 1 failedDownloaded: 3573 file(s) [attempted 3574/4550 = 78%, 24 KB/s], 1 failedDownloaded: 3596 file(s) [attempted 3597/4550 = 79%, 562 KB/s], 1 failedDownloaded: 3615 file(s) [attempted 3616/4550 = 79%, 48 KB/s], 1 failedDownloaded: 3638 file(s) [attempted 3639/4550 = 79%, 113 KB/s], 1 failedDownloaded: 3654 file(s) [attempted 3655/4550 = 80%, 27 KB/s], 1 failedDownloaded: 3666 file(s) [attempted 3667/4550 = 80%, 22 KB/s], 1 failedDownloaded: 3686 file(s) [attempted 3687/4550 = 81%, 330 KB/s], 1 failedDownloaded: 3702 file(s) [attempted 3703/4550 = 81%, 18 KB/s], 1 failedDownloaded: 3723 file(s) [attempted 3724/4550 = 81%, 9 KB/s], 1 failedDownloaded: 3730 file(s) [attempted 3731/4550 = 82%, 20 KB/s], 1 failedDownloaded: 3759 file(s) [attempted 3760/4550 = 82%, 116 KB/s], 1 failedDownloaded: 3776 file(s) [attempted 3777/4550 = 83%, 184 KB/s], 1 failedDownloaded: 3792 file(s) [attempted 3793/4550 = 83%, 130 KB/s], 1 failedDownloaded: 3822 file(s) [attempted 3823/4550 = 84%, 231 KB/s], 1 failedDownloaded: 3832 file(s) [attempted 3833/4550 = 84%, 63 KB/s], 1 failedDownloaded: 3843 file(s) [attempted 3844/4550 = 84%, 155 KB/s], 1 failedDownloaded: 3875 file(s) [attempted 3876/4550 = 85%, 87 KB/s], 1 failedDownloaded: 3885 file(s) [attempted 3886/4550 = 85%, 33 KB/s], 1 failedDownloaded: 3899 file(s) [attempted 3900/4550 = 85%, 125 KB/s], 1 failedDownloaded: 3917 file(s) [attempted 3918/4550 = 86%, 121 KB/s], 1 failedDownloaded: 3938 file(s) [attempted 3939/4550 = 86%, 137 KB/s], 1 failedDownloaded: 3949 file(s) [attempted 3950/4550 = 86%, 225 KB/s], 1 failedDownloaded: 3965 file(s) [attempted 3966/4550 = 87%, 7 KB/s], 1 failedDownloaded: 3991 file(s) [attempted 3992/4550 = 87%, 277 KB/s], 1 failedDownloaded: 4005 file(s) [attempted 4006/4550 = 88%, 11 KB/s], 1 failedDownloaded: 4037 file(s) [attempted 4038/4550 = 88%, 52 KB/s], 1 failedDownloaded: 4051 file(s) [attempted 4052/4550 = 89%, 11 KB/s], 1 failedDownloaded: 4055 file(s) [attempted 4056/4550 = 89%, 9 KB/s], 1 failedDownloaded: 4088 file(s) [attempted 4089/4550 = 89%, 14 KB/s], 1 failedDownloaded: 4097 file(s) [attempted 4098/4550 = 90%, 38 KB/s], 1 failedDownloaded: 4111 file(s) [attempted 4112/4550 = 90%, 28 KB/s], 1 failedDownloaded: 4131 file(s) [attempted 4132/4550 = 90%, 35 KB/s], 1 failedDownloaded: 4154 file(s) [attempted 4155/4550 = 91%, 83 KB/s], 1 failedDownloaded: 4171 file(s) [attempted 4172/4550 = 91%, 98 KB/s], 1 failedDownloaded: 4184 file(s) [attempted 4185/4550 = 91%, 41 KB/s], 1 failedDownloaded: 4208 file(s) [attempted 4209/4550 = 92%, 90 KB/s], 1 failedDownloaded: 4228 file(s) [attempted 4229/4550 = 92%, 59 KB/s], 1 failedDownloaded: 4247 file(s) [attempted 4248/4550 = 93%, 67 KB/s], 1 failedDownloaded: 4263 file(s) [attempted 4264/4550 = 93%, 22 KB/s], 1 failedDownloaded: 4281 file(s) [attempted 4282/4550 = 94%, 96 KB/s], 1 failedDownloaded: 4304 file(s) [attempted 4305/4550 = 94%, 125 KB/s], 1 failedDownloaded: 4321 file(s) [attempted 4322/4550 = 94%, 52 KB/s], 1 failedDownloaded: 4337 file(s) [attempted 4338/4550 = 95%, 158 KB/s], 1 failedDownloaded: 4355 file(s) [attempted 4356/4550 = 95%, 184 KB/s], 1 failedDownloaded: 4376 file(s) [attempted 4377/4550 = 96%, 82 KB/s], 1 failedDownloaded: 4387 file(s) [attempted 4388/4550 = 96%, 315 KB/s], 1 failedDownloaded: 4406 file(s) [attempted 4407/4550 = 96%, 196 KB/s], 1 failedDownloaded: 4429 file(s) [attempted 4430/4550 = 97%, 76 KB/s], 1 failedDownloaded: 4445 file(s) [attempted 4446/4550 = 97%, 168 KB/s], 1 failedDownloaded: 4447 file(s) [attempted 4448/4550 = 97%, 427 KB/s], 1 failedDownloaded: 4482 file(s) [attempted 4483/4550 = 98%, 195 KB/s], 1 failedDownloaded: 4491 file(s) [attempted 4492/4550 = 98%, 43 KB/s], 1 failedDownloaded: 4510 file(s) [attempted 4511/4550 = 99%, 89 KB/s], 1 failedDownloaded: 4527 file(s) [attempted 4528/4550 = 99%, 744 KB/s], 1 failedDownloaded: 4540 file(s) [attempted 4541/4550 = 99%, 585 KB/s], 1 failedDownloaded: 4542 file(s) [attempted 4543/4550 = 99%, 16 KB/s], 1 failedDownloaded: 4544 file(s) [attempted 4545/4550 = 99%, 31 KB/s], 1 failedDownloaded: 4547 file(s) [attempted 4548/4550 = 99%, 60 KB/s], 1 failedDownloaded: 4549 file(s) [attempted 4550/4550 = 100%, 60 KB/s], 1 failed
+[LOCAL_ROOT]\Complex-Estimation-Lean-CleanCheckout-20261203\_cache\mathlib\d218795389d2e5dd.ltar.part: Transfer failed (error code: 0): schannel: next InitializeSecurityContext failed: SEC_E_INVALID_TOKEN (0x80090308) - �����ṩ�ı�־��Ч
+1 download(s) failed
+error: mathlib: failed to fetch cache
+
+Exit code: 1
+
+Working directory: [LOCAL_ROOT]\Complex-Estimation-Lean-CleanCheckout-20261203\Complex-Estimation-Lean-PreRelease-v1\downstream
+Command: [LOCAL_ROOT]\Complex-Estimation-Lean-CleanCheckout-20261203\_toolchain\lean-4.24.0-windows\bin\lake.exe exe cache get Mathlib.Algebra.QuadraticDiscriminant Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Continuity Mathlib.Analysis.CStarAlgebra.Matrix Mathlib.Analysis.Calculus.Deriv.Slope Mathlib.Analysis.Convex.Combination Mathlib.Analysis.InnerProductSpace.JointEigenspace Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional Mathlib.Analysis.Matrix.Order Mathlib.LinearAlgebra.FiniteDimensional.Lemmas Mathlib.LinearAlgebra.Matrix.Hermitian Mathlib.LinearAlgebra.Matrix.Kronecker Mathlib.LinearAlgebra.Matrix.NonsingularInverse Mathlib.LinearAlgebra.Matrix.PosDef Mathlib.LinearAlgebra.Matrix.Rank Mathlib.LinearAlgebra.Matrix.Trace Mathlib.MeasureTheory.Function.AEEqOfIntegral Mathlib.MeasureTheory.Function.L2Space Mathlib.MeasureTheory.Function.SimpleFuncDenseLp Mathlib.MeasureTheory.VectorMeasure.Basic Mathlib.MeasureTheory.VectorMeasure.Decomposition.RadonNikodym Mathlib.Tactic.Linarith Mathlib.Tactic.LinearCombination Mathlib.Tactic.Module Mathlib.Tactic.NormNum Mathlib.Tactic.Ring
+
+Current branch: HEAD
+Using cache (Azure) from origin: leanprover-community/mathlib4
+No files to download
+Decompressing 2785 file(s)
+Unpacked in 15179 ms
+Completed successfully!
+
+Exit code: 0
+
+Working directory: [LOCAL_ROOT]\Complex-Estimation-Lean-CleanCheckout-20261203\Complex-Estimation-Lean-PreRelease-v1\downstream
+Command: [LOCAL_ROOT]\Complex-Estimation-Lean-CleanCheckout-20261203\_toolchain\lean-4.24.0-windows\bin\lake.exe build
+
+ℹ [2439/2526] Replayed ComplexEstimation.Cones.PPTBasics
+info: ComplexEstimation/Cones/PPTBasics.lean:36:0: 'ComplexEstimation.normalized_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/PPTBasics.lean:37:0: 'ComplexEstimation.normalized_schur_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2440/2526] Replayed ComplexEstimation.LinearAlgebra.ComplexAlgebra
+warning: ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean:15:0: automatically included section variable(s) unused in theorem `ComplexEstimation.complexEstimator_adjoint`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean:25:65: This simp argument is unused:
+  mul_sub
+
+Hint: Omit it from the simp argument list.
+  simp [complexEstimator, secondMoment, commutatorTerm, sub_mul, m̵u̵l̵_̵s̵u̵b̵,̵
+  ̵ ̵ ̵ ̵ ̵add_mul, mul_add, Matrix.smul_mul,
+  ̲  ̲ ̲ ̲Matrix.mul_smul, smul_smul, smul_add, smul_sub, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean:26:4: This simp argument is unused:
+  add_mul
+
+Hint: Omit it from the simp argument list.
+  simp [complexEstimator, secondMoment, commutatorTerm, sub_mul, mul_sub,
+  ̵  ̵ ̵ ̵a̵d̵d̵_̵mul,̵ ̵m̵u̵l̵_add, Matrix.smul_mul,
+  ̲  ̲ ̲ ̲Matrix.mul_smul, smul_smul, smul_add, smul_sub, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean:26:22: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  simp [complexEstimator, secondMoment, commutatorTerm, sub_mul, mul_sub, add_mul, mul_add,
+  ̲  ̲ ̲ ̲M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵m̵u̵l̵,̵ ̵Matrix.mul_smul, smul_smul, smul_add, smul_sub, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean:26:39: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  simp [complexEstimator, secondMoment, commutatorTerm, sub_mul, mul_sub, add_mul, mul_add,
+  ̲  ̲ ̲ ̲Matrix.smul_mul, M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵s̵m̵u̵l̵,̵ ̵smul_smul, smul_add, smul_sub, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean:26:67: This simp argument is unused:
+  smul_add
+
+Hint: Omit it from the simp argument list.
+  simp [complexEstimator, secondMoment, commutatorTerm, sub_mul, mul_sub, add_mul, mul_add,
+  ̲  ̲ ̲ ̲Matrix.smul_mul, Matrix.mul_smul, smul_smul, s̵m̵u̵l̵_̵a̵d̵d̵,̵ ̵smul_sub, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean:26:96: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean:33:56: This simp argument is unused:
+  sub_mul
+
+Hint: Omit it from the simp argument list.
+  simp [complexEstimator, secondMoment, commutatorTerm, s̵u̵b̵_̵mul,̵ ̵m̵u̵l̵_sub,
+  ̵  ̵ ̵ ̵add_mul, mul_add, Matrix.smul_mul,
+  ̲  ̲ ̲ ̲Matrix.mul_smul, smul_smul, smul_add, smul_sub, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean:34:13: This simp argument is unused:
+  mul_add
+
+Hint: Omit it from the simp argument list.
+  simp [complexEstimator, secondMoment, commutatorTerm, sub_mul, mul_sub,
+  ̵  ̵ ̵ ̵add_̵m̵u̵l̵_̲m̲u̲l̲, m̵u̵l̵_̵a̵d̵d̵,̵ ̵Matrix.smul_mul,
+  ̲  ̲ ̲ ̲Matrix.mul_smul, smul_smul, smul_add, smul_sub, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean:34:22: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  simp [complexEstimator, secondMoment, commutatorTerm, sub_mul, mul_sub, add_mul, mul_add,
+  ̲  ̲ ̲ ̲M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵m̵u̵l̵,̵ ̵Matrix.mul_smul, smul_smul, smul_add, smul_sub, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean:34:39: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  simp [complexEstimator, secondMoment, commutatorTerm, sub_mul, mul_sub, add_mul, mul_add,
+  ̲  ̲ ̲ ̲Matrix.smul_mul, M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵s̵m̵u̵l̵,̵ ̵smul_smul, smul_add, smul_sub, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean:34:96: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean:41:0: automatically included section variable(s) unused in theorem `ComplexEstimation.commutatorTerm_hermitian`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean:45:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean:56:0: 'ComplexEstimation.complexEstimator_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean:57:0: 'ComplexEstimation.estimator_adjoint_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean:58:0: 'ComplexEstimation.estimator_mul_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean:59:0: 'ComplexEstimation.secondMoment_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean:60:0: 'ComplexEstimation.commutatorTerm_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean:61:0: 'ComplexEstimation.secondMoment_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2441/2526] Replayed ComplexEstimation.Cones.PPTCone
+warning: ComplexEstimation/Cones/PPTCone.lean:27:0: automatically included section variable(s) unused in theorem `ComplexEstimation.partialTranspose_fromBlocks`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Cones/PPTCone.lean:33:0: automatically included section variable(s) unused in theorem `ComplexEstimation.partialTranspose_involutive`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Cones/PPTCone.lean:38:0: automatically included section variable(s) unused in theorem `ComplexEstimation.partialTranspose_add`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Cones/PPTCone.lean:43:0: automatically included section variable(s) unused in theorem `ComplexEstimation.partialTranspose_smul`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Cones/PPTCone.lean:53:0: automatically included section variable(s) unused in theorem `ComplexEstimation.moment_hermitian`:
+  [Fintype n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ComplexEstimation/Cones/PPTCone.lean:83:0: 'ComplexEstimation.partialTranspose_fromBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/PPTCone.lean:84:0: 'ComplexEstimation.partialTranspose_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/PPTCone.lean:85:0: 'ComplexEstimation.partialTranspose_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/PPTCone.lean:86:0: 'ComplexEstimation.partialTranspose_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/PPTCone.lean:87:0: 'ComplexEstimation.moment_partialTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/PPTCone.lean:88:0: 'ComplexEstimation.moment_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/PPTCone.lean:89:0: 'ComplexEstimation.normalizedPPT_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/PPTCone.lean:90:0: 'ComplexEstimation.estimatorPPT_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/PPTCone.lean:91:0: 'ComplexEstimation.estimatorPPT_completion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2516/2526] Replayed ComplexEstimation.TraceNorm.SpectralTrace
+info: ComplexEstimation/TraceNorm/SpectralTrace.lean:109:0: 'ComplexEstimation.real_diag_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/SpectralTrace.lean:110:0: 'ComplexEstimation.spectralAbs_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/SpectralTrace.lean:111:0: 'ComplexEstimation.spectralAbs_sub_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/SpectralTrace.lean:112:0: 'ComplexEstimation.spectralAbs_add_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/SpectralTrace.lean:113:0: 'ComplexEstimation.spectralAbs_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/SpectralTrace.lean:114:0: 'ComplexEstimation.hermitianTraceNorm_le_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/SpectralTrace.lean:115:0: 'ComplexEstimation.unweighted_completion_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2517/2526] Replayed ComplexEstimation.TraceNorm.SquareRootTrace
+info: ComplexEstimation/TraceNorm/SquareRootTrace.lean:57:0: 'ComplexEstimation.sqrtSandwich_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/SquareRootTrace.lean:58:0: 'ComplexEstimation.sqrtSandwich_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/SquareRootTrace.lean:59:0: 'ComplexEstimation.trace_sqrtSandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/SquareRootTrace.lean:60:0: 'ComplexEstimation.realTrace_product_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/SquareRootTrace.lean:61:0: 'ComplexEstimation.realTrace_product_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/SquareRootTrace.lean:62:0: 'ComplexEstimation.weighted_completion_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2518/2526] Replayed ComplexEstimation.Cones.SEPCone
+warning: ComplexEstimation/Cones/SEPCone.lean:21:0: automatically included section variable(s) unused in theorem `ComplexEstimation.tensorBlock_eq_kronecker`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Cones/SEPCone.lean:48:0: automatically included section variable(s) unused in theorem `ComplexEstimation.psd_finite_sum`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Cones/SEPCone.lean:59:0: automatically included section variable(s) unused in theorem `ComplexEstimation.partialTranspose_sum`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Cones/SEPCone.lean:87:0: automatically included section variable(s) unused in theorem `ComplexEstimation.auxiliaryMoment_tensor`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Cones/SEPCone.lean:92:0: automatically included section variable(s) unused in theorem `ComplexEstimation.sum_fromBlocks`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ComplexEstimation/Cones/SEPCone.lean:123:0: 'ComplexEstimation.tensorBlock_eq_kronecker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/SEPCone.lean:124:0: 'ComplexEstimation.kronecker_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/SEPCone.lean:125:0: 'ComplexEstimation.tensorBlock_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/SEPCone.lean:126:0: 'ComplexEstimation.partialTranspose_tensorBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/SEPCone.lean:127:0: 'ComplexEstimation.psd_finite_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/SEPCone.lean:128:0: 'ComplexEstimation.partialTranspose_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/SEPCone.lean:129:0: 'ComplexEstimation.sep_implies_ppt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/SEPCone.lean:130:0: 'ComplexEstimation.auxiliaryMoment_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/SEPCone.lean:131:0: 'ComplexEstimation.auxiliaryMoment_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/SEPCone.lean:132:0: 'ComplexEstimation.sum_fromBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/SEPCone.lean:133:0: 'ComplexEstimation.physical_moment_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/SEPCone.lean:134:0: 'ComplexEstimation.physical_moment_isSEP' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2526/2689] Replayed ComplexEstimation.Cones.SEPRefinement
+warning: ComplexEstimation/Cones/SEPRefinement.lean:26:0: automatically included section variable(s) unused in theorem `ComplexEstimation.tensorBlock_sum_left`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ComplexEstimation/Cones/SEPRefinement.lean:54:0: 'ComplexEstimation.auxiliary_psd_rankOne_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/SEPRefinement.lean:55:0: 'ComplexEstimation.tensorBlock_sum_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/SEPRefinement.lean:56:0: 'ComplexEstimation.sep_rankOne_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2527/2689] Replayed ComplexEstimation.Cones.SEPReconstruction
+warning: ComplexEstimation/Cones/SEPReconstruction.lean:29:36: This simp argument is unused:
+  StarMul.star_mul
+
+Hint: Omit it from the simp argument list.
+  simp [reconstructedEstimator, S̵t̵a̵r̵M̵u̵l̵.̵s̵t̵a̵r̵_̵m̵u̵l̵,̵ ̵star_inv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ComplexEstimation/Cones/SEPReconstruction.lean:29:54: This simp argument is unused:
+  star_inv
+
+Hint: Omit it from the simp argument list.
+  simp [reconstructedEstimator, StarMul.star_mul,̵ ̵s̵t̵a̵r̵_̵i̵n̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ComplexEstimation/Cones/SEPReconstruction.lean:33:0: automatically included section variable(s) unused in theorem `ComplexEstimation.reconstructedEffect_psd`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Cones/SEPReconstruction.lean:37:0: automatically included section variable(s) unused in theorem `ComplexEstimation.zeroComponentSlack_psd`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Cones/SEPReconstruction.lean:44:0: automatically included section variable(s) unused in theorem `ComplexEstimation.reconstructed_first_term`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Cones/SEPReconstruction.lean:48:0: automatically included section variable(s) unused in theorem `ComplexEstimation.reconstructed_second_term`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ComplexEstimation/Cones/SEPReconstruction.lean:109:0: 'ComplexEstimation.reconstruction_first_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/SEPReconstruction.lean:110:0: 'ComplexEstimation.reconstruction_second_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/SEPReconstruction.lean:111:0: 'ComplexEstimation.reconstructedEffect_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/SEPReconstruction.lean:112:0: 'ComplexEstimation.zeroComponentSlack_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/SEPReconstruction.lean:113:0: 'ComplexEstimation.reconstructed_first_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/SEPReconstruction.lean:114:0: 'ComplexEstimation.reconstructed_second_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/SEPReconstruction.lean:115:0: 'ComplexEstimation.sep_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2528/2689] Replayed ComplexEstimation.TraceNorm.TraceNormVariational
+info: ComplexEstimation/TraceNorm/TraceNormVariational.lean:93:0: 'ComplexEstimation.fullrank_completion_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/TraceNormVariational.lean:94:0: 'ComplexEstimation.fullrank_completion_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/TraceNormVariational.lean:95:0: 'ComplexEstimation.fullrank_completion_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/TraceNormVariational.lean:96:0: 'ComplexEstimation.regularized_completion_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2529/2689] Replayed ComplexEstimation.TraceNorm.TraceNormBridge
+info: ComplexEstimation/TraceNorm/TraceNormBridge.lean:49:0: 'ComplexEstimation.spectralAbs_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/TraceNormBridge.lean:50:0: 'ComplexEstimation.spectralAbs_eq_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/TraceNormBridge.lean:51:0: 'ComplexEstimation.matrixTraceNorm_eq_eigen_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/TraceNormBridge.lean:52:0: 'ComplexEstimation.matrixTraceNorm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2804/2855] Replayed ComplexEstimation.TraceNorm.TraceNormContinuity
+warning: ComplexEstimation/TraceNorm/TraceNormContinuity.lean:39:0: automatically included section variable(s) unused in theorem `ComplexEstimation.continuous_realTrace`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ComplexEstimation/TraceNorm/TraceNormContinuity.lean:54:0: 'ComplexEstimation.matrix_sqrt_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/TraceNormContinuity.lean:55:0: 'ComplexEstimation.continuous_realTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/TraceNormContinuity.lean:56:0: 'ComplexEstimation.matrixTraceNorm_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2805/2855] Replayed ComplexEstimation.TraceNorm.TraceNormCompletion
+info: ComplexEstimation/TraceNorm/TraceNormCompletion.lean:78:0: 'ComplexEstimation.weighted_traceNorm_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/TraceNormCompletion.lean:79:0: 'ComplexEstimation.fullrank_traceNorm_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/TraceNormCompletion.lean:80:0: 'ComplexEstimation.regularized_traceNorm_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/TraceNormCompletion.lean:81:0: 'ComplexEstimation.completionValues_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/TraceNormCompletion.lean:82:0: 'ComplexEstimation.completionValues_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/TraceNorm/TraceNormCompletion.lean:83:0: 'ComplexEstimation.traceNorm_completion_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2806/2855] Replayed ComplexEstimation.Cones.ExactConeFormulations
+info: ComplexEstimation/Cones/ExactConeFormulations.lean:79:0: 'ComplexEstimation.physicalSecondMoment_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/ExactConeFormulations.lean:80:0: 'ComplexEstimation.sep_moment_second_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/ExactConeFormulations.lean:81:0: 'ComplexEstimation.physical_value_is_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/ExactConeFormulations.lean:82:0: 'ComplexEstimation.sep_value_has_physical_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/ExactConeFormulations.lean:83:0: 'ComplexEstimation.finitePhysicalValues_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/ExactConeFormulations.lean:84:0: 'ComplexEstimation.sepProgramValues_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/ExactConeFormulations.lean:85:0: 'ComplexEstimation.finite_tight_sep_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2807/2855] Replayed ComplexEstimation.Blocks.CommonBlockExactness
+warning: ComplexEstimation/Blocks/CommonBlockExactness.lean:23:0: automatically included section variable(s) unused in theorem `ComplexEstimation.auxiliaryLift_hermitian`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Blocks/CommonBlockExactness.lean:27:0: automatically included section variable(s) unused in theorem `ComplexEstimation.auxiliaryLift_conjugate_fromBlocks`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Blocks/CommonBlockExactness.lean:72:0: automatically included section variable(s) unused in theorem `ComplexEstimation.quantumPinch_adjoint`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ComplexEstimation/Blocks/CommonBlockExactness.lean:129:0: 'ComplexEstimation.auxiliaryLift_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/CommonBlockExactness.lean:130:0: 'ComplexEstimation.auxiliaryLift_conjugate_fromBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/CommonBlockExactness.lean:131:0: 'ComplexEstimation.subsystemPinch_fromBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/CommonBlockExactness.lean:132:0: 'ComplexEstimation.subsystemPinch_partialTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/CommonBlockExactness.lean:133:0: 'ComplexEstimation.subsystemPinch_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/CommonBlockExactness.lean:134:0: 'ComplexEstimation.subsystemPinch_ppt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/CommonBlockExactness.lean:135:0: 'ComplexEstimation.quantumPinch_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/CommonBlockExactness.lean:136:0: 'ComplexEstimation.quantumPinch_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/CommonBlockExactness.lean:137:0: 'ComplexEstimation.subsystemPinch_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/CommonBlockExactness.lean:138:0: 'ComplexEstimation.quantumPinch_trace_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/CommonBlockExactness.lean:139:0: 'ComplexEstimation.common_block_pinching_preserves_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2808/2855] Replayed ComplexEstimation.Blocks.BlockReassembly
+warning: ComplexEstimation/Blocks/BlockReassembly.lean:17:0: automatically included section variable(s) unused in theorem `ComplexEstimation.embedQuantum_tensorBlock`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Blocks/BlockReassembly.lean:37:0: automatically included section variable(s) unused in theorem `ComplexEstimation.sep_finite_sum`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ComplexEstimation/Blocks/BlockReassembly.lean:69:0: 'ComplexEstimation.embedQuantum_tensorBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/BlockReassembly.lean:70:0: 'ComplexEstimation.sep_quantum_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/BlockReassembly.lean:71:0: 'ComplexEstimation.sep_finite_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/BlockReassembly.lean:72:0: 'ComplexEstimation.blockwise_sep_reassembly_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2809/2855] Replayed ComplexEstimation.Blocks.QuantumCompression
+warning: ComplexEstimation/Blocks/QuantumCompression.lean:10:0: automatically included section variable(s) unused in theorem `ComplexEstimation.embedQuantum_fromBlocks`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Blocks/QuantumCompression.lean:32:0: automatically included section variable(s) unused in theorem `ComplexEstimation.embedQuantum_compression`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ComplexEstimation/Blocks/QuantumCompression.lean:54:0: 'ComplexEstimation.embedQuantum_fromBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/QuantumCompression.lean:55:0: 'ComplexEstimation.embedQuantum_partialTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/QuantumCompression.lean:56:0: 'ComplexEstimation.embedQuantum_ppt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/QuantumCompression.lean:57:0: 'ComplexEstimation.embedQuantum_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/QuantumCompression.lean:58:0: 'ComplexEstimation.compressed_moment_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2811/2855] Replayed ComplexEstimation.Cones.RealComplexAffine
+warning: ComplexEstimation/Cones/RealComplexAffine.lean:13:0: automatically included section variable(s) unused in theorem `ComplexEstimation.realEstimatorPart_hermitian`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Cones/RealComplexAffine.lean:18:0: automatically included section variable(s) unused in theorem `ComplexEstimation.imagEstimatorPart_hermitian`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Cones/RealComplexAffine.lean:22:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ComplexEstimation/Cones/RealComplexAffine.lean:24:0: automatically included section variable(s) unused in theorem `ComplexEstimation.estimator_parts_reconstruct`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Cones/RealComplexAffine.lean:34:0: automatically included section variable(s) unused in theorem `ComplexEstimation.hermitian_trace_product_real`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Cones/RealComplexAffine.lean:63:36: This simp argument is unused:
+  Matrix.mul_sub
+
+Hint: Omit it from the simp argument list.
+  simp only [ComplexAffine, complexEstimator, wirtingerMinus, wirtingerPlus, ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲d̲d̲,̲
+      Matrix.m̵u̵l̵_̵add,̵ ̵M̵a̵t̵r̵i̵x̵.̵a̵d̵d̵_mul, Matrix.m̵u̵l̵_̵sub,̵ ̵M̵a̵t̵r̵i̵x̵.̵s̵u̵b̵_mul,
+  ̵  ̵ ̵ ̵Matrix.mul_smul, Matrix.smul_mul, Matrix.trace_add,
+  ̲  ̲ ̲ ̲Matrix.trace_sub, Matrix.trace_smul,
+  ̵  ̵ ̵ ̵smul_eq_mul, hermitian_trace_product_real hρ hX₁,
+  ̲  ̲ ̲ ̲hermitian_trace_product_real hρ hX₂,
+  ̵  ̵ ̵ ̵hermitian_trace_product_real hE₁ hX₁,
+  ̲  ̲ ̲ ̲hermitian_trace_product_real hE₁ hX₂,
+  ̵  ̵ ̵ ̵hermitian_trace_product_real hE₂ hX₁,
+  ̲  ̲ ̲ ̲hermitian_trace_product_real hE₂ hX₂]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: ComplexEstimation/Cones/RealComplexAffine.lean:79:0: 'ComplexEstimation.realEstimatorPart_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/RealComplexAffine.lean:80:0: 'ComplexEstimation.imagEstimatorPart_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/RealComplexAffine.lean:81:0: 'ComplexEstimation.estimator_parts_reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/RealComplexAffine.lean:82:0: 'ComplexEstimation.hermitian_trace_product_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/RealComplexAffine.lean:83:0: 'ComplexEstimation.real_complex_affine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2812/2855] Replayed ComplexEstimation.Blocks.CommonBlockTangents
+warning: ComplexEstimation/Blocks/CommonBlockTangents.lean:11:0: automatically included section variable(s) unused in theorem `ComplexEstimation.commute_linear_tangents`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ComplexEstimation/Blocks/CommonBlockTangents.lean:39:0: 'ComplexEstimation.commute_linear_tangents' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/CommonBlockTangents.lean:40:0: 'ComplexEstimation.common_block_pinching_from_real_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2813/2855] Replayed ComplexEstimation.Cones.PPTObjective
+info: ComplexEstimation/Cones/PPTObjective.lean:67:0: 'ComplexEstimation.completion_value_to_ppt_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/PPTObjective.lean:68:0: 'ComplexEstimation.ppt_fixed_value_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/PPTObjective.lean:69:0: 'ComplexEstimation.ppt_fixed_estimator_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2814/2855] Replayed ComplexEstimation.Cones.NagaokaConeFormulation
+info: ComplexEstimation/Cones/NagaokaConeFormulation.lean:94:0: 'ComplexEstimation.fixed_ppt_values_subset_program' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/NagaokaConeFormulation.lean:95:0: 'ComplexEstimation.pptProgramValues_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/NagaokaConeFormulation.lean:96:0: 'ComplexEstimation.nagaokaProgramValues_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/NagaokaConeFormulation.lean:97:0: 'ComplexEstimation.ppt_value_has_nagaoka_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/NagaokaConeFormulation.lean:98:0: 'ComplexEstimation.nagaoka_value_bounds_ppt_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Cones/NagaokaConeFormulation.lean:99:0: 'ComplexEstimation.identity_weight_nagaoka_ppt_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2815/2855] Replayed ComplexEstimation.Blocks.ConditionalBlockPrograms
+info: ComplexEstimation/Blocks/ConditionalBlockPrograms.lean:114:0: 'ComplexEstimation.isometry_projection_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/ConditionalBlockPrograms.lean:115:0: 'ComplexEstimation.conditional_ppt_value_is_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/ConditionalBlockPrograms.lean:116:0: 'ComplexEstimation.conditional_common_block_cone_value_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/ConditionalBlockPrograms.lean:117:0: 'ComplexEstimation.finite_common_block_exactness_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2816/2855] Replayed ComplexEstimation.Blocks.AuditInterface
+warning: ComplexEstimation/Blocks/AuditInterface.lean:23:0: automatically included section variable(s) unused in theorem `CEPPTAudit.pt_transport`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Blocks/AuditInterface.lean:29:0: automatically included section variable(s) unused in theorem `CEPPTAudit.psd_transport`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ComplexEstimation/Blocks/AuditInterface.lean:64:0: automatically included section variable(s) unused in theorem `CEPPTAudit.sep_zero`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ComplexEstimation/Blocks/AuditInterface.lean:72:0: ComplexEstimation.LowDimPPTToSEP : Prop
+info: ComplexEstimation/Blocks/AuditInterface.lean:73:0: ComplexEstimation.blockwise_sep_reassembly_conditional.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  (criterion : LowDimPPTToSEP) {r : ℕ} (d : Fin r → ℕ) (hd : ∀ (s : Fin r), d s ≤ 3)
+  (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ)
+  (Y : (s : Fin r) → Matrix (Fin (d s) ⊕ Fin (d s)) (Fin (d s) ⊕ Fin (d s)) ℂ) (hPPT : ∀ (s : Fin r), IsPPT (Y s)) :
+  IsSEP (∑ s, embedQuantum (J s) (Y s))
+info: ComplexEstimation/Blocks/AuditInterface.lean:74:0: ComplexEstimation.finite_common_block_exactness_conditional.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  (criterion : LowDimPPTToSEP) {r : ℕ} (d : Fin r → ℕ) (hd : ∀ (s : Fin r), d s ≤ 3)
+  (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ) (hiso : ∀ (s : Fin r), (J s)ᴴ * J s = 1)
+  (horth : ∀ (s t : Fin r), s ≠ t → (J s)ᴴ * J t = 0) (hsum : ∑ s, J s * (J s)ᴴ = 1) {ρ E₁ E₂ : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) (hE₁ : E₁.IsHermitian) (hE₂ : E₂.IsHermitian) (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s)ᴴ))
+  (hc₁ : ∀ (s : Fin r), Commute E₁ (J s * (J s)ᴴ)) (hc₂ : ∀ (s : Fin r), Commute E₂ (J s * (J s)ᴴ))
+  (hfeas : (finitePhysicalValues ρ (wirtingerMinus E₁ E₂) (wirtingerPlus E₁ E₂)).Nonempty) :
+  sInf (finitePhysicalValues ρ (wirtingerMinus E₁ E₂) (wirtingerPlus E₁ E₂)) = sInf (nagaokaProgramValues ρ E₁ E₂)
+info: ComplexEstimation/Blocks/AuditInterface.lean:75:0: 'ComplexEstimation.sep_implies_ppt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/AuditInterface.lean:76:0: 'ComplexEstimation.finite_common_block_exactness_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/AuditInterface.lean:77:0: 'CEPPTAudit.auxEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/AuditInterface.lean:78:0: 'CEPPTAudit.transposeFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/AuditInterface.lean:79:0: 'CEPPTAudit.pt_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/AuditInterface.lean:80:0: 'CEPPTAudit.psd_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/AuditInterface.lean:81:0: 'CEPPTAudit.ppt_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/AuditInterface.lean:82:0: 'CEPPTAudit.productSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/AuditInterface.lean:83:0: 'CEPPTAudit.sep_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/AuditInterface.lean:84:0: 'CEPPTAudit.sep_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Blocks/AuditInterface.lean:85:0: 'CEPPTAudit.sep_dim_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2826/2855] Replayed ComplexEstimation.Weighted.WeightWhiteningChecks
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:7:0: CEWeighted.weight_factorization {W : Weight} (hW : PosDef W) : ∃ G, Gᵀ * G = W ∧ det G ≠ 0
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:8:0: 'CEWeighted.weight_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:9:0: CEWeighted.sqrt_det_gram (G : Weight) : √(Gᵀ * G).det = |det G|
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:10:0: 'CEWeighted.sqrt_det_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:11:0: CEWeighted.mix_mul.{u_2} {V : Type u_2} [AddCommMonoid V] [Module ℝ V] (A B : Weight) (x : Fin 2 → V) :
+  mix A (mix B x) = mix (A * B) x
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:12:0: 'CEWeighted.mix_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:13:0: CEWeighted.mix_one.{u_2} {V : Type u_2} [AddCommMonoid V] [Module ℝ V] (x : Fin 2 → V) : mix 1 x = x
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:14:0: 'CEWeighted.mix_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:15:0: CEWeighted.mix_hermitian.{u_1} {n : Type u_1} (A : Weight) (X : Fin 2 → Op n) (hX : ∀ (i : Fin 2), IsHermitian (X i))
+  (j : Fin 2) : IsHermitian (mix A X j)
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:16:0: 'CEWeighted.mix_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:17:0: CEWeighted.mix_commute.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (A : Weight) (X : Fin 2 → Op n) (P : Op n)
+  (h : ∀ (j : Fin 2), Commute (X j) P) (j : Fin 2) : Commute (mix A X j) P
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:18:0: 'CEWeighted.mix_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:19:0: CEWeighted.commutant_iff.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (A B : Weight) (hBA : B * A = 1)
+  (X : Fin 2 → Op n) (P : Op n) : (∀ (j : Fin 2), Commute (mix A X j) P) ↔ ∀ (j : Fin 2), Commute (X j) P
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:20:0: 'CEWeighted.commutant_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:21:0: CEWeighted.risk_gram (G : Weight) (x : Fin 2 → ℝ) : mix G x 0 ^ 2 + mix G x 1 ^ 2 = quadratic (Gᵀ * G) x
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:22:0: 'CEWeighted.risk_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:23:0: CEWeighted.squares_gram.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (G : Weight) (X : Fin 2 → Op n) :
+  secondMoment (mix G X 0) (mix G X 1) = quadraticOperator (Gᵀ * G) X
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:24:0: 'CEWeighted.squares_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:25:0: CEWeighted.commutator_det.{u_1} {n : Type u_1} [Fintype n] (G : Weight) (X : Fin 2 → Op n) :
+  mix G X 0 * mix G X 1 - mix G X 1 * mix G X 0 = det G • (X 0 * X 1 - X 1 * X 0)
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:26:0: 'CEWeighted.commutator_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:27:0: CEWeighted.affine_forward.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (G H : Weight) (hGH : G * H = 1) (ρ : Op n)
+  (D X : Fin 2 → Op n) (ha : affine ρ D X) : affine ρ (mix Hᵀ D) (mix G X)
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:28:0: 'CEWeighted.affine_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:29:0: CEWeighted.affine_iff.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (G H : Weight) (hGH : G * H = 1)
+  (hHG : H * G = 1) (ρ : Op n) (D X : Fin 2 → Op n) : affine ρ D X ↔ affine ρ (mix Hᵀ D) (mix G X)
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:30:0: 'CEWeighted.affine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:31:0: CEWeighted.matrixTraceNorm_real_smul.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (r : ℝ) (A : Op n) :
+  matrixTraceNorm (r • A) = |r| * matrixTraceNorm A
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:32:0: 'CEWeighted.matrixTraceNorm_real_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:33:0: CEWeighted.objective_gram.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (G : Weight) (ρ : Op n) (X : Fin 2 → Op n) :
+  nagaokaObjective ρ (mix G X 0) (mix G X 1) = weightedNagaokaObjective (Gᵀ * G) ρ X
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:34:0: 'CEWeighted.objective_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:35:0: CEWeighted.moment_mix.{u_1} {n : Type u_1} {r : ℕ} (G : Weight) (f : Fin r → Label) (M : Fin r → Op n) :
+  coordinateMoment (fun k => mix G (f k)) M = mix G (coordinateMoment f M)
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:36:0: 'CEWeighted.moment_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:37:0: CEWeighted.moment_hermitian.{u_1} {n : Type u_1} {r : ℕ} (f : Fin r → Label) (M : Fin r → Op n)
+  (hM : ∀ (k : Fin r), IsHermitian (M k)) (j : Fin 2) : IsHermitian (coordinateMoment f M j)
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:38:0: 'CEWeighted.moment_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:39:0: CEWeighted.encode_decode (z : ℂ) : encode (decode z) = z
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:40:0: 'CEWeighted.encode_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:41:0: CEWeighted.encode_first.{u_1} {n : Type u_1} {r : ℕ} (f : Fin r → Label) (M : Fin r → Op n) :
+  physicalFirstMoment (fun k => encode (f k)) M = complexEstimator (coordinateMoment f M 0) (coordinateMoment f M 1)
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:42:0: 'CEWeighted.encode_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:43:0: CEWeighted.risk_encode.{u_1} {n : Type u_1} [Fintype n] {r : ℕ} (G : Weight) (ρ : Op n) (f : Fin r → Label)
+  (M : Fin r → Op n) :
+  realTrace (ρ * physicalSecondMoment (fun k => encode (mix G (f k))) M) = finiteRisk (Gᵀ * G) ρ f M
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:44:0: 'CEWeighted.risk_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:45:0: CEWeighted.finite_values_gram.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (G H : Weight) (hGH : G * H = 1)
+  (hHG : H * G = 1) {ρ : Op n} (hρ : IsHermitian ρ) (D : Fin 2 → Op n) (hD : ∀ (j : Fin 2), IsHermitian (D j)) :
+  weightedFiniteValues (Gᵀ * G) ρ D =
+    finitePhysicalValues ρ (wirtingerMinus (mix Hᵀ D 0) (mix Hᵀ D 1)) (wirtingerPlus (mix Hᵀ D 0) (mix Hᵀ D 1))
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:46:0: 'CEWeighted.finite_values_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:47:0: CEWeighted.nagaoka_values_gram.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (G H : Weight) (hGH : G * H = 1)
+  (hHG : H * G = 1) (ρ : Op n) (D : Fin 2 → Op n) :
+  weightedNagaokaValues (Gᵀ * G) ρ D = nagaokaProgramValues ρ (mix Hᵀ D 0) (mix Hᵀ D 1)
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:48:0: 'CEWeighted.nagaoka_values_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:49:0: CEWeighted.finite_common_block_exactness.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hd : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ) (hiso : ∀ (s : Fin r), (J s)ᴴ * J s = 1)
+  (horth : ∀ (s t : Fin r), s ≠ t → (J s)ᴴ * J t = 0) (hsum : ∑ s, J s * (J s)ᴴ = 1) {ρ : Op n} (D : Fin 2 → Op n)
+  (W : Weight) (hρ : PosSemidef ρ) (hD : ∀ (j : Fin 2), IsHermitian (D j)) (hW : PosDef W)
+  (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s)ᴴ)) (hcD : ∀ (j : Fin 2) (s : Fin r), Commute (D j) (J s * (J s)ᴴ))
+  (hfeas : (weightedFiniteValues W ρ D).Nonempty) :
+  sInf (weightedFiniteValues W ρ D) = sInf (weightedNagaokaValues W ρ D)
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:50:0: 'CEWeighted.finite_common_block_exactness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:51:0: CEWeighted.trace_affine_iff.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ : Op n} (D X : Fin 2 → Op n)
+  (hρ : IsHermitian ρ) (hD : ∀ (j : Fin 2), IsHermitian (D j)) (hX : ∀ (j : Fin 2), IsHermitian (X j)) :
+  affine ρ D X ↔ (∀ (j : Fin 2), (ρ * X j).trace = 0) ∧ ∀ (b j : Fin 2), (D b * X j).trace = 1 b j
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:52:0: 'CEWeighted.trace_affine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:53:0: CEWeighted.estimatorEquiv.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (G H : Weight) (hGH : G * H = 1)
+  (hHG : H * G = 1) (ρ : Op n) (D : Fin 2 → Op n) (M : Fin r → Op n) :
+  { f // affine ρ D (coordinateMoment f M) } ≃ { g // affine ρ (mix Hᵀ D) (coordinateMoment g M) }
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:54:0: 'CEWeighted.estimatorEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:55:0: CEPPT.finite_common_block_exactness.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hd : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ) (hiso : ∀ (s : Fin r), (J s)ᴴ * J s = 1)
+  (horth : ∀ (s t : Fin r), s ≠ t → (J s)ᴴ * J t = 0) (hsum : ∑ s, J s * (J s)ᴴ = 1) {ρ E₁ E₂ : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) (hE₁ : E₁.IsHermitian) (hE₂ : E₂.IsHermitian) (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s)ᴴ))
+  (hc₁ : ∀ (s : Fin r), Commute E₁ (J s * (J s)ᴴ)) (hc₂ : ∀ (s : Fin r), Commute E₂ (J s * (J s)ᴴ))
+  (hfeas : (finitePhysicalValues ρ (wirtingerMinus E₁ E₂) (wirtingerPlus E₁ E₂)).Nonempty) :
+  sInf (finitePhysicalValues ρ (wirtingerMinus E₁ E₂) (wirtingerPlus E₁ E₂)) = sInf (nagaokaProgramValues ρ E₁ E₂)
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:56:0: 'CEPPT.finite_common_block_exactness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:69:0: CEPPT.ppt_iff_sep_two_by_three (Y : CEPPT.Bip 3) : IsPPT Y ↔ IsSEP Y
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:70:0: 'CEPPT.ppt_iff_sep_two_by_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:71:0: CEPPT.ppt_iff_sep_two_by_two (Y : CEPPT.Bip 2) : IsPPT Y ↔ IsSEP Y
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:72:0: 'CEPPT.ppt_iff_sep_two_by_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:73:0: CEPPT.low_dim_ppt_to_sep : LowDimPPTToSEP
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:74:0: 'CEPPT.low_dim_ppt_to_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:75:0: CEPPT.blockwise_sep_reassembly.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hd : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ)
+  (Y : (s : Fin r) → Matrix (Fin (d s) ⊕ Fin (d s)) (Fin (d s) ⊕ Fin (d s)) ℂ) (hPPT : ∀ (s : Fin r), IsPPT (Y s)) :
+  IsSEP (∑ s, embedQuantum (J s) (Y s))
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:76:0: 'CEPPT.blockwise_sep_reassembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:77:0: CEPPT.common_block_cone_value_sets.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hd : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ)
+  (hpart : IsProjectionPartition fun s => J s * (J s)ᴴ) (ρ E Ebar : Matrix n n ℂ)
+  (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s)ᴴ)) (hcE : ∀ (s : Fin r), Commute E (J s * (J s)ᴴ))
+  (hcEbar : ∀ (s : Fin r), Commute Ebar (J s * (J s)ᴴ)) : sepProgramValues ρ E Ebar = pptProgramValues ρ E Ebar
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:78:0: 'CEPPT.common_block_cone_value_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:99:0: Checkpoint.scalar_partition_bound {r : ℕ} (p q v f : Fin r → ℝ)
+  (h : ∀ (i : Fin r) (t : ℝ), 0 ≤ p i * (t * t) + -2 * q i * t + v i) :
+  (∑ i, f i * q i) ^ 2 ≤ (∑ i, f i ^ 2 * p i) * ∑ i, v i
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:100:0: 'Checkpoint.scalar_partition_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:125:0: Checkpoint.sld_cell_quadratic.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ D L M : Op n} (hρ : PosSemidef ρ)
+  (hL : IsHermitian L) (hM : PosSemidef M) (hSLD : 2 • D = L * ρ + ρ * L) (t : ℝ) :
+  0 ≤ realTrace (ρ * M) * (t * t) + -2 * realTrace (D * M) * t + realTrace (L * ρ * L * M)
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:126:0: 'Checkpoint.sld_cell_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:128:0: CEWeighted.weighted_quadratic_trace_real.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (W : Weight) (hW : PosDef W)
+  {ρ : Op n} (hρ : IsHermitian ρ) (X : Fin 2 → Op n) (hX : ∀ (j : Fin 2), IsHermitian (X j)) :
+  (ρ * quadraticOperator W X).trace = ↑(realTrace (ρ * quadraticOperator W X))
+info: ComplexEstimation/Weighted/WeightWhiteningChecks.lean:129:0: 'CEWeighted.weighted_quadratic_trace_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2854/2855] Built Consumer (38s)
+info: Consumer.lean:9:0: CEProjection.range_isometry.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (P : CEGeneral.Op n) (hH : IsHermitian P)
+  (hP : P * P = P) : ∃ J, Jᴴ * J = 1 ∧ J * Jᴴ = P
+info: Consumer.lean:10:0: 'CEProjection.range_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Consumer.lean:11:0: CEProjection.partition_isometries.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {κ : Type u_2} [Fintype κ]
+  (P : κ → CEGeneral.Op n) (hH : ∀ (s : κ), IsHermitian (P s)) (hP : ∀ (s : κ), P s * P s = P s)
+  (horth : ∀ (s t : κ), s ≠ t → P s * P t = 0) (hsum : ∑ s, P s = 1) :
+  ∃ J,
+    (∀ (s : κ), (J s)ᴴ * J s = 1) ∧
+      (∀ (s : κ), J s * (J s)ᴴ = P s) ∧ (∀ (s t : κ), s ≠ t → (J s)ᴴ * J t = 0) ∧ ∑ s, J s * (J s)ᴴ = 1
+info: Consumer.lean:12:0: 'CEProjection.partition_isometries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Consumer.lean:13:0: CETheorem.finite_feasible_change_weight.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ : CEGeneral.Op n}
+  {D : Fin 2 → CEGeneral.Op n} (U W : Weight) (hf : (weightedFiniteValues U ρ D).Nonempty) :
+  (weightedFiniteValues W ρ D).Nonempty
+info: Consumer.lean:14:0: 'CETheorem.finite_feasible_change_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Consumer.lean:15:0: CETheorem.general_feasible_change_weight.{u, v, u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  {state : Label → CEGeneral.Op n} {der : Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivAt state der 0)
+  (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x)) (ht : ∀ᶠ (x : Label) in 𝓝 0, trace (state x) = 1) {U W : Weight}
+  (hU : PosDef U) (hW : PosDef W) (hf : (weightedGeneralValues U ⋯ fun b => der (Pi.single b 1)).Nonempty) :
+  (weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)).Nonempty
+info: Consumer.lean:16:0: 'CETheorem.general_feasible_change_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Consumer.lean:17:0: CETheorem.theorem_4_1.{u, v, u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {κ : Type u_2} [Fintype κ]
+  (P : κ → CEGeneral.Op n) (hH : ∀ (s : κ), IsHermitian (P s)) (hP : ∀ (s : κ), P s * P s = P s)
+  (horth : ∀ (s t : κ), s ≠ t → P s * P t = 0) (hsum : ∑ s, P s = 1) (hsmall : ∀ (s : κ), rank (P s) ≤ 3)
+  {Θ : Set Label} (hopen : IsOpen Θ) (h0 : 0 ∈ Θ) {state : Label → CEGeneral.Op n} {der : Label →L[ℝ] CEGeneral.Op n}
+  (hd : HasFDerivWithinAt state der Θ 0) (hp : ∀ x ∈ Θ, PosSemidef (state x)) (ht : ∀ x ∈ Θ, trace (state x) = 1)
+  (hcρ : ∀ (s : κ), Commute (P s) (state 0)) (hcD : ∀ (s : κ) (b : Fin 2), Commute (P s) (der (Pi.single b 1)))
+  (hfeas : (weightedGeneralValues 1 ⋯ fun b => der (Pi.single b 1)).Nonempty) (W : Weight) :
+  PosDef W →
+    sInf (weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)) =
+      sInf (weightedNagaokaValues W (state 0) fun b => der (Pi.single b 1))
+info: Consumer.lean:18:0: 'CETheorem.theorem_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Consumer.lean:19:0: CEApprox.finite_subset_general.{u, u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {state : Label → CEGeneral.Op n}
+  {der : Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivAt state der 0) (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x))
+  (W : Weight) :
+  (weightedFiniteValues W (state 0) fun b => der (Pi.single b 1)) ⊆
+    weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)
+info: Consumer.lean:20:0: 'CEApprox.finite_subset_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Consumer.lean:21:0: CEApprox.general_subset_closure_finite.{u, u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  {state : Label → CEGeneral.Op n} {der : Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivAt state der 0)
+  (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x)) (ht : ∀ᶠ (x : Label) in 𝓝 0, trace (state x) = 1) {W : Weight}
+  (hW : PosDef W) :
+  (weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)) ⊆
+    closure (weightedFiniteValues W (state 0) fun b => der (Pi.single b 1))
+info: Consumer.lean:22:0: 'CEApprox.general_subset_closure_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Consumer.lean:23:0: CEApprox.general_finite_infimum.{u, u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {state : Label → CEGeneral.Op n}
+  {der : Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivAt state der 0) (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x))
+  (ht : ∀ᶠ (x : Label) in 𝓝 0, trace (state x) = 1) {W : Weight} (hW : PosDef W) :
+  sInf (weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)) =
+    sInf (weightedFiniteValues W (state 0) fun b => der (Pi.single b 1))
+info: Consumer.lean:24:0: 'CEApprox.general_finite_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Consumer.lean:25:0: CEApprox.finite_strategy_sequence.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {Ω : Type u_2}
+  [MeasurableSpace Ω] (M : POVM Ω n) {state : Label → CEGeneral.Op n} {der : Label →L[ℝ] CEGeneral.Op n}
+  (hd : HasFDerivAt state der 0) (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x))
+  (ht : ∀ᶠ (x : Label) in 𝓝 0, trace (state x) = 1) {W : Weight} (hW : PosDef W) (f : Ω → Label)
+  (lu : GeneralLU M ⋯ (fun b => der (Pi.single b 1)) W f) :
+  ∃ P g,
+    (∀ (k : ℕ), affine (state 0) (fun b => der (Pi.single b 1)) (coordinateMoment (g k) ((P k).effects M))) ∧
+      Tendsto (fun k => finiteRisk W (state 0) (g k) ((P k).effects M)) atTop
+        (𝓝 (∫ (x : Ω), quadratic W (f x) ∂M.law ⋯))
+info: Consumer.lean:26:0: 'CEApprox.finite_strategy_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Consumer.lean:27:0: CEApprox.general_common_block_isometries.{u, u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hsmall : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ) (hiso : ∀ (s : Fin r), (J s)ᴴ * J s = 1)
+  (horth : ∀ (s t : Fin r), s ≠ t → (J s)ᴴ * J t = 0) (hsum : ∑ s, J s * (J s)ᴴ = 1) {state : Label → CEGeneral.Op n}
+  {der : Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivAt state der 0) (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x))
+  (ht : ∀ᶠ (x : Label) in 𝓝 0, trace (state x) = 1) {W : Weight} (hW : PosDef W)
+  (hcρ : ∀ (s : Fin r), Commute (state 0) (J s * (J s)ᴴ))
+  (hcD : ∀ (b : Fin 2) (s : Fin r), Commute (der (Pi.single b 1)) (J s * (J s)ᴴ))
+  (hfeas : (weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)).Nonempty) :
+  sInf (weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)) =
+    sInf (weightedNagaokaValues W (state 0) fun b => der (Pi.single b 1))
+info: Consumer.lean:28:0: 'CEApprox.general_common_block_isometries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Consumer.lean:29:0: CEGeneral.POVM.coordinate_score.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {n : Type u_2} [Fintype n] [DecidableEq n]
+  (M : POVM Ω n) {state : (Fin 2 → ℝ) → CEGeneral.Op n} {der : (Fin 2 → ℝ) →L[ℝ] CEGeneral.Op n}
+  (hd : HasFDerivAt state der 0) (hp : ∀ᶠ (x : Fin 2 → ℝ) in 𝓝 0, PosSemidef (state x)) (b : Fin 2) :
+  have ρ := state 0;
+  have D := der (Pi.single b 1);
+  have μ := M.law ⋯;
+  have σ := M.scalar D;
+  ∃ L,
+    IsHermitian L ∧
+      2 • D = L * ρ + ρ * L ∧
+        MeasureTheory.VectorMeasure.AbsolutelyContinuous σ μ.toENNRealVectorMeasure ∧
+          MeasureTheory.MemLp (σ.rnDeriv μ) 2 μ ∧
+            μ.withDensityᵥ (σ.rnDeriv μ) = σ ∧ ∫ (x : Ω), σ.rnDeriv μ x ^ 2 ∂μ ≤ realTrace (ρ * L ^ 2)
+info: Consumer.lean:30:0: 'CEGeneral.POVM.coordinate_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Consumer.lean:31:0: CEWeighted.finite_common_block_exactness.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hd : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ) (hiso : ∀ (s : Fin r), (J s)ᴴ * J s = 1)
+  (horth : ∀ (s t : Fin r), s ≠ t → (J s)ᴴ * J t = 0) (hsum : ∑ s, J s * (J s)ᴴ = 1) {ρ : CEWeighted.Op n}
+  (D : Fin 2 → CEWeighted.Op n) (W : Weight) (hρ : PosSemidef ρ) (hD : ∀ (j : Fin 2), IsHermitian (D j)) (hW : PosDef W)
+  (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s)ᴴ)) (hcD : ∀ (j : Fin 2) (s : Fin r), Commute (D j) (J s * (J s)ᴴ))
+  (hfeas : (weightedFiniteValues W ρ D).Nonempty) :
+  sInf (weightedFiniteValues W ρ D) = sInf (weightedNagaokaValues W ρ D)
+info: Consumer.lean:32:0: 'CEWeighted.finite_common_block_exactness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Consumer.lean:33:0: CEPPT.finite_common_block_exactness.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hd : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ) (hiso : ∀ (s : Fin r), (J s)ᴴ * J s = 1)
+  (horth : ∀ (s t : Fin r), s ≠ t → (J s)ᴴ * J t = 0) (hsum : ∑ s, J s * (J s)ᴴ = 1) {ρ E₁ E₂ : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) (hE₁ : E₁.IsHermitian) (hE₂ : E₂.IsHermitian) (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s)ᴴ))
+  (hc₁ : ∀ (s : Fin r), Commute E₁ (J s * (J s)ᴴ)) (hc₂ : ∀ (s : Fin r), Commute E₂ (J s * (J s)ᴴ))
+  (hfeas : (finitePhysicalValues ρ (wirtingerMinus E₁ E₂) (wirtingerPlus E₁ E₂)).Nonempty) :
+  sInf (finitePhysicalValues ρ (wirtingerMinus E₁ E₂) (wirtingerPlus E₁ E₂)) = sInf (nagaokaProgramValues ρ E₁ E₂)
+info: Consumer.lean:34:0: 'CEPPT.finite_common_block_exactness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2855 jobs).
+
+Exit code: 0

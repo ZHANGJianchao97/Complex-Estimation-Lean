@@ -1,0 +1,159 @@
+[
+  {
+    "file": "verification/clean-checkout/AXIOM_AUDIT_FINAL.txt",
+    "raw_sha256": "2801acd10f3c39b7ce27dce9daddec4a3daec1ad75180bee5907cff42af15c05",
+    "public_sha256_at_redaction": "adacb6686d94e39758d96c942b3699d439c0a9277ae84156e2d660ddeedf884a",
+    "rules": [
+      "local absolute path prefix or private Library identifier replaced"
+    ]
+  },
+  {
+    "file": "verification/clean-checkout/CLEAN_BUILD_LOG.txt",
+    "raw_sha256": "a33b9dac03a196625d91cf94140aa165f9f340c05f09334af39c7d92ed0f4421",
+    "public_sha256_at_redaction": "6d874a2045b5e871dd45a1c7fb2cf7a396f37d95323664d739f19e79a4c654b4",
+    "rules": [
+      "local absolute path prefix or private Library identifier replaced"
+    ]
+  },
+  {
+    "file": "verification/clean-checkout/CLEAN_CHECKOUT_REPORT.md",
+    "raw_sha256": "c0392c77db4668b63338e947db4f51fb96bda9dfea0b203e61c02490ff855866",
+    "public_sha256_at_redaction": "3d4958a768589a32308894a9e2db8c9df0b37b7ba1ffcfe65ace2b5be7ffb1e6",
+    "rules": [
+      "local absolute path prefix or private Library identifier replaced"
+    ]
+  },
+  {
+    "file": "verification/clean-checkout/DOWNSTREAM_BUILD_LOG.txt",
+    "raw_sha256": "3ea66d2986ba2ba5e4878e19994261fed06f8075c2656f922e868c6bcf28e60b",
+    "public_sha256_at_redaction": "b4225ab2202e6dd11b13abebcc85bdf22359f00eb316d469419f0153975dbe4a",
+    "rules": [
+      "local absolute path prefix or private Library identifier replaced"
+    ]
+  },
+  {
+    "file": "verification/history/R22/CHECKPOINT_R22.md",
+    "raw_sha256": "806d5d47271b8a1dd7a40ae3ef504affb2aa0fc529e2298a7baaad01520dfa7c",
+    "public_sha256_at_redaction": "ffb9fb34a00f24f80dfdfe7ea4767cdb95fd61602ac18f8da8c02f19c655046c",
+    "rules": [
+      "manuscript-specific lines removed: 30"
+    ]
+  },
+  {
+    "file": "verification/history/R22/evidence/r22/clean-rebuild.json",
+    "raw_sha256": "2d006406dea91d28fa4c7fa7726860a52b58968d1e36230b4fe78af1a2bd4f28",
+    "public_sha256_at_redaction": "da1fdd1afd5bdc7e80af5984d39c8cf0cdc428e792e5708d0c258bde22ad55fa",
+    "rules": [
+      "JSON string paths, private Library IDs or manuscript metadata sanitized; structure and remaining values preserved"
+    ]
+  },
+  {
+    "file": "verification/history/R22/INTEGRATION_REPORT.md",
+    "raw_sha256": "052668ad94860ee4133886fa6bd78c6ce87ea4bc3a7b3fe3a7d5bbc192ebc8f0",
+    "public_sha256_at_redaction": "fc89c18671882718da50377dcee33cfbd52350f5c22f81e7276f2257deb57560",
+    "rules": [
+      "manuscript-specific lines removed: 32"
+    ]
+  },
+  {
+    "file": "verification/history/R22/R22_DEPENDENCY_STATUS.txt",
+    "raw_sha256": "091838f33e6342b2f789294e6027be48766c046a0d73fac78d204758fc0f8484",
+    "public_sha256_at_redaction": "e59778f628669997dadc257fe9ac7d5b8417e3bc02609b372fe4523109739bca",
+    "rules": [
+      "local absolute path prefix or private Library identifier replaced"
+    ]
+  },
+  {
+    "file": "verification/history/R22/VERIFICATION_REPORT.md",
+    "raw_sha256": "f8c7c150ae120f59e1b788fef0435465a44241960da73d79098a164a8e0a9677",
+    "public_sha256_at_redaction": "050b7b0e69c90bd967cc1d540c3b7acd496220a2c3e5af377f41ec40f4f48b65",
+    "rules": [
+      "manuscript-specific lines removed: 16"
+    ]
+  },
+  {
+    "file": "verification/history/R28/VERIFICATION_REPORT.md",
+    "raw_sha256": "6af27be4c3f90e1e657bb5d578b98fd19ea4d1735b6af694123868d8bdb7e65d",
+    "public_sha256_at_redaction": "63b8b8913521c448719df3d25c78de6ddb9df65cc45341d08f3d69fd29bb132f",
+    "rules": [
+      "local absolute path prefix or private Library identifier replaced",
+      "manuscript-specific lines removed: 3,38,40,42"
+    ]
+  },
+  {
+    "file": "verification/history/R28/verified-hashes.json",
+    "raw_sha256": "933289a20de8c0459c2bce97237a8426718fa0a33880f81a2b5289f32d461878",
+    "public_sha256_at_redaction": "90ac717b07914a09636471c2718f0f2a5b73e6cd83cd0df40a4cacf8fb22ad23",
+    "rules": [
+      "JSON string paths, private Library IDs or manuscript metadata sanitized; structure and remaining values preserved"
+    ]
+  },
+  {
+    "file": "verification/history/R28/WEIGHT_WHITENING_REPORT.md",
+    "raw_sha256": "40325845737ce9d6b1866f7e064d929a342acaf6d0a038c74f0698471e376103",
+    "public_sha256_at_redaction": "6d6ebfbbc2323c0cb43619cdcdf84c9efcc017872f089329a2891f0bd34dfeb3",
+    "rules": [
+      "manuscript-specific lines removed: 25"
+    ]
+  },
+  {
+    "file": "verification/history/R34/GENERAL_OUTCOME_REPORT.md",
+    "raw_sha256": "7b373168aba49e7541986f686a3dbedef9dcd49e7841f830b4d8fd3391c39d8b",
+    "public_sha256_at_redaction": "70a20b4c053b86c7f02c0c1f8f7db1d6399eb128f326209cdb5024e5a6fe7957",
+    "rules": [
+      "local absolute path prefix or private Library identifier replaced",
+      "manuscript-specific lines removed: 1,7,26,32,40,42"
+    ]
+  },
+  {
+    "file": "verification/history/R34/VERIFICATION_REPORT.md",
+    "raw_sha256": "0f6d115aea93e8191585c3b9dcc9dd647394b90e0c10757df76abcb503885d1c",
+    "public_sha256_at_redaction": "0074286499a84517c0ff667fa6b23ea20df08ec370233a9c132c73cc31b8848b",
+    "rules": [
+      "local absolute path prefix or private Library identifier replaced",
+      "manuscript-specific lines removed: 32"
+    ]
+  },
+  {
+    "file": "verification/history/R40/GENERAL_OUTCOME_REPORT.md",
+    "raw_sha256": "d27269c5b0db1c0c94386e1edbb08a2e9ce81c77f1a67eea74f5fad225f33438",
+    "public_sha256_at_redaction": "88e1804dc46c22da61ded7c5056356f12ebc8e2e5b92536feb46886cb2014693",
+    "rules": [
+      "manuscript-specific lines removed: 3,11,27,29"
+    ]
+  },
+  {
+    "file": "verification/history/R40/VERIFICATION_REPORT.md",
+    "raw_sha256": "d313f8589375c293be5f3f1dbbbe5d3795f383b5d0625ec684ae07e80fa53f1a",
+    "public_sha256_at_redaction": "5e92182905bfa239997e79122a9259e802e4c72e30b5732a02aae5af58a82d2a",
+    "rules": [
+      "local absolute path prefix or private Library identifier replaced",
+      "manuscript-specific lines removed: 37"
+    ]
+  },
+  {
+    "file": "verification/history/R44/FINAL_THEOREM_4_1_STATUS.md",
+    "raw_sha256": "7aff9f9d377caf88951f22e4b16a9fddc8eb76f338ec2ce22b899ecfae508216",
+    "public_sha256_at_redaction": "0c972ca279338c3e029821393a01a253199dfd1e3434021734fd2fab31a5625c",
+    "rules": [
+      "manuscript-specific lines removed: 7,16,38,46"
+    ]
+  },
+  {
+    "file": "verification/history/R44/VERIFICATION_REPORT.md",
+    "raw_sha256": "49ded73e04bff673efd10ac54ec44b6359de282ba5b31ebb4c1d1bfc893e943d",
+    "public_sha256_at_redaction": "4e6ef1667197173341025ac0938dc9231d12a287ac0e78d09d7b8334765bf524",
+    "rules": [
+      "local absolute path prefix or private Library identifier replaced",
+      "manuscript-specific lines removed: 19,32,33,42"
+    ]
+  },
+  {
+    "file": "verification/history/R44/verified-r44.json",
+    "raw_sha256": "431bab2f0b527bc04ae38a7f21eec6ebe028bbceed50014092b154e730e287c0",
+    "public_sha256_at_redaction": "7b81831914c32b485283eb43108dab84d3895d8b644b8aea63deaef6aebf3d20",
+    "rules": [
+      "JSON string paths, private Library IDs or manuscript metadata sanitized; structure and remaining values preserved"
+    ]
+  }
+]

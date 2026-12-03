@@ -1,0 +1,9 @@
+{
+  "leaf_source": "ppt-composition-bound/lean/PPTCompositionBound/ForMathlib/UnitaryEigenbasis.lean",
+  "git_commit": "e5dd29ca987a15c883f3a19a97372acf155b617c",
+  "git_blob_sha256": "d20b7bdebebcc8e0e98990e31effb7a98d0e82aab3b29f9f51173aa8efae9a92",
+  "worktree_sha256": "f000006035bfc3480ae8fbe60f1bb99714e7c841140f897b3b200a5c9a16b6ea",
+  "derived_module": "NormalSpectrum.lean",
+  "derived_sha256": "afb87f26e1802673c404503488eb884fd3c7aa7aad304a7058882e47a0e4cbf4",
+  "repository": "https://github.com/physical-superintelligence/oqp-batch-2026.git"
+}

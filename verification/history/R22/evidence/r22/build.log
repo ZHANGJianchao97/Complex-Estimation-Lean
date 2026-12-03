@@ -1,0 +1,499 @@
+ℹ [2404/2525] Replayed PPTPilot
+info: ce/PPTPilot.lean:36:0: 'ComplexEstimation.normalized_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/PPTPilot.lean:37:0: 'ComplexEstimation.normalized_schur_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2405/2525] Replayed ComplexAlgebra
+warning: ce/ComplexAlgebra.lean:15:0: automatically included section variable(s) unused in theorem `ComplexEstimation.complexEstimator_adjoint`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/ComplexAlgebra.lean:25:65: This simp argument is unused:
+  mul_sub
+
+Hint: Omit it from the simp argument list.
+  simp [complexEstimator, secondMoment, commutatorTerm, sub_mul, m̵u̵l̵_̵s̵u̵b̵,̵
+  ̵ ̵ ̵ ̵ ̵add_mul, mul_add, Matrix.smul_mul,
+  ̲  ̲ ̲ ̲Matrix.mul_smul, smul_smul, smul_add, smul_sub, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ce/ComplexAlgebra.lean:26:4: This simp argument is unused:
+  add_mul
+
+Hint: Omit it from the simp argument list.
+  simp [complexEstimator, secondMoment, commutatorTerm, sub_mul, mul_sub,
+  ̵  ̵ ̵ ̵a̵d̵d̵_̵mul,̵ ̵m̵u̵l̵_add, Matrix.smul_mul,
+  ̲  ̲ ̲ ̲Matrix.mul_smul, smul_smul, smul_add, smul_sub, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ce/ComplexAlgebra.lean:26:22: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  simp [complexEstimator, secondMoment, commutatorTerm, sub_mul, mul_sub, add_mul, mul_add,
+  ̲  ̲ ̲ ̲M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵m̵u̵l̵,̵ ̵Matrix.mul_smul, smul_smul, smul_add, smul_sub, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ce/ComplexAlgebra.lean:26:39: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  simp [complexEstimator, secondMoment, commutatorTerm, sub_mul, mul_sub, add_mul, mul_add,
+  ̲  ̲ ̲ ̲Matrix.smul_mul, M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵s̵m̵u̵l̵,̵ ̵smul_smul, smul_add, smul_sub, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ce/ComplexAlgebra.lean:26:67: This simp argument is unused:
+  smul_add
+
+Hint: Omit it from the simp argument list.
+  simp [complexEstimator, secondMoment, commutatorTerm, sub_mul, mul_sub, add_mul, mul_add,
+  ̲  ̲ ̲ ̲Matrix.smul_mul, Matrix.mul_smul, smul_smul, s̵m̵u̵l̵_̵a̵d̵d̵,̵ ̵smul_sub, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ce/ComplexAlgebra.lean:26:96: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ce/ComplexAlgebra.lean:33:56: This simp argument is unused:
+  sub_mul
+
+Hint: Omit it from the simp argument list.
+  simp [complexEstimator, secondMoment, commutatorTerm, s̵u̵b̵_̵mul,̵ ̵m̵u̵l̵_sub,
+  ̵  ̵ ̵ ̵add_mul, mul_add, Matrix.smul_mul,
+  ̲  ̲ ̲ ̲Matrix.mul_smul, smul_smul, smul_add, smul_sub, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ce/ComplexAlgebra.lean:34:13: This simp argument is unused:
+  mul_add
+
+Hint: Omit it from the simp argument list.
+  simp [complexEstimator, secondMoment, commutatorTerm, sub_mul, mul_sub,
+  ̵  ̵ ̵ ̵add_̵m̵u̵l̵_̲m̲u̲l̲, m̵u̵l̵_̵a̵d̵d̵,̵ ̵Matrix.smul_mul,
+  ̲  ̲ ̲ ̲Matrix.mul_smul, smul_smul, smul_add, smul_sub, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ce/ComplexAlgebra.lean:34:22: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  simp [complexEstimator, secondMoment, commutatorTerm, sub_mul, mul_sub, add_mul, mul_add,
+  ̲  ̲ ̲ ̲M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵m̵u̵l̵,̵ ̵Matrix.mul_smul, smul_smul, smul_add, smul_sub, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ce/ComplexAlgebra.lean:34:39: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  simp [complexEstimator, secondMoment, commutatorTerm, sub_mul, mul_sub, add_mul, mul_add,
+  ̲  ̲ ̲ ̲Matrix.smul_mul, M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵s̵m̵u̵l̵,̵ ̵smul_smul, smul_add, smul_sub, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ce/ComplexAlgebra.lean:34:96: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ce/ComplexAlgebra.lean:41:0: automatically included section variable(s) unused in theorem `ComplexEstimation.commutatorTerm_hermitian`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/ComplexAlgebra.lean:45:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ce/ComplexAlgebra.lean:56:0: 'ComplexEstimation.complexEstimator_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/ComplexAlgebra.lean:57:0: 'ComplexEstimation.estimator_adjoint_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/ComplexAlgebra.lean:58:0: 'ComplexEstimation.estimator_mul_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/ComplexAlgebra.lean:59:0: 'ComplexEstimation.secondMoment_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/ComplexAlgebra.lean:60:0: 'ComplexEstimation.commutatorTerm_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/ComplexAlgebra.lean:61:0: 'ComplexEstimation.secondMoment_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2406/2525] Replayed PPTCone
+warning: ce/PPTCone.lean:27:0: automatically included section variable(s) unused in theorem `ComplexEstimation.partialTranspose_fromBlocks`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/PPTCone.lean:33:0: automatically included section variable(s) unused in theorem `ComplexEstimation.partialTranspose_involutive`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/PPTCone.lean:38:0: automatically included section variable(s) unused in theorem `ComplexEstimation.partialTranspose_add`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/PPTCone.lean:43:0: automatically included section variable(s) unused in theorem `ComplexEstimation.partialTranspose_smul`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/PPTCone.lean:53:0: automatically included section variable(s) unused in theorem `ComplexEstimation.moment_hermitian`:
+  [Fintype n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ce/PPTCone.lean:83:0: 'ComplexEstimation.partialTranspose_fromBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/PPTCone.lean:84:0: 'ComplexEstimation.partialTranspose_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/PPTCone.lean:85:0: 'ComplexEstimation.partialTranspose_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/PPTCone.lean:86:0: 'ComplexEstimation.partialTranspose_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/PPTCone.lean:87:0: 'ComplexEstimation.moment_partialTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/PPTCone.lean:88:0: 'ComplexEstimation.moment_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/PPTCone.lean:89:0: 'ComplexEstimation.normalizedPPT_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/PPTCone.lean:90:0: 'ComplexEstimation.estimatorPPT_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/PPTCone.lean:91:0: 'ComplexEstimation.estimatorPPT_completion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2407/2525] Replayed SpectralTrace
+info: ce/SpectralTrace.lean:109:0: 'ComplexEstimation.real_diag_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SpectralTrace.lean:110:0: 'ComplexEstimation.spectralAbs_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SpectralTrace.lean:111:0: 'ComplexEstimation.spectralAbs_sub_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SpectralTrace.lean:112:0: 'ComplexEstimation.spectralAbs_add_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SpectralTrace.lean:113:0: 'ComplexEstimation.spectralAbs_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SpectralTrace.lean:114:0: 'ComplexEstimation.hermitianTraceNorm_le_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SpectralTrace.lean:115:0: 'ComplexEstimation.unweighted_completion_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2481/2525] Replayed SquareRootTrace
+info: ce/SquareRootTrace.lean:57:0: 'ComplexEstimation.sqrtSandwich_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SquareRootTrace.lean:58:0: 'ComplexEstimation.sqrtSandwich_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SquareRootTrace.lean:59:0: 'ComplexEstimation.trace_sqrtSandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SquareRootTrace.lean:60:0: 'ComplexEstimation.realTrace_product_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SquareRootTrace.lean:61:0: 'ComplexEstimation.realTrace_product_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SquareRootTrace.lean:62:0: 'ComplexEstimation.weighted_completion_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2482/2525] Replayed SEPCone
+warning: ce/SEPCone.lean:21:0: automatically included section variable(s) unused in theorem `ComplexEstimation.tensorBlock_eq_kronecker`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/SEPCone.lean:48:0: automatically included section variable(s) unused in theorem `ComplexEstimation.psd_finite_sum`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/SEPCone.lean:59:0: automatically included section variable(s) unused in theorem `ComplexEstimation.partialTranspose_sum`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/SEPCone.lean:87:0: automatically included section variable(s) unused in theorem `ComplexEstimation.auxiliaryMoment_tensor`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/SEPCone.lean:92:0: automatically included section variable(s) unused in theorem `ComplexEstimation.sum_fromBlocks`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ce/SEPCone.lean:123:0: 'ComplexEstimation.tensorBlock_eq_kronecker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SEPCone.lean:124:0: 'ComplexEstimation.kronecker_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SEPCone.lean:125:0: 'ComplexEstimation.tensorBlock_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SEPCone.lean:126:0: 'ComplexEstimation.partialTranspose_tensorBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SEPCone.lean:127:0: 'ComplexEstimation.psd_finite_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SEPCone.lean:128:0: 'ComplexEstimation.partialTranspose_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SEPCone.lean:129:0: 'ComplexEstimation.sep_implies_ppt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SEPCone.lean:130:0: 'ComplexEstimation.auxiliaryMoment_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SEPCone.lean:131:0: 'ComplexEstimation.auxiliaryMoment_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SEPCone.lean:132:0: 'ComplexEstimation.sum_fromBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SEPCone.lean:133:0: 'ComplexEstimation.physical_moment_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SEPCone.lean:134:0: 'ComplexEstimation.physical_moment_isSEP' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2483/2525] Replayed SEPRefinement
+warning: ce/SEPRefinement.lean:26:0: automatically included section variable(s) unused in theorem `ComplexEstimation.tensorBlock_sum_left`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ce/SEPRefinement.lean:54:0: 'ComplexEstimation.auxiliary_psd_rankOne_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SEPRefinement.lean:55:0: 'ComplexEstimation.tensorBlock_sum_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SEPRefinement.lean:56:0: 'ComplexEstimation.sep_rankOne_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2484/2525] Replayed SEPReconstruction
+warning: ce/SEPReconstruction.lean:29:36: This simp argument is unused:
+  StarMul.star_mul
+
+Hint: Omit it from the simp argument list.
+  simp [reconstructedEstimator, S̵t̵a̵r̵M̵u̵l̵.̵s̵t̵a̵r̵_̵m̵u̵l̵,̵ ̵star_inv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ce/SEPReconstruction.lean:29:54: This simp argument is unused:
+  star_inv
+
+Hint: Omit it from the simp argument list.
+  simp [reconstructedEstimator, StarMul.star_mul,̵ ̵s̵t̵a̵r̵_̵i̵n̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ce/SEPReconstruction.lean:33:0: automatically included section variable(s) unused in theorem `ComplexEstimation.reconstructedEffect_psd`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/SEPReconstruction.lean:37:0: automatically included section variable(s) unused in theorem `ComplexEstimation.zeroComponentSlack_psd`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/SEPReconstruction.lean:44:0: automatically included section variable(s) unused in theorem `ComplexEstimation.reconstructed_first_term`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/SEPReconstruction.lean:48:0: automatically included section variable(s) unused in theorem `ComplexEstimation.reconstructed_second_term`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ce/SEPReconstruction.lean:109:0: 'ComplexEstimation.reconstruction_first_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SEPReconstruction.lean:110:0: 'ComplexEstimation.reconstruction_second_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SEPReconstruction.lean:111:0: 'ComplexEstimation.reconstructedEffect_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SEPReconstruction.lean:112:0: 'ComplexEstimation.zeroComponentSlack_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SEPReconstruction.lean:113:0: 'ComplexEstimation.reconstructed_first_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SEPReconstruction.lean:114:0: 'ComplexEstimation.reconstructed_second_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/SEPReconstruction.lean:115:0: 'ComplexEstimation.sep_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2485/2525] Replayed TraceNormVariational
+info: ce/TraceNormVariational.lean:93:0: 'ComplexEstimation.fullrank_completion_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/TraceNormVariational.lean:94:0: 'ComplexEstimation.fullrank_completion_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/TraceNormVariational.lean:95:0: 'ComplexEstimation.fullrank_completion_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/TraceNormVariational.lean:96:0: 'ComplexEstimation.regularized_completion_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2486/2525] Replayed TraceNormBridge
+info: ce/TraceNormBridge.lean:49:0: 'ComplexEstimation.spectralAbs_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/TraceNormBridge.lean:50:0: 'ComplexEstimation.spectralAbs_eq_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/TraceNormBridge.lean:51:0: 'ComplexEstimation.matrixTraceNorm_eq_eigen_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/TraceNormBridge.lean:52:0: 'ComplexEstimation.matrixTraceNorm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2763/2839] Replayed TraceNormContinuity
+warning: ce/TraceNormContinuity.lean:39:0: automatically included section variable(s) unused in theorem `ComplexEstimation.continuous_realTrace`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ce/TraceNormContinuity.lean:54:0: 'ComplexEstimation.matrix_sqrt_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/TraceNormContinuity.lean:55:0: 'ComplexEstimation.continuous_realTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/TraceNormContinuity.lean:56:0: 'ComplexEstimation.matrixTraceNorm_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2764/2839] Replayed TraceNormCompletion
+info: ce/TraceNormCompletion.lean:78:0: 'ComplexEstimation.weighted_traceNorm_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/TraceNormCompletion.lean:79:0: 'ComplexEstimation.fullrank_traceNorm_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/TraceNormCompletion.lean:80:0: 'ComplexEstimation.regularized_traceNorm_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/TraceNormCompletion.lean:81:0: 'ComplexEstimation.completionValues_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/TraceNormCompletion.lean:82:0: 'ComplexEstimation.completionValues_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/TraceNormCompletion.lean:83:0: 'ComplexEstimation.traceNorm_completion_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2765/2839] Replayed ExactConeFormulations
+info: ce/ExactConeFormulations.lean:79:0: 'ComplexEstimation.physicalSecondMoment_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/ExactConeFormulations.lean:80:0: 'ComplexEstimation.sep_moment_second_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/ExactConeFormulations.lean:81:0: 'ComplexEstimation.physical_value_is_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/ExactConeFormulations.lean:82:0: 'ComplexEstimation.sep_value_has_physical_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/ExactConeFormulations.lean:83:0: 'ComplexEstimation.finitePhysicalValues_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/ExactConeFormulations.lean:84:0: 'ComplexEstimation.sepProgramValues_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/ExactConeFormulations.lean:85:0: 'ComplexEstimation.finite_tight_sep_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2766/2839] Replayed CommonBlockExactness
+warning: ce/CommonBlockExactness.lean:23:0: automatically included section variable(s) unused in theorem `ComplexEstimation.auxiliaryLift_hermitian`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/CommonBlockExactness.lean:27:0: automatically included section variable(s) unused in theorem `ComplexEstimation.auxiliaryLift_conjugate_fromBlocks`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/CommonBlockExactness.lean:72:0: automatically included section variable(s) unused in theorem `ComplexEstimation.quantumPinch_adjoint`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ce/CommonBlockExactness.lean:129:0: 'ComplexEstimation.auxiliaryLift_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/CommonBlockExactness.lean:130:0: 'ComplexEstimation.auxiliaryLift_conjugate_fromBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/CommonBlockExactness.lean:131:0: 'ComplexEstimation.subsystemPinch_fromBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/CommonBlockExactness.lean:132:0: 'ComplexEstimation.subsystemPinch_partialTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/CommonBlockExactness.lean:133:0: 'ComplexEstimation.subsystemPinch_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/CommonBlockExactness.lean:134:0: 'ComplexEstimation.subsystemPinch_ppt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/CommonBlockExactness.lean:135:0: 'ComplexEstimation.quantumPinch_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/CommonBlockExactness.lean:136:0: 'ComplexEstimation.quantumPinch_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/CommonBlockExactness.lean:137:0: 'ComplexEstimation.subsystemPinch_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/CommonBlockExactness.lean:138:0: 'ComplexEstimation.quantumPinch_trace_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/CommonBlockExactness.lean:139:0: 'ComplexEstimation.common_block_pinching_preserves_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2767/2839] Replayed BlockReassembly
+warning: ce/BlockReassembly.lean:17:0: automatically included section variable(s) unused in theorem `ComplexEstimation.embedQuantum_tensorBlock`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/BlockReassembly.lean:37:0: automatically included section variable(s) unused in theorem `ComplexEstimation.sep_finite_sum`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ce/BlockReassembly.lean:69:0: 'ComplexEstimation.embedQuantum_tensorBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/BlockReassembly.lean:70:0: 'ComplexEstimation.sep_quantum_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/BlockReassembly.lean:71:0: 'ComplexEstimation.sep_finite_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/BlockReassembly.lean:72:0: 'ComplexEstimation.blockwise_sep_reassembly_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2768/2839] Replayed QuantumCompression
+warning: ce/QuantumCompression.lean:10:0: automatically included section variable(s) unused in theorem `ComplexEstimation.embedQuantum_fromBlocks`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/QuantumCompression.lean:32:0: automatically included section variable(s) unused in theorem `ComplexEstimation.embedQuantum_compression`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ce/QuantumCompression.lean:54:0: 'ComplexEstimation.embedQuantum_fromBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/QuantumCompression.lean:55:0: 'ComplexEstimation.embedQuantum_partialTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/QuantumCompression.lean:56:0: 'ComplexEstimation.embedQuantum_ppt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/QuantumCompression.lean:57:0: 'ComplexEstimation.embedQuantum_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/QuantumCompression.lean:58:0: 'ComplexEstimation.compressed_moment_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2769/2839] Replayed RealComplexAffine
+warning: ce/RealComplexAffine.lean:13:0: automatically included section variable(s) unused in theorem `ComplexEstimation.realEstimatorPart_hermitian`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/RealComplexAffine.lean:18:0: automatically included section variable(s) unused in theorem `ComplexEstimation.imagEstimatorPart_hermitian`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/RealComplexAffine.lean:22:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ce/RealComplexAffine.lean:24:0: automatically included section variable(s) unused in theorem `ComplexEstimation.estimator_parts_reconstruct`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/RealComplexAffine.lean:34:0: automatically included section variable(s) unused in theorem `ComplexEstimation.hermitian_trace_product_real`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ce/RealComplexAffine.lean:63:36: This simp argument is unused:
+  Matrix.mul_sub
+
+Hint: Omit it from the simp argument list.
+  simp only [ComplexAffine, complexEstimator, wirtingerMinus, wirtingerPlus, ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲d̲d̲,̲
+      Matrix.m̵u̵l̵_̵add,̵ ̵M̵a̵t̵r̵i̵x̵.̵a̵d̵d̵_mul, Matrix.m̵u̵l̵_̵sub,̵ ̵M̵a̵t̵r̵i̵x̵.̵s̵u̵b̵_mul,
+  ̵  ̵ ̵ ̵Matrix.mul_smul, Matrix.smul_mul, Matrix.trace_add,
+  ̲  ̲ ̲ ̲Matrix.trace_sub, Matrix.trace_smul,
+  ̵  ̵ ̵ ̵smul_eq_mul, hermitian_trace_product_real hρ hX₁,
+  ̲  ̲ ̲ ̲hermitian_trace_product_real hρ hX₂,
+  ̵  ̵ ̵ ̵hermitian_trace_product_real hE₁ hX₁,
+  ̲  ̲ ̲ ̲hermitian_trace_product_real hE₁ hX₂,
+  ̵  ̵ ̵ ̵hermitian_trace_product_real hE₂ hX₁,
+  ̲  ̲ ̲ ̲hermitian_trace_product_real hE₂ hX₂]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: ce/RealComplexAffine.lean:79:0: 'ComplexEstimation.realEstimatorPart_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/RealComplexAffine.lean:80:0: 'ComplexEstimation.imagEstimatorPart_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/RealComplexAffine.lean:81:0: 'ComplexEstimation.estimator_parts_reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/RealComplexAffine.lean:82:0: 'ComplexEstimation.hermitian_trace_product_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/RealComplexAffine.lean:83:0: 'ComplexEstimation.real_complex_affine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2770/2839] Replayed CommonBlockTangents
+warning: ce/CommonBlockTangents.lean:11:0: automatically included section variable(s) unused in theorem `ComplexEstimation.commute_linear_tangents`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ce/CommonBlockTangents.lean:39:0: 'ComplexEstimation.commute_linear_tangents' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/CommonBlockTangents.lean:40:0: 'ComplexEstimation.common_block_pinching_from_real_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2771/2839] Replayed PPTObjective
+info: ce/PPTObjective.lean:67:0: 'ComplexEstimation.completion_value_to_ppt_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/PPTObjective.lean:68:0: 'ComplexEstimation.ppt_fixed_value_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/PPTObjective.lean:69:0: 'ComplexEstimation.ppt_fixed_estimator_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2772/2839] Replayed NagaokaConeFormulation
+info: ce/NagaokaConeFormulation.lean:94:0: 'ComplexEstimation.fixed_ppt_values_subset_program' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/NagaokaConeFormulation.lean:95:0: 'ComplexEstimation.pptProgramValues_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/NagaokaConeFormulation.lean:96:0: 'ComplexEstimation.nagaokaProgramValues_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/NagaokaConeFormulation.lean:97:0: 'ComplexEstimation.ppt_value_has_nagaoka_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/NagaokaConeFormulation.lean:98:0: 'ComplexEstimation.nagaoka_value_bounds_ppt_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/NagaokaConeFormulation.lean:99:0: 'ComplexEstimation.identity_weight_nagaoka_ppt_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2773/2839] Replayed ConditionalBlockPrograms
+info: ce/ConditionalBlockPrograms.lean:114:0: 'ComplexEstimation.isometry_projection_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/ConditionalBlockPrograms.lean:115:0: 'ComplexEstimation.conditional_ppt_value_is_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/ConditionalBlockPrograms.lean:116:0: 'ComplexEstimation.conditional_common_block_cone_value_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ce/ConditionalBlockPrograms.lean:117:0: 'ComplexEstimation.finite_common_block_exactness_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2774/2839] Replayed AuditInterface
+warning: AuditInterface.lean:23:0: automatically included section variable(s) unused in theorem `CEPPTAudit.pt_transport`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: AuditInterface.lean:29:0: automatically included section variable(s) unused in theorem `CEPPTAudit.psd_transport`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: AuditInterface.lean:64:0: automatically included section variable(s) unused in theorem `CEPPTAudit.sep_zero`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: AuditInterface.lean:72:0: ComplexEstimation.LowDimPPTToSEP : Prop
+info: AuditInterface.lean:73:0: ComplexEstimation.blockwise_sep_reassembly_conditional.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  (criterion : LowDimPPTToSEP) {r : ℕ} (d : Fin r → ℕ) (hd : ∀ (s : Fin r), d s ≤ 3)
+  (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ)
+  (Y : (s : Fin r) → Matrix (Fin (d s) ⊕ Fin (d s)) (Fin (d s) ⊕ Fin (d s)) ℂ) (hPPT : ∀ (s : Fin r), IsPPT (Y s)) :
+  IsSEP (∑ s, embedQuantum (J s) (Y s))
+info: AuditInterface.lean:74:0: ComplexEstimation.finite_common_block_exactness_conditional.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  (criterion : LowDimPPTToSEP) {r : ℕ} (d : Fin r → ℕ) (hd : ∀ (s : Fin r), d s ≤ 3)
+  (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ) (hiso : ∀ (s : Fin r), (J s)ᴴ * J s = 1)
+  (horth : ∀ (s t : Fin r), s ≠ t → (J s)ᴴ * J t = 0) (hsum : ∑ s, J s * (J s)ᴴ = 1) {ρ E₁ E₂ : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) (hE₁ : E₁.IsHermitian) (hE₂ : E₂.IsHermitian) (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s)ᴴ))
+  (hc₁ : ∀ (s : Fin r), Commute E₁ (J s * (J s)ᴴ)) (hc₂ : ∀ (s : Fin r), Commute E₂ (J s * (J s)ᴴ))
+  (hfeas : (finitePhysicalValues ρ (wirtingerMinus E₁ E₂) (wirtingerPlus E₁ E₂)).Nonempty) :
+  sInf (finitePhysicalValues ρ (wirtingerMinus E₁ E₂) (wirtingerPlus E₁ E₂)) = sInf (nagaokaProgramValues ρ E₁ E₂)
+info: AuditInterface.lean:75:0: 'ComplexEstimation.sep_implies_ppt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditInterface.lean:76:0: 'ComplexEstimation.finite_common_block_exactness_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditInterface.lean:77:0: 'CEPPTAudit.auxEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditInterface.lean:78:0: 'CEPPTAudit.transposeFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditInterface.lean:79:0: 'CEPPTAudit.pt_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditInterface.lean:80:0: 'CEPPTAudit.psd_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditInterface.lean:81:0: 'CEPPTAudit.ppt_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditInterface.lean:82:0: 'CEPPTAudit.productSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditInterface.lean:83:0: 'CEPPTAudit.sep_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditInterface.lean:84:0: 'CEPPTAudit.sep_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AuditInterface.lean:85:0: 'CEPPTAudit.sep_dim_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2839 jobs).

@@ -1,0 +1,115 @@
+CEWeighted.weight_factorization {W : Weight} (hW : PosDef W) : ∃ G, Gᵀ * G = W ∧ det G ≠ 0
+'CEWeighted.weight_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.sqrt_det_gram (G : Weight) : √(Gᵀ * G).det = |det G|
+'CEWeighted.sqrt_det_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.mix_mul.{u_2} {V : Type u_2} [AddCommMonoid V] [Module ℝ V] (A B : Weight) (x : Fin 2 → V) :
+  mix A (mix B x) = mix (A * B) x
+'CEWeighted.mix_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.mix_one.{u_2} {V : Type u_2} [AddCommMonoid V] [Module ℝ V] (x : Fin 2 → V) : mix 1 x = x
+'CEWeighted.mix_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.mix_hermitian.{u_1} {n : Type u_1} (A : Weight) (X : Fin 2 → Op n) (hX : ∀ (i : Fin 2), IsHermitian (X i))
+  (j : Fin 2) : IsHermitian (mix A X j)
+'CEWeighted.mix_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.mix_commute.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (A : Weight) (X : Fin 2 → Op n) (P : Op n)
+  (h : ∀ (j : Fin 2), Commute (X j) P) (j : Fin 2) : Commute (mix A X j) P
+'CEWeighted.mix_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.commutant_iff.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (A B : Weight) (hBA : B * A = 1)
+  (X : Fin 2 → Op n) (P : Op n) : (∀ (j : Fin 2), Commute (mix A X j) P) ↔ ∀ (j : Fin 2), Commute (X j) P
+'CEWeighted.commutant_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.risk_gram (G : Weight) (x : Fin 2 → ℝ) : mix G x 0 ^ 2 + mix G x 1 ^ 2 = quadratic (Gᵀ * G) x
+'CEWeighted.risk_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.squares_gram.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (G : Weight) (X : Fin 2 → Op n) :
+  secondMoment (mix G X 0) (mix G X 1) = quadraticOperator (Gᵀ * G) X
+'CEWeighted.squares_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.commutator_det.{u_1} {n : Type u_1} [Fintype n] (G : Weight) (X : Fin 2 → Op n) :
+  mix G X 0 * mix G X 1 - mix G X 1 * mix G X 0 = det G • (X 0 * X 1 - X 1 * X 0)
+'CEWeighted.commutator_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.affine_forward.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (G H : Weight) (hGH : G * H = 1) (ρ : Op n)
+  (D X : Fin 2 → Op n) (ha : affine ρ D X) : affine ρ (mix Hᵀ D) (mix G X)
+'CEWeighted.affine_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.affine_iff.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (G H : Weight) (hGH : G * H = 1)
+  (hHG : H * G = 1) (ρ : Op n) (D X : Fin 2 → Op n) : affine ρ D X ↔ affine ρ (mix Hᵀ D) (mix G X)
+'CEWeighted.affine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.matrixTraceNorm_real_smul.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (r : ℝ) (A : Op n) :
+  matrixTraceNorm (r • A) = |r| * matrixTraceNorm A
+'CEWeighted.matrixTraceNorm_real_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.objective_gram.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (G : Weight) (ρ : Op n) (X : Fin 2 → Op n) :
+  nagaokaObjective ρ (mix G X 0) (mix G X 1) = weightedNagaokaObjective (Gᵀ * G) ρ X
+'CEWeighted.objective_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.moment_mix.{u_1} {n : Type u_1} {r : ℕ} (G : Weight) (f : Fin r → Label) (M : Fin r → Op n) :
+  coordinateMoment (fun k => mix G (f k)) M = mix G (coordinateMoment f M)
+'CEWeighted.moment_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.moment_hermitian.{u_1} {n : Type u_1} {r : ℕ} (f : Fin r → Label) (M : Fin r → Op n)
+  (hM : ∀ (k : Fin r), IsHermitian (M k)) (j : Fin 2) : IsHermitian (coordinateMoment f M j)
+'CEWeighted.moment_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.encode_decode (z : ℂ) : encode (decode z) = z
+'CEWeighted.encode_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.encode_first.{u_1} {n : Type u_1} {r : ℕ} (f : Fin r → Label) (M : Fin r → Op n) :
+  physicalFirstMoment (fun k => encode (f k)) M = complexEstimator (coordinateMoment f M 0) (coordinateMoment f M 1)
+'CEWeighted.encode_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.risk_encode.{u_1} {n : Type u_1} [Fintype n] {r : ℕ} (G : Weight) (ρ : Op n) (f : Fin r → Label)
+  (M : Fin r → Op n) :
+  realTrace (ρ * physicalSecondMoment (fun k => encode (mix G (f k))) M) = finiteRisk (Gᵀ * G) ρ f M
+'CEWeighted.risk_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.finite_values_gram.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (G H : Weight) (hGH : G * H = 1)
+  (hHG : H * G = 1) {ρ : Op n} (hρ : IsHermitian ρ) (D : Fin 2 → Op n) (hD : ∀ (j : Fin 2), IsHermitian (D j)) :
+  weightedFiniteValues (Gᵀ * G) ρ D =
+    finitePhysicalValues ρ (wirtingerMinus (mix Hᵀ D 0) (mix Hᵀ D 1)) (wirtingerPlus (mix Hᵀ D 0) (mix Hᵀ D 1))
+'CEWeighted.finite_values_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.nagaoka_values_gram.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (G H : Weight) (hGH : G * H = 1)
+  (hHG : H * G = 1) (ρ : Op n) (D : Fin 2 → Op n) :
+  weightedNagaokaValues (Gᵀ * G) ρ D = nagaokaProgramValues ρ (mix Hᵀ D 0) (mix Hᵀ D 1)
+'CEWeighted.nagaoka_values_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.finite_common_block_exactness.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hd : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ) (hiso : ∀ (s : Fin r), (J s)ᴴ * J s = 1)
+  (horth : ∀ (s t : Fin r), s ≠ t → (J s)ᴴ * J t = 0) (hsum : ∑ s, J s * (J s)ᴴ = 1) {ρ : Op n} (D : Fin 2 → Op n)
+  (W : Weight) (hρ : PosSemidef ρ) (hD : ∀ (j : Fin 2), IsHermitian (D j)) (hW : PosDef W)
+  (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s)ᴴ)) (hcD : ∀ (j : Fin 2) (s : Fin r), Commute (D j) (J s * (J s)ᴴ))
+  (hfeas : (weightedFiniteValues W ρ D).Nonempty) :
+  sInf (weightedFiniteValues W ρ D) = sInf (weightedNagaokaValues W ρ D)
+'CEWeighted.finite_common_block_exactness' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.trace_affine_iff.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ : Op n} (D X : Fin 2 → Op n)
+  (hρ : IsHermitian ρ) (hD : ∀ (j : Fin 2), IsHermitian (D j)) (hX : ∀ (j : Fin 2), IsHermitian (X j)) :
+  affine ρ D X ↔ (∀ (j : Fin 2), (ρ * X j).trace = 0) ∧ ∀ (b j : Fin 2), (D b * X j).trace = 1 b j
+'CEWeighted.trace_affine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.estimatorEquiv.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (G H : Weight) (hGH : G * H = 1)
+  (hHG : H * G = 1) (ρ : Op n) (D : Fin 2 → Op n) (M : Fin r → Op n) :
+  { f // affine ρ D (coordinateMoment f M) } ≃ { g // affine ρ (mix Hᵀ D) (coordinateMoment g M) }
+'CEWeighted.estimatorEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.finite_common_block_exactness.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hd : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ) (hiso : ∀ (s : Fin r), (J s)ᴴ * J s = 1)
+  (horth : ∀ (s t : Fin r), s ≠ t → (J s)ᴴ * J t = 0) (hsum : ∑ s, J s * (J s)ᴴ = 1) {ρ E₁ E₂ : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) (hE₁ : E₁.IsHermitian) (hE₂ : E₂.IsHermitian) (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s)ᴴ))
+  (hc₁ : ∀ (s : Fin r), Commute E₁ (J s * (J s)ᴴ)) (hc₂ : ∀ (s : Fin r), Commute E₂ (J s * (J s)ᴴ))
+  (hfeas : (finitePhysicalValues ρ (wirtingerMinus E₁ E₂) (wirtingerPlus E₁ E₂)).Nonempty) :
+  sInf (finitePhysicalValues ρ (wirtingerMinus E₁ E₂) (wirtingerPlus E₁ E₂)) = sInf (nagaokaProgramValues ρ E₁ E₂)
+'CEPPT.finite_common_block_exactness' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.ppt_iff_sep_two_by_three (Y : CEPPT.Bip 3) : IsPPT Y ↔ IsSEP Y
+'CEPPT.ppt_iff_sep_two_by_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.ppt_iff_sep_two_by_two (Y : CEPPT.Bip 2) : IsPPT Y ↔ IsSEP Y
+'CEPPT.ppt_iff_sep_two_by_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.low_dim_ppt_to_sep : LowDimPPTToSEP
+'CEPPT.low_dim_ppt_to_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.blockwise_sep_reassembly.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hd : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ)
+  (Y : (s : Fin r) → Matrix (Fin (d s) ⊕ Fin (d s)) (Fin (d s) ⊕ Fin (d s)) ℂ) (hPPT : ∀ (s : Fin r), IsPPT (Y s)) :
+  IsSEP (∑ s, embedQuantum (J s) (Y s))
+'CEPPT.blockwise_sep_reassembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.common_block_cone_value_sets.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hd : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ)
+  (hpart : IsProjectionPartition fun s => J s * (J s)ᴴ) (ρ E Ebar : Matrix n n ℂ)
+  (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s)ᴴ)) (hcE : ∀ (s : Fin r), Commute E (J s * (J s)ᴴ))
+  (hcEbar : ∀ (s : Fin r), Commute Ebar (J s * (J s)ᴴ)) : sepProgramValues ρ E Ebar = pptProgramValues ρ E Ebar
+'CEPPT.common_block_cone_value_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checkpoint.scalar_partition_bound {r : ℕ} (p q v f : Fin r → ℝ)
+  (h : ∀ (i : Fin r) (t : ℝ), 0 ≤ p i * (t * t) + -2 * q i * t + v i) :
+  (∑ i, f i * q i) ^ 2 ≤ (∑ i, f i ^ 2 * p i) * ∑ i, v i
+'Checkpoint.scalar_partition_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checkpoint.sld_cell_quadratic.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ D L M : Op n} (hρ : PosSemidef ρ)
+  (hL : IsHermitian L) (hM : PosSemidef M) (hSLD : 2 • D = L * ρ + ρ * L) (t : ℝ) :
+  0 ≤ realTrace (ρ * M) * (t * t) + -2 * realTrace (D * M) * t + realTrace (L * ρ * L * M)
+'Checkpoint.sld_cell_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.weighted_quadratic_trace_real.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (W : Weight) (hW : PosDef W)
+  {ρ : Op n} (hρ : IsHermitian ρ) (X : Fin 2 → Op n) (hX : ∀ (j : Fin 2), IsHermitian (X j)) :
+  (ρ * quadraticOperator W X).trace = ↑(realTrace (ρ * quadraticOperator W X))
+'CEWeighted.weighted_quadratic_trace_real' depends on axioms: [propext, Classical.choice, Quot.sound]

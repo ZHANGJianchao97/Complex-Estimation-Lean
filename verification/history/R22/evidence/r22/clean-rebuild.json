@@ -1,0 +1,351 @@
+{
+  "initial_object_count": 0,
+  "toolchain": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "source_root": "[LOCAL_ROOT]\\CE_PPT_2x3\\local\\rebuild22-LOCAL\\src",
+  "working_project_objects_on_lean_path": false,
+  "lean_path": [
+    "[LOCAL_ROOT]\\CE_PPT_2x3\\local\\rebuild22-LOCAL\\objects",
+    "[LOCAL_ROOT]\\CE_PPT_2x3\\local\\mathlib\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean",
+    "[LOCAL_ROOT]\\CE_PPT_2x3\\local\\mathlib\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean",
+    "[LOCAL_ROOT]\\CE_PPT_2x3\\local\\mathlib\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean",
+    "[LOCAL_ROOT]\\CE_PPT_2x3\\local\\mathlib\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean",
+    "[LOCAL_ROOT]\\CE_PPT_2x3\\local\\mathlib\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean",
+    "[LOCAL_ROOT]\\CE_PPT_2x3\\local\\mathlib\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean",
+    "[LOCAL_ROOT]\\CE_PPT_2x3\\local\\mathlib\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean",
+    "[LOCAL_ROOT]\\CE_PPT_2x3\\local\\mathlib\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean",
+    "[LOCAL_ROOT]\\CE_PPT_2x3\\local\\mathlib\\.lake\\build\\lib\\lean",
+    "[LOCAL_ROOT]\\Tools\\Lean\\lean-4.24.0-windows\\lib\\lean"
+  ],
+  "entry_module": "CEIntegration",
+  "module_count": 40,
+  "modules": {
+    "AuditInterface": {
+      "source_sha256": "d41600aba3ab6fb97b6dc0a46b2e6e92e40737f9e238ed2268dca54f22454ecf",
+      "object_sha256": "eb7ffbcddef37a23bdf50263cda0143451499ca100b808f63c58b362d4ec1966",
+      "imports_local": [
+        "ConditionalBlockPrograms"
+      ],
+      "exit": 0
+    },
+    "BlockReassembly": {
+      "source_sha256": "f8c01d458fd6ad61dfe7823fb2e3e2a43af82bdcda7fcc9f7e5b6b27399490bb",
+      "object_sha256": "b933f25582c803f9737614379b2495193699dff70c7429425278e21ac7dc6868",
+      "imports_local": [
+        "CommonBlockExactness"
+      ],
+      "exit": 0
+    },
+    "CEIntegration": {
+      "source_sha256": "8051aab615d78cdc2e9758d51c14192b5acdc0c5474a6b6fe63112d864bbbdce",
+      "object_sha256": "516c1a61953b2696e3b309f111d97925c5a339f4108dfab8116c29f871367f83",
+      "imports_local": [
+        "ConditionalBlockPrograms",
+        "TwoByThreePPT"
+      ],
+      "exit": 0
+    },
+    "CommonBlockExactness": {
+      "source_sha256": "65ebb595e68e3265ef0f5153dc8dbb032db2b3fb88bf31a5ac28cddd9e15f008",
+      "object_sha256": "c1f218d107624034fb8a6bb97b0f8c7f3809f86c0a0cb0fe0ae0388815ababe5",
+      "imports_local": [
+        "ExactConeFormulations"
+      ],
+      "exit": 0
+    },
+    "CommonBlockTangents": {
+      "source_sha256": "1b2ba4a07d86f9737a82ff8f3a69e8a84b1136bef97ac245bd4941900b9a05a2",
+      "object_sha256": "1aeaeb8b436acd221b60f2957e33482fa8205ac20a31a808c5af406f2354da3a",
+      "imports_local": [
+        "CommonBlockExactness",
+        "RealComplexAffine"
+      ],
+      "exit": 0
+    },
+    "ComplexAlgebra": {
+      "source_sha256": "59961a6396ad76771c283e16e701c68642db77edf8c592bbeb8758ebbf30d4e9",
+      "object_sha256": "6c824de01e67e85c02ac54dcf83a9b6a9f44616b98a939e43ebd630251cd9b4e",
+      "imports_local": [],
+      "exit": 0
+    },
+    "ConditionalBlockPrograms": {
+      "source_sha256": "a270a3e9579c0f0d898bd6be45618b1fb69556660a460f0aadbf49562c0026ef",
+      "object_sha256": "314bb5813b07c37893b92a254c6731f87a7433e0284b0673b4795b2fd46ca84c",
+      "imports_local": [
+        "CommonBlockTangents",
+        "NagaokaConeFormulation",
+        "QuantumCompression"
+      ],
+      "exit": 0
+    },
+    "CoordinateReduction": {
+      "source_sha256": "ab12ceabe5d9767dbf273bf87726adeec72d339192d37ba15f5f5bf3c852164b",
+      "object_sha256": "a45bfb64d0ce670b21fc4e8d14594e7764f9abc1256036818a4cc93254881a67",
+      "imports_local": [
+        "ScalarPivot"
+      ],
+      "exit": 0
+    },
+    "DefectGrams": {
+      "source_sha256": "c722069711449814b4839117b1b74ec636127515d20068cf77fec13b5a15742e",
+      "object_sha256": "65fb4e99a2ec0ef841198529ee7d09a4a112b4d52fa015c848a4d34aa96ff7e6",
+      "imports_local": [],
+      "exit": 0
+    },
+    "ExactConeFormulations": {
+      "source_sha256": "95400de135665440c9aa81510e9f0b9dd77161e112fe65fbca8b64d6560df22f",
+      "object_sha256": "c409bde7bc7212437609b40fe65a690f41cb722894c22d417fb7693fbd3974e6",
+      "imports_local": [
+        "SEPReconstruction",
+        "TraceNormCompletion"
+      ],
+      "exit": 0
+    },
+    "NagaokaConeFormulation": {
+      "source_sha256": "c02f23689708aadec169a01c22e44401ff492d849d53d1b11732368bd695fe7a",
+      "object_sha256": "fca1183c328a8337882d363805686d8fcca04a362c70a55a206cb5987acd537a",
+      "imports_local": [
+        "PPTObjective",
+        "RealComplexAffine"
+      ],
+      "exit": 0
+    },
+    "NormalCompletion": {
+      "source_sha256": "1c2c33bf7e61a144df11654203c14d2b799287aec4ef6dd0d74321b929e28a7d",
+      "object_sha256": "18a09b813d510f67da57fa2666fa6bde1c9cf21825c4e79facfd3b78fa109fb4",
+      "imports_local": [
+        "DefectGrams",
+        "PrescribedPhase"
+      ],
+      "exit": 0
+    },
+    "NormalCompression": {
+      "source_sha256": "474087720c82ec86ce2343d8a094422b75bd72d2d8310373262d1948e3523e2d",
+      "object_sha256": "b061186e12655e416b4f9006038c4e1c70067c9052fc7ef420efd5788205dae5",
+      "imports_local": [
+        "NormalCompletion",
+        "NormalSpectrum",
+        "SEPCone"
+      ],
+      "exit": 0
+    },
+    "NormalSpectrum": {
+      "source_sha256": "afb87f26e1802673c404503488eb884fd3c7aa7aad304a7058882e47a0e4cbf4",
+      "object_sha256": "6903ea330c751e470ea72a1e45c88311cdb3c63965c8312cbb558b3b1784a6fa",
+      "imports_local": [],
+      "exit": 0
+    },
+    "PPTCone": {
+      "source_sha256": "91d1b2a45506202fd0ba7ee91c459b4a9e6d7f3c6340d9880362a41ac66f027d",
+      "object_sha256": "b5d13528c3e5a20676e5ec37af11ddefa6e755602f4ad033c1ebc941d3e5de0e",
+      "imports_local": [
+        "ComplexAlgebra",
+        "PPTPilot"
+      ],
+      "exit": 0
+    },
+    "PPTObjective": {
+      "source_sha256": "e8f556bb90d457b7cb86030cb58ff75b9a9d4f1b8e7c7325cc5f758066fd1171",
+      "object_sha256": "6c3bd5907c991433934c27504ee2db4a60f3e35c64df8ca8f3ee1fc32d25b0a5",
+      "imports_local": [
+        "ExactConeFormulations"
+      ],
+      "exit": 0
+    },
+    "PPTPilot": {
+      "source_sha256": "a18184993cf189ce1754eba217f93ed979eafdac6a496029b4fac5fdc9a281f3",
+      "object_sha256": "fe6c58c8d0649b72bcc130af5429bb71b465f02251b13cee552d2c2fa038046d",
+      "imports_local": [],
+      "exit": 0
+    },
+    "PSDOuter": {
+      "source_sha256": "65c1deebe7a92ba8717045e45aaf628808bb46e488c8b8f6613baa7f8b352352",
+      "object_sha256": "7503dbee07434b40d3b0161d25d2dde75f904a3787ec8cf588caa4704a4d2788",
+      "imports_local": [
+        "DefectGrams"
+      ],
+      "exit": 0
+    },
+    "PrescribedPhase": {
+      "source_sha256": "c7fda44a3408119424e6062a8db0e0581e5214d4925d01c4574c544f83981563",
+      "object_sha256": "2272c8727965d42fbf841b236af7eac5ea35e2c4fd164d826d4cdc9472226fa6",
+      "imports_local": [],
+      "exit": 0
+    },
+    "QuantumCompression": {
+      "source_sha256": "34d935755b08a4be463b61bfe4c7b8e656a24ddceb2b6543386c1f4c7d00b2b8",
+      "object_sha256": "85dbdb51d30b00f53fbf30f24a3376f431d596e83818e60809c48d81828b36d8",
+      "imports_local": [
+        "BlockReassembly"
+      ],
+      "exit": 0
+    },
+    "RankDescent": {
+      "source_sha256": "b45f8c3e8684eecab6be69586e6bba67212b94078d1d6a85c67e70636635c72a",
+      "object_sha256": "815d107e513404341ed84a62a4f3f330d0636593ff8a21ce5e20208b0004af71",
+      "imports_local": [
+        "AuditInterface",
+        "SpectralEndpoints",
+        "WhitenPPT"
+      ],
+      "exit": 0
+    },
+    "RawRankPPT": {
+      "source_sha256": "fdb0df16df06fb769c57ca268c7d35d4c29da2e7b19c478c3d934803d5df85a6",
+      "object_sha256": "95e7be8c82548b05c58069498532f9682c071a34cfc51c6c48f1b7bb5b1ff993",
+      "imports_local": [
+        "NormalCompression",
+        "PSDOuter",
+        "SchurRank"
+      ],
+      "exit": 0
+    },
+    "RealComplexAffine": {
+      "source_sha256": "fe7196c9c77049b7429f7b13ef46370069539eca52b3eb109d83788df166525c",
+      "object_sha256": "92ec7b9444a83f75a51db14655bd744a2ef720b0bf0751f6c0bb3e133cf605a7",
+      "imports_local": [
+        "ExactConeFormulations"
+      ],
+      "exit": 0
+    },
+    "SEPCone": {
+      "source_sha256": "b0b3059a4ced29100fc1ed53038ecb308114ed7425139adad507b4139a6aa552",
+      "object_sha256": "2780b0ee38085487d2fdd92f79d60a83f2e2a68205c808ca889f94f7d73c8ba3",
+      "imports_local": [
+        "PPTCone",
+        "SquareRootTrace"
+      ],
+      "exit": 0
+    },
+    "SEPReconstruction": {
+      "source_sha256": "282eff7dcd92ef26dbcdd9d33a6050415ceeda2cecc5c3dd861f126376ecb608",
+      "object_sha256": "e8fc34b5e43b14906eb25b0b2d838f897c71fc58f4fb3510355d43b8df9aaa8d",
+      "imports_local": [
+        "SEPRefinement"
+      ],
+      "exit": 0
+    },
+    "SEPRefinement": {
+      "source_sha256": "f2e44151ca6784fb79dd1843f6a123de4fcdab483562a5d635aa7e0de24eaa0d",
+      "object_sha256": "f89569aa2ff2dfb5078bd0b403f14481fbd0ddd06278cac80033ffc282c501ae",
+      "imports_local": [
+        "SEPCone"
+      ],
+      "exit": 0
+    },
+    "ScalarPivot": {
+      "source_sha256": "df2720206fff2a9283c522bb0d950075ade25182a170352db313da49ccd8ac01",
+      "object_sha256": "ef0abb0ae635af36991a54d225f0b7071cd0d030c81d72e1e7ab2256f2d9cf6f",
+      "imports_local": [
+        "RankDescent"
+      ],
+      "exit": 0
+    },
+    "SchurRank": {
+      "source_sha256": "d45c55dfea467155d016fd29119d05360b32fbde5cea38e78e1ac0dce0e6f723",
+      "object_sha256": "14027e4b1b14ac49556a62c1253c2dfcdafeec499d2859aa5bed6a0f61b39b41",
+      "imports_local": [],
+      "exit": 0
+    },
+    "SpectralEndpoints": {
+      "source_sha256": "315201938407b769191f70dc0042eea260356abd38b73f41faa9e300cfef94db",
+      "object_sha256": "af6314b0da5abe5ab16b0a0a78762ade592139440076e0aae80b3044e3bdc9a6",
+      "imports_local": [
+        "SupportPencil"
+      ],
+      "exit": 0
+    },
+    "SpectralTrace": {
+      "source_sha256": "97a508ed3a83b8a08089c7ad02bdf2d5db4d4f507f15fbf3d254cf5103eb7222",
+      "object_sha256": "3834208ffd1bc98241787e9f9a36c06dd4329e7ea9af3f8f65ee20b311f46ca5",
+      "imports_local": [],
+      "exit": 0
+    },
+    "SquareRootTrace": {
+      "source_sha256": "86a1bb26ce83d4ab9536fb2658ca9c871117ecd487579838960fb50bb1e9a869",
+      "object_sha256": "6c16837ebbb94442f45637cad36f6516b272dbcc18e10b802266590c7e3ef0ee",
+      "imports_local": [
+        "SpectralTrace"
+      ],
+      "exit": 0
+    },
+    "SupportDimension": {
+      "source_sha256": "81eab0de944f9741ae38ebab63a96a5c7895bd4981ba2afad5ac060ff1489620",
+      "object_sha256": "80feb0b0c8534dc9e78a632f2b68084be805f9bf455147ec18714b0e766ec588",
+      "imports_local": [
+        "NormalSpectrum",
+        "PPTCone"
+      ],
+      "exit": 0
+    },
+    "SupportPencil": {
+      "source_sha256": "c131e4ddd13e0a0daead9977b633a7730030bab5705bf6845591ecbf58dadcb6",
+      "object_sha256": "a47f61a6d03e2b9476ea2a73877a74eccd802767d477d372b125393eeb1efcc7",
+      "imports_local": [
+        "ThinSupport"
+      ],
+      "exit": 0
+    },
+    "ThinSupport": {
+      "source_sha256": "75d67e6ff7568a94da4ff036697dff198e7c034fb555bbf893386a4bdefa3083",
+      "object_sha256": "098c9e1f84a56a501b5aa26251dcd630a945da2170c43f1cbd8120748cc1ad71",
+      "imports_local": [
+        "SupportDimension"
+      ],
+      "exit": 0
+    },
+    "TraceNormBridge": {
+      "source_sha256": "cdd750e75badbc0cd953676df370895f8621e1699781405a08a99e510afdeae0",
+      "object_sha256": "ff5474df3aec03997069c1a8b5ca140226cd618629b7ef6a9db81bb82490371b",
+      "imports_local": [
+        "SquareRootTrace"
+      ],
+      "exit": 0
+    },
+    "TraceNormCompletion": {
+      "source_sha256": "f8e89b126f63095ac96deded82ad17d6f608babf7d6fd30543e3dd6b9df1ded1",
+      "object_sha256": "544dbd059283228b828d015788b53793075a5b20b6595211cc303994cb6badd1",
+      "imports_local": [
+        "TraceNormContinuity",
+        "TraceNormVariational"
+      ],
+      "exit": 0
+    },
+    "TraceNormContinuity": {
+      "source_sha256": "34b6e41a9964200be8f3ac63ddd19e973b76bada42bdac0157de8703e0615bae",
+      "object_sha256": "7f2a4ff1c0acabc82eb7a0eebe9a784a393912a0e0530772296a224e41399e7a",
+      "imports_local": [
+        "TraceNormBridge"
+      ],
+      "exit": 0
+    },
+    "TraceNormVariational": {
+      "source_sha256": "12d6af7e6534247b259d577d4779e9073d0882482916200952aac51e62b0ed0d",
+      "object_sha256": "90d77e944fb05d29ef5b0004cddc8d81be864a47f5165a93e70472fb9f0aaf4d",
+      "imports_local": [
+        "SquareRootTrace"
+      ],
+      "exit": 0
+    },
+    "TwoByThreePPT": {
+      "source_sha256": "a14c00f00dc94266910f22cbb94182e81cf91d57430ad39d431c6580b23c4132",
+      "object_sha256": "f3822466d78b64fc5e545976c178b895130f27b1e079baf532723fa3814127a9",
+      "imports_local": [
+        "CoordinateReduction"
+      ],
+      "exit": 0
+    },
+    "WhitenPPT": {
+      "source_sha256": "29273f2d472ca1ca2d9c310da92e9ce1ed0e15a09f06f169a28894f2bbf26717",
+      "object_sha256": "a8397d80dcd2ac5b501267dcf5fffcda2063f4da735770d71024f157a69dcfe5",
+      "imports_local": [
+        "QuantumCompression",
+        "RawRankPPT"
+      ],
+      "exit": 0
+    }
+  },
+  "boundary_source_sha256": "778e3b818053617c398c4ef7d35b7168f3600da23b2f5501ea5e2918301e92e8",
+  "signature_source_sha256": "a873fd276f0abc0fbfec8b173d5f0b7520ced48eb54a2fac715d8569b0e9b7f7",
+  "axiom_reports_matched": 293,
+  "local_objects_reused": 0
+}

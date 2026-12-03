@@ -1,0 +1,7 @@
+.lake/
+*.olean
+*.olean.*
+*.ilean
+*.ilean.*
+*.ir
+/downstream/lake-manifest.json

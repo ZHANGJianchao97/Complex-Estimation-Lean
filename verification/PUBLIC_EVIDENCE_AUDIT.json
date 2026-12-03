@@ -1,0 +1,730 @@
+{
+  "scope": "All staged files before this audit inventory and final generated change/hash reports; final archive additionally checked for forbidden files and sensitive patterns. Review is bounded, not an ownership or absence guarantee.",
+  "rights": "PSI attribution and Apache-2.0 notices retained; no specific incompatible notice detected; authority over unknown contributions remains unverified.",
+  "manuscript": "No raw TeX/PDF or manuscript archive; public scope discussion and unchanged Lean source/signatures retained; private comparison and identifiers redacted.",
+  "files": [
+    {
+      "file": ".gitignore",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "CITATION.cff",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": [
+        "https://github.com/ZHANGJianchao97/Complex-Estimation-Lean"
+      ]
+    },
+    {
+      "file": "ComplexEstimation/Approximation/CoarseGraining.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Approximation/FiniteCorrection.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Approximation/GeneralOutcomeApproximation.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Approximation/OutcomeInfimum.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Approximation/SimpleApproximation.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Blocks/AuditInterface.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Blocks/BlockReassembly.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Blocks/CommonBlockExactness.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Blocks/CommonBlockTangents.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Blocks/ConditionalBlockPrograms.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Blocks/FiniteBlockEquality.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Blocks/ProjectionPartition.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Blocks/QuantumCompression.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Cones/ExactConeFormulations.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Cones/NagaokaConeFormulation.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Cones/PPTBasics.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Cones/PPTCone.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Cones/PPTObjective.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Cones/RealComplexAffine.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Cones/SEPCone.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Cones/SEPReconstruction.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Cones/SEPRefinement.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/LinearAlgebra/ComplexAlgebra.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/LinearAlgebra/DefectGrams.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/LinearAlgebra/NormalCompletion.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/LinearAlgebra/NormalSpectrum.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/LinearAlgebra/PrescribedPhase.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/LinearAlgebra/PSDOuter.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/LinearAlgebra/SchurRank.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/LowDimensional/CoordinateReduction.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/LowDimensional/NormalCompression.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/LowDimensional/RankDescent.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/LowDimensional/RawRankPPT.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/LowDimensional/ScalarPivot.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/LowDimensional/SpectralEndpoints.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/LowDimensional/SupportDimension.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/LowDimensional/SupportPencil.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/LowDimensional/ThinSupport.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/LowDimensional/TwoByThreePPT.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/LowDimensional/WhitenPPT.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Measurement/ScalarPOVM.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Measurement/ScalarResponse.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Measurement/TangentSLD.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Theorem41.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/TraceNorm/SpectralTrace.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/TraceNorm/SquareRootTrace.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/TraceNorm/TraceNormBridge.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/TraceNorm/TraceNormCompletion.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/TraceNorm/TraceNormContinuity.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/TraceNorm/TraceNormVariational.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Weighted/WeightedWhitening.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "ComplexEstimation/Weighted/WeightWhiteningChecks.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "downstream/Consumer.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "downstream/lakefile.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "downstream/lean-toolchain",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "lake-manifest.json",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": [
+        "https://github.com/leanprover-community/LeanSearchClient",
+        "https://github.com/leanprover-community/ProofWidgets4",
+        "https://github.com/leanprover-community/aesop",
+        "https://github.com/leanprover-community/batteries",
+        "https://github.com/leanprover-community/import-graph",
+        "https://github.com/leanprover-community/mathlib4.git",
+        "https://github.com/leanprover-community/plausible",
+        "https://github.com/leanprover-community/quote4",
+        "https://github.com/leanprover/lean4-cli"
+      ]
+    },
+    {
+      "file": "lakefile.lean",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": [
+        "https://github.com/leanprover-community/mathlib4.git"
+      ]
+    },
+    {
+      "file": "lean-toolchain",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "LICENSE",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": [
+        "http://www.apache.org/licenses/",
+        "http://www.apache.org/licenses/LICENSE-2.0"
+      ]
+    },
+    {
+      "file": "NOTICE",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "README.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": [
+        "https://github.com/ZHANGJianchao97/Complex-Estimation-Lean`;",
+        "https://leanprover-community.github.io/install/project.html"
+      ]
+    },
+    {
+      "file": "third-party/oqp/LICENSE",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": [
+        "http://www.apache.org/licenses/",
+        "http://www.apache.org/licenses/LICENSE-2.0"
+      ]
+    },
+    {
+      "file": "third-party/oqp/NOTICE",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": [
+        "https://github.com/PalomarRegistry/PalomarTemplate",
+        "https://github.com/leanprover-community/mathlib4,"
+      ]
+    },
+    {
+      "file": "third-party/oqp/ROOT-LICENSE",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": [
+        "http://www.apache.org/licenses/",
+        "http://www.apache.org/licenses/LICENSE-2.0"
+      ]
+    },
+    {
+      "file": "third-party/oqp/ROOT-NOTICE",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/AXIOM_AUDIT.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/BUILD_IDENTITY.tsv",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/clean-checkout/AXIOM_AUDIT_FINAL.txt",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/clean-checkout/CLEAN_BUILD_LOG.txt",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": [
+        "https://github.com/leanprover-community/LeanSearchClient",
+        "https://github.com/leanprover-community/ProofWidgets4",
+        "https://github.com/leanprover-community/aesop",
+        "https://github.com/leanprover-community/batteries",
+        "https://github.com/leanprover-community/import-graph",
+        "https://github.com/leanprover-community/mathlib4.git",
+        "https://github.com/leanprover-community/plausible",
+        "https://github.com/leanprover-community/quote4",
+        "https://github.com/leanprover/lean4-cli"
+      ]
+    },
+    {
+      "file": "verification/clean-checkout/CLEAN_CHECKOUT_REPORT.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/clean-checkout/DEPENDENCY_REPRODUCTION.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/clean-checkout/DOWNSTREAM_BUILD_LOG.txt",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": [
+        "https://github.com/leanprover-community/LeanSearchClient",
+        "https://github.com/leanprover-community/ProofWidgets4",
+        "https://github.com/leanprover-community/aesop",
+        "https://github.com/leanprover-community/batteries",
+        "https://github.com/leanprover-community/import-graph",
+        "https://github.com/leanprover-community/mathlib4.git",
+        "https://github.com/leanprover-community/plausible",
+        "https://github.com/leanprover-community/quote4",
+        "https://github.com/leanprover/lean4-cli"
+      ]
+    },
+    {
+      "file": "verification/clean-checkout/HARNESS_USAGE.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/clean-checkout/TheoremAuditFixed.lean.txt",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/DEPENDENCY_AUDIT.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R22/CHECKPOINT_R22.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R22/evidence/r22/all-kernel-theorem-axioms.json",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R22/evidence/r22/axioms.json",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R22/evidence/r22/build.log",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R22/evidence/r22/clean-rebuild.json",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R22/evidence/r22/dependency-pins.json",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R22/evidence/r22/kernel-replay.log",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R22/evidence/r22/proof-edges.json",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R22/evidence/r22/signatures.log",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R22/evidence/r22/source-manifest.json",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R22/INTEGRATION_REPORT.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R22/R22_DEPENDENCY_STATUS.txt",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R22/VERIFICATION_REPORT.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R28/lake-build.log",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R28/lake-import.log",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R28/proof-dependencies.json",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R28/signatures-axioms.log",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R28/VERIFICATION_REPORT.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R28/verified-hashes.json",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R28/WEIGHT_WHITENING_REPORT.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R34/GENERAL_OUTCOME_REPORT.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R34/kernel-replay.log",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R34/lake-build.log",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R34/lake-import.log",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R34/pinned-objects.json",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R34/proof-dependencies.json",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R34/R34Checks.log",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R34/VERIFICATION_REPORT.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R34/verified-r34.json",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R40/GENERAL_OUTCOME_REPORT.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R40/kernel-replay.log",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R40/lake-build.log",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R40/lake-import.log",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R40/proof-dependencies.json",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R40/R40Checks.log",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R40/VERIFICATION_REPORT.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R40/verified-r40.json",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R44/FINAL_THEOREM_4_1_STATUS.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R44/kernel-replay.log",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R44/lake-build.log",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R44/lake-import.log",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R44/PROJECTION_FEASIBILITY_REPORT.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R44/proof-dependencies.json",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R44/R44Checks.log",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R44/VERIFICATION_REPORT.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/history/R44/verified-r44.json",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/import-graph.json",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/LICENSE_PROVENANCE.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": [
+        "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      ]
+    },
+    {
+      "file": "verification/MANUSCRIPT_ALIGNMENT.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/PROVENANCE_LICENSE_CHECK.json",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/REDACTION_REPORT.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/REDACTIONS.json",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/source-provenance.tsv",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/SOURCE_ARCHIVES.sha256",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/SOURCE_HASHES.sha256",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    },
+    {
+      "file": "verification/spectral-provenance.json",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": [
+        "https://github.com/physical-superintelligence/oqp-batch-2026.git"
+      ]
+    },
+    {
+      "file": "verification/VERIFICATION_REPORT.md",
+      "review": "public software/source metadata, attribution, build evidence or sanitized historical evidence; no private manuscript file, credential or private URL detected",
+      "urls": []
+    }
+  ]
+}

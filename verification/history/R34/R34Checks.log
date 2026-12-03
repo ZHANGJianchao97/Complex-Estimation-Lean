@@ -1,0 +1,97 @@
+CEGeneral.kernel_compression.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ : ℝ → Op n} {D : Op n}
+  (hd : HasDerivAt ρ D 0) (hp : ∀ᶠ (t : ℝ) in 𝓝 0, PosSemidef (ρ t)) (B : Op n) (hz : Bᴴ * ρ 0 * B = 0) : Bᴴ * D * B = 0
+'CEGeneral.kernel_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEGeneral.tangent_hermitian.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ : ℝ → Op n} {D : Op n}
+  (hd : HasDerivAt ρ D 0) (hp : ∀ᶠ (t : ℝ) in 𝓝 0, PosSemidef (ρ t)) : IsHermitian D
+'CEGeneral.tangent_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEGeneral.exists_sld.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ : ℝ → Op n} {D : Op n} (hd : HasDerivAt ρ D 0)
+  (hp : ∀ᶠ (t : ℝ) in 𝓝 0, PosSemidef (ρ t)) : ∃ L, IsHermitian L ∧ 2 • D = L * ρ 0 + ρ 0 * L
+'CEGeneral.exists_sld' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEGeneral.exists_sld_coordinate.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ : (Fin 2 → ℝ) → Op n}
+  {der : (Fin 2 → ℝ) →L[ℝ] Op n} (hd : HasFDerivAt ρ der 0) (hp : ∀ᶠ (x : Fin 2 → ℝ) in 𝓝 0, PosSemidef (ρ x))
+  (b : Fin 2) : ∃ L, IsHermitian L ∧ 2 • der (Pi.single b 1) = L * ρ 0 + ρ 0 * L
+'CEGeneral.exists_sld_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEGeneral.POVM.ofWeak.{u_1, u_2} {n : Type u_1} {Ω : Type u_2} [Fintype n] [DecidableEq n] [MeasurableSpace Ω]
+  (F : (s : Set Ω) → MeasurableSet s → Matrix n n ℂ) (hp : ∀ (s : Set Ω) (hs : MeasurableSet s), (F s hs).PosSemidef)
+  (h1 : F univ ⋯ = 1)
+  (hweak :
+    ∀ (s : ℕ → Set Ω) (hs : ∀ (k : ℕ), MeasurableSet (s k)),
+      Pairwise (Function.onFun Disjoint s) → ∀ (i j : n), HasSum (fun k => F (s k) ⋯ i j) (F (⋃ k, s k) ⋯ i j)) :
+  POVM Ω n
+'CEGeneral.POVM.ofWeak' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEGeneral.POVM.ofWeakOperator.{u_1, u_2} {n : Type u_1} {Ω : Type u_2} [Fintype n] [DecidableEq n] [MeasurableSpace Ω]
+  (F : (s : Set Ω) → MeasurableSet s → Matrix n n ℂ) (hp : ∀ (s : Set Ω) (hs : MeasurableSet s), (F s hs).PosSemidef)
+  (h1 : F univ ⋯ = 1)
+  (hw :
+    ∀ (s : ℕ → Set Ω) (hs : ∀ (k : ℕ), MeasurableSet (s k)),
+      Pairwise (Function.onFun Disjoint s) →
+        ∀ (u v : n → ℂ), HasSum (fun k => star u ⬝ᵥ F (s k) ⋯ *ᵥ v) (star u ⬝ᵥ F (⋃ k, s k) ⋯ *ᵥ v)) :
+  POVM Ω n
+'CEGeneral.POVM.ofWeakOperator' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEGeneral.POVM.ofWeakOperator_apply.{u_1, u_2} {n : Type u_1} {Ω : Type u_2} [Fintype n] [DecidableEq n]
+  [MeasurableSpace Ω] (F : (s : Set Ω) → MeasurableSet s → Matrix n n ℂ)
+  (hp : ∀ (s : Set Ω) (hs : MeasurableSet s), (F s hs).PosSemidef) (h1 : F univ ⋯ = 1)
+  (hw :
+    ∀ (s : ℕ → Set Ω) (hs : ∀ (k : ℕ), MeasurableSet (s k)),
+      Pairwise (Function.onFun Disjoint s) →
+        ∀ (u v : n → ℂ), HasSum (fun k => star u ⬝ᵥ F (s k) ⋯ *ᵥ v) (star u ⬝ᵥ F (⋃ k, s k) ⋯ *ᵥ v))
+  {s : Set Ω} (hs : MeasurableSet s) : ↑(POVM.ofWeakOperator F hp h1 hw).effect s = F s hs
+'CEGeneral.POVM.ofWeakOperator_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEGeneral.POVM.scalar_apply.{u_1, u_2} {n : Type u_1} {Ω : Type u_2} [Fintype n] [DecidableEq n] [MeasurableSpace Ω]
+  (M : POVM Ω n) (T : Matrix n n ℂ) (s : Set Ω) : ↑(M.scalar T) s = realTrace (T * ↑M.effect s)
+'CEGeneral.POVM.scalar_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEGeneral.POVM.scalar_univ.{u_1, u_2} {n : Type u_1} {Ω : Type u_2} [Fintype n] [DecidableEq n] [MeasurableSpace Ω]
+  (M : POVM Ω n) (T : Matrix n n ℂ) : ↑(M.scalar T) univ = realTrace T
+'CEGeneral.POVM.scalar_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEGeneral.POVM.scalar_nonneg.{u_1, u_2} {n : Type u_1} {Ω : Type u_2} [Fintype n] [DecidableEq n] [MeasurableSpace Ω]
+  (M : POVM Ω n) {T : Matrix n n ℂ} (hT : T.PosSemidef) : 0 ≤[univ] M.scalar T
+'CEGeneral.POVM.scalar_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEGeneral.POVM.law_apply.{u_1, u_2} {n : Type u_1} {Ω : Type u_2} [Fintype n] [DecidableEq n] [MeasurableSpace Ω]
+  (M : POVM Ω n) {T : Matrix n n ℂ} (hT : T.PosSemidef) {s : Set Ω} (hs : MeasurableSet s) :
+  (M.law hT).real s = realTrace (T * ↑M.effect s)
+'CEGeneral.POVM.law_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEGeneral.POVM.law_univ.{u_1, u_2} {n : Type u_1} {Ω : Type u_2} [Fintype n] [DecidableEq n] [MeasurableSpace Ω]
+  (M : POVM Ω n) {T : Matrix n n ℂ} (hT : T.PosSemidef) : (M.law hT).real univ = realTrace T
+'CEGeneral.POVM.law_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEGeneral.score_of_cells.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ ν : Measure Ω) [IsFiniteMeasure μ]
+  [IsFiniteMeasure ν] (σ : SignedMeasure Ω)
+  (cells : ∀ (s : Set Ω), MeasurableSet s → ∀ (t : ℝ), 0 ≤ μ.real s * (t * t) + -2 * ↑σ s * t + ν.real s) :
+  σ ≪ᵥ μ.toENNRealVectorMeasure ∧
+    MemLp (σ.rnDeriv μ) 2 μ ∧ μ.withDensityᵥ (σ.rnDeriv μ) = σ ∧ ∫ (x : Ω), σ.rnDeriv μ x ^ 2 ∂μ ≤ ν.real univ
+'CEGeneral.score_of_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEGeneral.responseFunctional.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} {h : Ω → ℝ} (hh : MemLp h 2 μ) :
+  ↥(Lp ℝ 2 μ) →L[ℝ] ℝ
+'CEGeneral.responseFunctional' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEGeneral.responseFunctional_apply.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} {h : Ω → ℝ}
+  (hh : MemLp h 2 μ) (f : ↥(Lp ℝ 2 μ)) : (responseFunctional hh) f = ∫ (x : Ω), ↑↑f x * h x ∂μ
+'CEGeneral.responseFunctional_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEGeneral.response_integrable.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} {h f : Ω → ℝ} (hh : MemLp h 2 μ)
+  (hf : MemLp f 2 μ) : Integrable (fun x => f x * h x) μ
+'CEGeneral.response_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEGeneral.response_tendsto.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω} {h : Ω → ℝ} (hh : MemLp h 2 μ)
+  {ι : Type u_2} {l : Filter ι} {f : ι → ↥(Lp ℝ 2 μ)} {g : ↥(Lp ℝ 2 μ)} (hf : Tendsto f l (𝓝 g)) :
+  Tendsto (fun i => ∫ (x : Ω), ↑↑(f i) x * h x ∂μ) l (𝓝 (∫ (x : Ω), ↑↑g x * h x ∂μ))
+'CEGeneral.response_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEGeneral.POVM.coordinate_score.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {n : Type u_2} [Fintype n] [DecidableEq n]
+  (M : POVM Ω n) {state : (Fin 2 → ℝ) → Op n} {der : (Fin 2 → ℝ) →L[ℝ] Op n} (hd : HasFDerivAt state der 0)
+  (hp : ∀ᶠ (x : Fin 2 → ℝ) in 𝓝 0, PosSemidef (state x)) (b : Fin 2) :
+  have ρ := state 0;
+  have D := der (Pi.single b 1);
+  have μ := M.law ⋯;
+  have σ := M.scalar D;
+  ∃ L,
+    IsHermitian L ∧
+      2 • D = L * ρ + ρ * L ∧
+        σ ≪ᵥ μ.toENNRealVectorMeasure ∧
+          MemLp (σ.rnDeriv μ) 2 μ ∧
+            μ.withDensityᵥ (σ.rnDeriv μ) = σ ∧ ∫ (x : Ω), σ.rnDeriv μ x ^ 2 ∂μ ≤ realTrace (ρ * L ^ 2)
+'CEGeneral.POVM.coordinate_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.finite_common_block_exactness.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hd : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ) (hiso : ∀ (s : Fin r), (J s)ᴴ * J s = 1)
+  (horth : ∀ (s t : Fin r), s ≠ t → (J s)ᴴ * J t = 0) (hsum : ∑ s, J s * (J s)ᴴ = 1) {ρ : CEWeighted.Op n}
+  (D : Fin 2 → CEWeighted.Op n) (W : CEWeighted.Weight) (hρ : PosSemidef ρ) (hD : ∀ (j : Fin 2), IsHermitian (D j))
+  (hW : PosDef W) (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s)ᴴ))
+  (hcD : ∀ (j : Fin 2) (s : Fin r), Commute (D j) (J s * (J s)ᴴ))
+  (hfeas : (CEWeighted.weightedFiniteValues W ρ D).Nonempty) :
+  sInf (CEWeighted.weightedFiniteValues W ρ D) = sInf (CEWeighted.weightedNagaokaValues W ρ D)
+'CEWeighted.finite_common_block_exactness' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,68 @@
+
+=== Mathlib HEAD ===
+Path: [LOCAL_ROOT]\Tools\Lean\dependencies\mathlib
+f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+
+=== Mathlib Working Tree ===
+Path: [LOCAL_ROOT]\Tools\Lean\dependencies\mathlib
+
+=== Mathlib Diff Summary ===
+Path: [LOCAL_ROOT]\Tools\Lean\dependencies\mathlib
+
+=== Dependency Checkouts ===
+
+=== Dependency: aesop ===
+Path: [LOCAL_ROOT]\Tools\Lean\dependencies\mathlib\.lake\packages\aesop
+725ac8cd67acd70a7beaf47c3725e23484c1ef50
+
+=== Dependency Status: aesop ===
+Path: [LOCAL_ROOT]\Tools\Lean\dependencies\mathlib\.lake\packages\aesop
+
+=== Dependency: batteries ===
+Path: [LOCAL_ROOT]\Tools\Lean\dependencies\mathlib\.lake\packages\batteries
+8da40b72fece29b7d3fe3d768bac4c8910ce9bee
+
+=== Dependency Status: batteries ===
+Path: [LOCAL_ROOT]\Tools\Lean\dependencies\mathlib\.lake\packages\batteries
+
+=== Dependency: Cli ===
+Path: [LOCAL_ROOT]\Tools\Lean\dependencies\mathlib\.lake\packages\Cli
+91c18fa62838ad0ab7384c03c9684d99d306e1da
+
+=== Dependency Status: Cli ===
+Path: [LOCAL_ROOT]\Tools\Lean\dependencies\mathlib\.lake\packages\Cli
+
+=== Dependency: importGraph ===
+Path: [LOCAL_ROOT]\Tools\Lean\dependencies\mathlib\.lake\packages\importGraph
+d768126816be17600904726ca7976b185786e6b9
+
+=== Dependency Status: importGraph ===
+Path: [LOCAL_ROOT]\Tools\Lean\dependencies\mathlib\.lake\packages\importGraph
+
+=== Dependency: LeanSearchClient ===
+Path: [LOCAL_ROOT]\Tools\Lean\dependencies\mathlib\.lake\packages\LeanSearchClient
+99657ad92e23804e279f77ea6dbdeebaa1317b98
+
+=== Dependency Status: LeanSearchClient ===
+Path: [LOCAL_ROOT]\Tools\Lean\dependencies\mathlib\.lake\packages\LeanSearchClient
+
+=== Dependency: plausible ===
+Path: [LOCAL_ROOT]\Tools\Lean\dependencies\mathlib\.lake\packages\plausible
+dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805
+
+=== Dependency Status: plausible ===
+Path: [LOCAL_ROOT]\Tools\Lean\dependencies\mathlib\.lake\packages\plausible
+
+=== Dependency: proofwidgets ===
+Path: [LOCAL_ROOT]\Tools\Lean\dependencies\mathlib\.lake\packages\proofwidgets
+556caed0eadb7901e068131d1be208dd907d07a2
+
+=== Dependency Status: proofwidgets ===
+Path: [LOCAL_ROOT]\Tools\Lean\dependencies\mathlib\.lake\packages\proofwidgets
+
+=== Dependency: Qq ===
+Path: [LOCAL_ROOT]\Tools\Lean\dependencies\mathlib\.lake\packages\Qq
+dea6a3361fa36d5a13f87333dc506ada582e025c
+
+=== Dependency Status: Qq ===
+Path: [LOCAL_ROOT]\Tools\Lean\dependencies\mathlib\.lake\packages\Qq

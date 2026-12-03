@@ -1,0 +1,393 @@
+{
+  "root": "ComplexEstimation.Theorem41",
+  "declaration": "CETheorem.theorem_4_1",
+  "module_count": 52,
+  "local_import_edges": 65,
+  "distinct_mathlib_imports": 27,
+  "count_by_stage": {
+    "R22": 40,
+    "R34": 3,
+    "R40": 5,
+    "R44": 2,
+    "R28": 2
+  },
+  "modules": {
+    "ComplexEstimation.Approximation.CoarseGraining": {
+      "project_imports": [
+        "ComplexEstimation.Measurement.ScalarResponse"
+      ],
+      "mathlib_imports": [
+        "Mathlib.MeasureTheory.Function.SimpleFuncDenseLp"
+      ]
+    },
+    "ComplexEstimation.Approximation.FiniteCorrection": {
+      "project_imports": [
+        "ComplexEstimation.Approximation.SimpleApproximation"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.Approximation.GeneralOutcomeApproximation": {
+      "project_imports": [
+        "ComplexEstimation.Approximation.FiniteCorrection"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.Approximation.OutcomeInfimum": {
+      "project_imports": [
+        "ComplexEstimation.Approximation.GeneralOutcomeApproximation"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.Approximation.SimpleApproximation": {
+      "project_imports": [
+        "ComplexEstimation.Approximation.CoarseGraining"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.Blocks.AuditInterface": {
+      "project_imports": [
+        "ComplexEstimation.Blocks.ConditionalBlockPrograms"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.Blocks.BlockReassembly": {
+      "project_imports": [
+        "ComplexEstimation.Blocks.CommonBlockExactness"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.Blocks.CommonBlockExactness": {
+      "project_imports": [
+        "ComplexEstimation.Cones.ExactConeFormulations"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.Blocks.CommonBlockTangents": {
+      "project_imports": [
+        "ComplexEstimation.Cones.RealComplexAffine",
+        "ComplexEstimation.Blocks.CommonBlockExactness"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.Blocks.ConditionalBlockPrograms": {
+      "project_imports": [
+        "ComplexEstimation.Blocks.QuantumCompression",
+        "ComplexEstimation.Blocks.CommonBlockTangents",
+        "ComplexEstimation.Cones.NagaokaConeFormulation"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.Blocks.FiniteBlockEquality": {
+      "project_imports": [
+        "ComplexEstimation.LowDimensional.TwoByThreePPT",
+        "ComplexEstimation.Blocks.ConditionalBlockPrograms"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.Blocks.ProjectionPartition": {
+      "project_imports": [
+        "ComplexEstimation.Approximation.OutcomeInfimum"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.Blocks.QuantumCompression": {
+      "project_imports": [
+        "ComplexEstimation.Blocks.BlockReassembly"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.Cones.ExactConeFormulations": {
+      "project_imports": [
+        "ComplexEstimation.Cones.SEPReconstruction",
+        "ComplexEstimation.TraceNorm.TraceNormCompletion"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.Cones.NagaokaConeFormulation": {
+      "project_imports": [
+        "ComplexEstimation.Cones.RealComplexAffine",
+        "ComplexEstimation.Cones.PPTObjective"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.Cones.PPTBasics": {
+      "project_imports": [],
+      "mathlib_imports": [
+        "Mathlib.LinearAlgebra.Matrix.PosDef"
+      ]
+    },
+    "ComplexEstimation.Cones.PPTCone": {
+      "project_imports": [
+        "ComplexEstimation.Cones.PPTBasics",
+        "ComplexEstimation.LinearAlgebra.ComplexAlgebra"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.Cones.PPTObjective": {
+      "project_imports": [
+        "ComplexEstimation.Cones.ExactConeFormulations"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.Cones.RealComplexAffine": {
+      "project_imports": [
+        "ComplexEstimation.Cones.ExactConeFormulations"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.Cones.SEPCone": {
+      "project_imports": [
+        "ComplexEstimation.Cones.PPTCone",
+        "ComplexEstimation.TraceNorm.SquareRootTrace"
+      ],
+      "mathlib_imports": [
+        "Mathlib.LinearAlgebra.Matrix.Kronecker"
+      ]
+    },
+    "ComplexEstimation.Cones.SEPReconstruction": {
+      "project_imports": [
+        "ComplexEstimation.Cones.SEPRefinement"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.Cones.SEPRefinement": {
+      "project_imports": [
+        "ComplexEstimation.Cones.SEPCone"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.LinearAlgebra.ComplexAlgebra": {
+      "project_imports": [],
+      "mathlib_imports": [
+        "Mathlib.LinearAlgebra.Matrix.PosDef"
+      ]
+    },
+    "ComplexEstimation.LinearAlgebra.DefectGrams": {
+      "project_imports": [],
+      "mathlib_imports": [
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.LinearAlgebra.Matrix.Trace",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "ComplexEstimation.LinearAlgebra.NormalCompletion": {
+      "project_imports": [
+        "ComplexEstimation.LinearAlgebra.DefectGrams",
+        "ComplexEstimation.LinearAlgebra.PrescribedPhase"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.LinearAlgebra.NormalSpectrum": {
+      "project_imports": [],
+      "mathlib_imports": [
+        "Mathlib.Analysis.InnerProductSpace.JointEigenspace",
+        "Mathlib.LinearAlgebra.Matrix.Hermitian",
+        "Mathlib.Tactic.Module",
+        "Mathlib.Tactic.LinearCombination"
+      ]
+    },
+    "ComplexEstimation.LinearAlgebra.PSDOuter": {
+      "project_imports": [
+        "ComplexEstimation.LinearAlgebra.DefectGrams"
+      ],
+      "mathlib_imports": [
+        "Mathlib.LinearAlgebra.Matrix.PosDef"
+      ]
+    },
+    "ComplexEstimation.LinearAlgebra.PrescribedPhase": {
+      "project_imports": [],
+      "mathlib_imports": [
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Module",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.NormNum"
+      ]
+    },
+    "ComplexEstimation.LinearAlgebra.SchurRank": {
+      "project_imports": [],
+      "mathlib_imports": [
+        "Mathlib.LinearAlgebra.Matrix.Rank",
+        "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+        "Mathlib.LinearAlgebra.Matrix.Hermitian",
+        "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas"
+      ]
+    },
+    "ComplexEstimation.LowDimensional.CoordinateReduction": {
+      "project_imports": [
+        "ComplexEstimation.LowDimensional.ScalarPivot"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.LowDimensional.NormalCompression": {
+      "project_imports": [
+        "ComplexEstimation.Cones.SEPCone",
+        "ComplexEstimation.LinearAlgebra.NormalSpectrum",
+        "ComplexEstimation.LinearAlgebra.NormalCompletion"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.LowDimensional.RankDescent": {
+      "project_imports": [
+        "ComplexEstimation.LowDimensional.SpectralEndpoints",
+        "ComplexEstimation.LowDimensional.WhitenPPT",
+        "ComplexEstimation.Blocks.AuditInterface"
+      ],
+      "mathlib_imports": [
+        "Mathlib.Analysis.Convex.Combination"
+      ]
+    },
+    "ComplexEstimation.LowDimensional.RawRankPPT": {
+      "project_imports": [
+        "ComplexEstimation.LowDimensional.NormalCompression",
+        "ComplexEstimation.LinearAlgebra.PSDOuter",
+        "ComplexEstimation.LinearAlgebra.SchurRank"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.LowDimensional.ScalarPivot": {
+      "project_imports": [
+        "ComplexEstimation.LowDimensional.RankDescent"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.LowDimensional.SpectralEndpoints": {
+      "project_imports": [
+        "ComplexEstimation.LowDimensional.SupportPencil"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.LowDimensional.SupportDimension": {
+      "project_imports": [
+        "ComplexEstimation.LinearAlgebra.NormalSpectrum",
+        "ComplexEstimation.Cones.PPTCone"
+      ],
+      "mathlib_imports": [
+        "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas"
+      ]
+    },
+    "ComplexEstimation.LowDimensional.SupportPencil": {
+      "project_imports": [
+        "ComplexEstimation.LowDimensional.ThinSupport"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.LowDimensional.ThinSupport": {
+      "project_imports": [
+        "ComplexEstimation.LowDimensional.SupportDimension"
+      ],
+      "mathlib_imports": [
+        "Mathlib.Analysis.Matrix.Order"
+      ]
+    },
+    "ComplexEstimation.LowDimensional.TwoByThreePPT": {
+      "project_imports": [
+        "ComplexEstimation.LowDimensional.CoordinateReduction"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.LowDimensional.WhitenPPT": {
+      "project_imports": [
+        "ComplexEstimation.LowDimensional.RawRankPPT",
+        "ComplexEstimation.Blocks.QuantumCompression"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.Measurement.ScalarPOVM": {
+      "project_imports": [
+        "ComplexEstimation.Weighted.WeightedWhitening"
+      ],
+      "mathlib_imports": [
+        "Mathlib.MeasureTheory.VectorMeasure.Basic"
+      ]
+    },
+    "ComplexEstimation.Measurement.ScalarResponse": {
+      "project_imports": [
+        "ComplexEstimation.Measurement.ScalarPOVM",
+        "ComplexEstimation.Measurement.TangentSLD",
+        "ComplexEstimation.Weighted.WeightWhiteningChecks"
+      ],
+      "mathlib_imports": [
+        "Mathlib.MeasureTheory.VectorMeasure.Decomposition.RadonNikodym",
+        "Mathlib.MeasureTheory.Function.AEEqOfIntegral",
+        "Mathlib.MeasureTheory.Function.L2Space"
+      ]
+    },
+    "ComplexEstimation.Measurement.TangentSLD": {
+      "project_imports": [
+        "ComplexEstimation.Weighted.WeightedWhitening"
+      ],
+      "mathlib_imports": [
+        "Mathlib.Analysis.Calculus.Deriv.Slope"
+      ]
+    },
+    "ComplexEstimation.Theorem41": {
+      "project_imports": [
+        "ComplexEstimation.Blocks.ProjectionPartition"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.TraceNorm.SpectralTrace": {
+      "project_imports": [],
+      "mathlib_imports": [
+        "Mathlib.LinearAlgebra.Matrix.PosDef"
+      ]
+    },
+    "ComplexEstimation.TraceNorm.SquareRootTrace": {
+      "project_imports": [
+        "ComplexEstimation.TraceNorm.SpectralTrace"
+      ],
+      "mathlib_imports": [
+        "Mathlib.Analysis.Matrix.Order"
+      ]
+    },
+    "ComplexEstimation.TraceNorm.TraceNormBridge": {
+      "project_imports": [
+        "ComplexEstimation.TraceNorm.SquareRootTrace"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.TraceNorm.TraceNormCompletion": {
+      "project_imports": [
+        "ComplexEstimation.TraceNorm.TraceNormVariational",
+        "ComplexEstimation.TraceNorm.TraceNormContinuity"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.TraceNorm.TraceNormContinuity": {
+      "project_imports": [
+        "ComplexEstimation.TraceNorm.TraceNormBridge"
+      ],
+      "mathlib_imports": [
+        "Mathlib.Analysis.CStarAlgebra.Matrix",
+        "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Continuity",
+        "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic"
+      ]
+    },
+    "ComplexEstimation.TraceNorm.TraceNormVariational": {
+      "project_imports": [
+        "ComplexEstimation.TraceNorm.SquareRootTrace"
+      ],
+      "mathlib_imports": []
+    },
+    "ComplexEstimation.Weighted.WeightWhiteningChecks": {
+      "project_imports": [
+        "ComplexEstimation.Weighted.WeightedWhitening"
+      ],
+      "mathlib_imports": [
+        "Mathlib.Algebra.QuadraticDiscriminant"
+      ]
+    },
+    "ComplexEstimation.Weighted.WeightedWhitening": {
+      "project_imports": [
+        "ComplexEstimation.Blocks.FiniteBlockEquality"
+      ],
+      "mathlib_imports": [
+        "Mathlib.Tactic.Module"
+      ]
+    }
+  }
+}

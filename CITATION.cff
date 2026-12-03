@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "For academic use, please cite the preferred paper below; also cite the software when appropriate."
+title: "Complex-Estimation-Lean"
+type: software
+version: "v1.0.0"
+license: Apache-2.0
+authors:
+  - family-names: Zhang
+    given-names: Jianchao
+# Software maintainer (contact details are intentionally omitted).
+contact:
+  - family-names: Zhang
+    given-names: Jianchao
+# Proposed canonical URL: account confirmed by the author; repository existence is not asserted.
+repository-code: "https://github.com/ZHANGJianchao97/Complex-Estimation-Lean"
+preferred-citation:
+  type: generic
+  title: "Complex Estimation and Low-Dimensional Exactness of the Nagaoka Bound"
+  authors:
+    - family-names: Zhang
+      given-names: Jianchao
+    - family-names: Hayashi
+      given-names: Masahito

@@ -1,0 +1,14 @@
+Complex-Estimation-Lean v1.0.0
+Software author and maintainer: Jianchao Zhang.
+Paper authors: Jianchao Zhang and Masahito Hayashi.
+
+Existing third-party attribution (retained verbatim in its source file):
+Copyright 2026 Physical Superintelligence PBC. Apache-2.0.
+NormalSpectrum.lean was adapted from
+PPTCompositionBound/ForMathlib/UnitaryEigenbasis.lean, with generalization
+from unitary to normal matrices and a port to Lean 4.24.
+The original upstream root and result-specific NOTICE and license files
+are retained under third-party/oqp/. Those notices describe the upstream
+project and do not attribute this entire package or its paper to PSI.
+Dependencies are fetched separately and retain their own notices/licenses.
+This informational attribution does not assert ownership of third-party work.

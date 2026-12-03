@@ -1,0 +1,1093 @@
+CEPPTAudit.auxEquiv.{u_1} {n : Type u_1} : n ⊕ n ≃ Fin 2 × n
+'CEPPTAudit.auxEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPTAudit.transposeFirst.{u_1} {n : Type u_1} (X : Matrix (Fin 2 × n) (Fin 2 × n) ℂ) : Matrix (Fin 2 × n) (Fin 2 × n) ℂ
+'CEPPTAudit.transposeFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPTAudit.pt_transport.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (X : Matrix (Fin 2 × n) (Fin 2 × n) ℂ) :
+  ComplexEstimation.partialTranspose (X.submatrix ComplexEstimation.auxQuantumIndex ComplexEstimation.auxQuantumIndex) =
+    (CEPPTAudit.transposeFirst X).submatrix ComplexEstimation.auxQuantumIndex ComplexEstimation.auxQuantumIndex
+'CEPPTAudit.pt_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPTAudit.psd_transport.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (X : Matrix (Fin 2 × n) (Fin 2 × n) ℂ) :
+  (X.submatrix ComplexEstimation.auxQuantumIndex ComplexEstimation.auxQuantumIndex).PosSemidef ↔ X.PosSemidef
+'CEPPTAudit.psd_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPTAudit.ppt_transport.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (X : Matrix (Fin 2 × n) (Fin 2 × n) ℂ) :
+  ComplexEstimation.IsPPT (X.submatrix ComplexEstimation.auxQuantumIndex ComplexEstimation.auxQuantumIndex) ↔
+    X.PosSemidef ∧ (CEPPTAudit.transposeFirst X).PosSemidef
+'CEPPTAudit.ppt_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPTAudit.productSum.{u_1} {n : Type u_1} [Fintype n] (X : Matrix (Fin 2 × n) (Fin 2 × n) ℂ) : Prop
+'CEPPTAudit.productSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPTAudit.sep_transport.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (X : Matrix (Fin 2 × n) (Fin 2 × n) ℂ) :
+  ComplexEstimation.IsSEP (X.submatrix ComplexEstimation.auxQuantumIndex ComplexEstimation.auxQuantumIndex) ↔
+    CEPPTAudit.productSum X
+'CEPPTAudit.sep_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPTAudit.sep_zero.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] : ComplexEstimation.IsSEP 0
+'CEPPTAudit.sep_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPTAudit.sep_dim_zero (Y : Matrix (Fin 0 ⊕ Fin 0) (Fin 0 ⊕ Fin 0) ℂ) : ComplexEstimation.IsSEP Y
+'CEPPTAudit.sep_dim_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.V : Type
+'CEPPT.V' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.phase_on_line.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℂ E] [FiniteDimensional ℂ E]
+  (h : Module.finrank ℂ E = 1) (r s : E) (hrs : ‖r‖ = ‖s‖) : ∃ ν, ‖ν‖ = 1 ∧ ν • r = s
+'CEPPT.phase_on_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.phase_in_submodule (S : Submodule ℂ CEPPT.V) (h : Module.finrank ℂ ↥S = 1) (r s : CEPPT.V) (hr : r ∈ S)
+  (hs : s ∈ S) (hn : ‖r‖ = ‖s‖) : ∃ ν, ‖ν‖ = 1 ∧ ν • r = s
+'CEPPT.phase_in_submodule' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.prescribed_phase (x y u v : CEPPT.V) (hxy : LinearIndependent ℂ ![x, y]) (hg : inner ℂ x x = inner ℂ y y)
+  (hx : inner ℂ x v = inner ℂ u y) (hy : inner ℂ y v = inner ℂ u x) (hn : inner ℂ u u = inner ℂ v v) :
+  ∃ ν z, ‖ν‖ = 1 ∧ ν • u + z • y = v + (ν * (starRingEnd ℂ) z) • x
+'CEPPT.prescribed_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.Vec3 : Type
+'CEPPT.Vec3' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.Mat3 : Type
+'CEPPT.Mat3' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.col (x : CEPPT.Vec3) : Matrix (Fin 3) Unit ℂ
+'CEPPT.col' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.outer (x : CEPPT.Vec3) : Matrix (Fin 3) (Fin 3) ℂ
+'CEPPT.outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.act (B : CEPPT.Mat3) (x : CEPPT.Vec3) : CEPPT.Vec3
+'CEPPT.act' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.inner_trace (x y : CEPPT.Vec3) : inner ℂ x y = ((CEPPT.col x).conjTranspose * CEPPT.col y).trace
+'CEPPT.inner_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.col_act (B : CEPPT.Mat3) (x : CEPPT.Vec3) : CEPPT.col (CEPPT.act B x) = B * CEPPT.col x
+'CEPPT.col_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.act_mul (A B : CEPPT.Mat3) (x : CEPPT.Vec3) : CEPPT.act (A * B) x = CEPPT.act A (CEPPT.act B x)
+'CEPPT.act_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.adj_move (B : CEPPT.Mat3) (x y : CEPPT.Vec3) :
+  inner ℂ (CEPPT.act (Matrix.conjTranspose B) x) y = inner ℂ x (CEPPT.act B y)
+'CEPPT.adj_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.trace_outer (x : CEPPT.Vec3) : (CEPPT.outer x).trace = inner ℂ x x
+'CEPPT.trace_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.trace_mul_outer (B : CEPPT.Mat3) (x : CEPPT.Vec3) : (B * CEPPT.outer x).trace = inner ℂ x (CEPPT.act B x)
+'CEPPT.trace_mul_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.trace_outer_sq (x : CEPPT.Vec3) : (CEPPT.outer x * CEPPT.outer x).trace = inner ℂ x x ^ 2
+'CEPPT.trace_outer_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.defect_grams (B C : CEPPT.Mat3) (x y : CEPPT.Vec3) (h₁ : C - B * Matrix.conjTranspose B = CEPPT.outer x)
+  (h₂ : C - Matrix.conjTranspose B * B = CEPPT.outer y) :
+  inner ℂ x x = inner ℂ y y ∧
+    inner ℂ x (CEPPT.act B y) = inner ℂ (CEPPT.act (Matrix.conjTranspose B) x) y ∧
+      inner ℂ y (CEPPT.act B y) = inner ℂ (CEPPT.act (Matrix.conjTranspose B) x) x ∧
+        inner ℂ (CEPPT.act (Matrix.conjTranspose B) x) (CEPPT.act (Matrix.conjTranspose B) x) =
+          inner ℂ (CEPPT.act B y) (CEPPT.act B y)
+'CEPPT.defect_grams' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.Ext : Type
+'CEPPT.Ext' does not depend on any axioms
+CEPPT.scalar (z : ℂ) : Matrix Unit Unit ℂ
+'CEPPT.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.completion (B : CEPPT.Mat3) (x y : CEPPT.Vec3) (ν z : ℂ) : Matrix CEPPT.Ext CEPPT.Ext ℂ
+'CEPPT.completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.col_add (x y : CEPPT.Vec3) : CEPPT.col (x + y) = CEPPT.col x + CEPPT.col y
+'CEPPT.col_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.col_smul (a : ℂ) (x : CEPPT.Vec3) : CEPPT.col (a • x) = a • CEPPT.col x
+'CEPPT.col_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.scalar_adj (a : ℂ) : (CEPPT.scalar a).conjTranspose = CEPPT.scalar ((starRingEnd ℂ) a)
+'CEPPT.scalar_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.column_mul_scalar (X : Matrix (Fin 3) Unit ℂ) (z : ℂ) : X * CEPPT.scalar z = z • X
+'CEPPT.column_mul_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.scalar_gram (x : CEPPT.Vec3) : (CEPPT.col x).conjTranspose * CEPPT.col x = CEPPT.scalar (inner ℂ x x)
+'CEPPT.scalar_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.prescribed_normal_completion (B C : CEPPT.Mat3) (x y : CEPPT.Vec3)
+  (h₁ : C - B * Matrix.conjTranspose B = CEPPT.outer x) (h₂ : C - Matrix.conjTranspose B * B = CEPPT.outer y)
+  (hxy : LinearIndependent ℂ ![x, y]) :
+  ∃ ν z,
+    ‖ν‖ = 1 ∧
+      have N := CEPPT.completion B x y ν z;
+      N.conjTranspose * N = N * N.conjTranspose ∧
+        N.toBlocks₁₁ = B ∧ (N.conjTranspose * N).toBlocks₁₁ = C ∧ (N * N.conjTranspose).toBlocks₁₁ = C
+'CEPPT.prescribed_normal_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.dependent_defects (B C : CEPPT.Mat3) (x y : CEPPT.Vec3) (h₁ : C - B * Matrix.conjTranspose B = CEPPT.outer x)
+  (h₂ : C - Matrix.conjTranspose B * B = CEPPT.outer y) (hxy : ¬LinearIndependent ℂ ![x, y]) :
+  CEPPT.outer x = CEPPT.outer y ∧ Matrix.conjTranspose B * B = B * Matrix.conjTranspose B
+'CEPPT.dependent_defects' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.cartesian_re_hermitian.{u_1} {n : Type u_1} (W : Matrix n n ℂ) : ((1 / 2) • (W + W.conjTranspose)).IsHermitian
+'CEPPT.cartesian_re_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.cartesian_im_hermitian.{u_1} {n : Type u_1} (W : Matrix n n ℂ) :
+  ((-Complex.I / 2) • (W - W.conjTranspose)).IsHermitian
+'CEPPT.cartesian_im_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.cartesian_reconstruct.{u_1} {n : Type u_1} (W : Matrix n n ℂ) :
+  (1 / 2) • (W + W.conjTranspose) + Complex.I • (-Complex.I / 2) • (W - W.conjTranspose) = W
+'CEPPT.cartesian_reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.cartesian_parts_commute.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (W : Matrix n n ℂ)
+  (hW : W.conjTranspose * W = W * W.conjTranspose) :
+  Commute ((1 / 2) • (W + W.conjTranspose)) ((-Complex.I / 2) • (W - W.conjTranspose))
+'CEPPT.cartesian_parts_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.joint_basis.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] {d : ℕ}
+  (hn : Module.finrank ℂ E = d) (J : ℂ × ℂ → Submodule ℂ E) (hd : DirectSum.IsInternal J)
+  (ho : OrthogonalFamily ℂ (fun i => ↥(J i)) fun i => (J i).subtypeₗᵢ) : ∃ b idx, ∀ (j : Fin d), b j ∈ J (idx j)
+'CEPPT.joint_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.normal_eigenbasis (d : ℕ) (W : Matrix (Fin d) (Fin d) ℂ) (hW : W.conjTranspose * W = W * W.conjTranspose) :
+  ∃ U c, U.conjTranspose * U = 1 ∧ U * U.conjTranspose = 1 ∧ W * U = U * Matrix.diagonal c
+'CEPPT.normal_eigenbasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.fin_compression_sep.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (d : ℕ) (W : Matrix (Fin d) (Fin d) ℂ)
+  (hn : W.conjTranspose * W = W * W.conjTranspose) (f : n ↪ Fin d) :
+  ComplexEstimation.IsSEP
+    (ComplexEstimation.moment (W.conjTranspose.submatrix ⇑f ⇑f) ((W * W.conjTranspose).submatrix ⇑f ⇑f))
+'CEPPT.fin_compression_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.normal_compression_sep.{u_1, u_2} {n : Type u_1} {s : Type u_2} [Fintype n] [DecidableEq n] [Fintype s]
+  [DecidableEq s] (N : Matrix s s ℂ) (hn : N.conjTranspose * N = N * N.conjTranspose) (f : n ↪ s) :
+  ComplexEstimation.IsSEP
+    (ComplexEstimation.moment (N.conjTranspose.submatrix ⇑f ⇑f) ((N * N.conjTranspose).submatrix ⇑f ⇑f))
+'CEPPT.normal_compression_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.sep_add_product.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {Y : Matrix (n ⊕ n) (n ⊕ n) ℂ}
+  (hY : ComplexEstimation.IsSEP Y) (P : Matrix (Fin 2) (Fin 2) ℂ) (Q : Matrix n n ℂ) (hp : P.PosSemidef)
+  (hq : Q.PosSemidef) : ComplexEstimation.IsSEP (ComplexEstimation.tensorBlock P Q + Y)
+'CEPPT.sep_add_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.normalized_defects_sep (B C : CEPPT.Mat3) (x y : CEPPT.Vec3) (h₁ : C - B * Matrix.conjTranspose B = CEPPT.outer x)
+  (h₂ : C - Matrix.conjTranspose B * B = CEPPT.outer y) :
+  ComplexEstimation.IsSEP (Matrix.fromBlocks 1 (Matrix.conjTranspose B) B C)
+'CEPPT.normalized_defects_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.diagKerEquiv.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (D : Matrix n n ℂ) :
+  ↥(LinearMap.ker D.mulVecLin) ≃ₗ[ℂ] ↥(LinearMap.ker (Matrix.fromBlocks 1 0 0 D).mulVecLin)
+'CEPPT.diagKerEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.rank_diag_one.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (D : Matrix n n ℂ) :
+  (Matrix.fromBlocks 1 0 0 D).rank = Fintype.card n + D.rank
+'CEPPT.rank_diag_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.schur_rank.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (B C : Matrix n n ℂ) :
+  (Matrix.fromBlocks 1 B.conjTranspose B C).rank = Fintype.card n + (C - B * B.conjTranspose).rank
+'CEPPT.schur_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.psd_rank_le_one_outer (D : CEPPT.Mat3) (hd : Matrix.PosSemidef D) (hr : Matrix.rank D ≤ 1) :
+  ∃ x, D = CEPPT.outer x
+'CEPPT.psd_rank_le_one_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.normalizedBlock.{u_1} {n : Type u_1} [DecidableEq n] (B C : Matrix n n ℂ) : Matrix (n ⊕ n) (n ⊕ n) ℂ
+'CEPPT.normalizedBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.normalized_defect_psd.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (B C : Matrix n n ℂ)
+  (hp : ComplexEstimation.IsPPT (CEPPT.normalizedBlock B C)) :
+  (C - B * B.conjTranspose).PosSemidef ∧ (C - B.conjTranspose * B).PosSemidef
+'CEPPT.normalized_defect_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.normalized_ranks.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (B C : Matrix n n ℂ) :
+  (CEPPT.normalizedBlock B C).rank = Fintype.card n + (C - B * B.conjTranspose).rank ∧
+    (ComplexEstimation.partialTranspose (CEPPT.normalizedBlock B C)).rank =
+      Fintype.card n + (C - B.conjTranspose * B).rank
+'CEPPT.normalized_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.zero_of_rank_zero.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (D : Matrix n n ℂ) (hd : D.rank = 0) : D = 0
+'CEPPT.zero_of_rank_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.both_defects_zero_of_small_rank.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (B C : Matrix n n ℂ)
+  (hp : ComplexEstimation.IsPPT (CEPPT.normalizedBlock B C))
+  (hs :
+    (CEPPT.normalizedBlock B C).rank ≤ Fintype.card n ∨
+      (ComplexEstimation.partialTranspose (CEPPT.normalizedBlock B C)).rank ≤ Fintype.card n) :
+  C - B * B.conjTranspose = 0 ∧ C - B.conjTranspose * B = 0
+'CEPPT.both_defects_zero_of_small_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.both_ranks_eq_of_small_rank.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (B C : Matrix n n ℂ)
+  (hp : ComplexEstimation.IsPPT (CEPPT.normalizedBlock B C))
+  (hs :
+    (CEPPT.normalizedBlock B C).rank ≤ Fintype.card n ∨
+      (ComplexEstimation.partialTranspose (CEPPT.normalizedBlock B C)).rank ≤ Fintype.card n) :
+  (CEPPT.normalizedBlock B C).rank = Fintype.card n ∧
+    (ComplexEstimation.partialTranspose (CEPPT.normalizedBlock B C)).rank = Fintype.card n
+'CEPPT.both_ranks_eq_of_small_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.normalized_ppt_small_rank_sep.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (B C : Matrix n n ℂ)
+  (hp : ComplexEstimation.IsPPT (CEPPT.normalizedBlock B C))
+  (hs :
+    (CEPPT.normalizedBlock B C).rank ≤ Fintype.card n ∨
+      (ComplexEstimation.partialTranspose (CEPPT.normalizedBlock B C)).rank ≤ Fintype.card n) :
+  ComplexEstimation.IsSEP (CEPPT.normalizedBlock B C)
+'CEPPT.normalized_ppt_small_rank_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.normalized_ppt_rank_four_sep (B C : CEPPT.Mat3) (hp : ComplexEstimation.IsPPT (CEPPT.normalizedBlock B C))
+  (hr : (CEPPT.normalizedBlock B C).rank ≤ 4)
+  (hs : (ComplexEstimation.partialTranspose (CEPPT.normalizedBlock B C)).rank ≤ 4) :
+  ComplexEstimation.IsSEP (CEPPT.normalizedBlock B C)
+'CEPPT.normalized_ppt_rank_four_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.quantum_filter_comp.{u_1} {n : Type u_1} [Fintype n] (J K : Matrix n n ℂ) (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ) :
+  ComplexEstimation.embedQuantum J (ComplexEstimation.embedQuantum K Y) = ComplexEstimation.embedQuantum (J * K) Y
+'CEPPT.quantum_filter_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.quantum_filter_inverse.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (W : (Matrix n n ℂ)ˣ)
+  (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ) : ComplexEstimation.embedQuantum (↑W⁻¹) (ComplexEstimation.embedQuantum (↑W) Y) = Y
+'CEPPT.quantum_filter_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.quantum_filter_sep_iff.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (W : (Matrix n n ℂ)ˣ)
+  (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ) :
+  ComplexEstimation.IsSEP (ComplexEstimation.embedQuantum (↑W) Y) ↔ ComplexEstimation.IsSEP Y
+'CEPPT.quantum_filter_sep_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.quantum_filter_ppt_iff.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (W : (Matrix n n ℂ)ˣ)
+  (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ) :
+  ComplexEstimation.IsPPT (ComplexEstimation.embedQuantum (↑W) Y) ↔ ComplexEstimation.IsPPT Y
+'CEPPT.quantum_filter_ppt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.quantum_filter_rank.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (W : (Matrix n n ℂ)ˣ)
+  (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ) : (ComplexEstimation.embedQuantum (↑W) Y).rank = Y.rank
+'CEPPT.quantum_filter_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.quantum_filter_pt_rank.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (W : (Matrix n n ℂ)ˣ)
+  (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ) :
+  (ComplexEstimation.partialTranspose (ComplexEstimation.embedQuantum (↑W) Y)).rank =
+    (ComplexEstimation.partialTranspose Y).rank
+'CEPPT.quantum_filter_pt_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.exists_quantum_whitening.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ)
+  (hp : ComplexEstimation.IsPPT Y) (hi : IsUnit Y.toBlocks₁₁) :
+  ∃ W B C, ComplexEstimation.embedQuantum (↑W) Y = CEPPT.normalizedBlock B C
+'CEPPT.exists_quantum_whitening' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.ppt_rank_four_sep_of_unit_lead (Y : Matrix (Fin 3 ⊕ Fin 3) (Fin 3 ⊕ Fin 3) ℂ) (hp : ComplexEstimation.IsPPT Y)
+  (hi : IsUnit Y.toBlocks₁₁) (hr : Y.rank ≤ 4) (hs : (ComplexEstimation.partialTranspose Y).rank ≤ 4) :
+  ComplexEstimation.IsSEP Y
+'CEPPT.ppt_rank_four_sep_of_unit_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.both_ranks_eq_of_unit_lead_small_rank.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ) (hp : ComplexEstimation.IsPPT Y) (hi : IsUnit Y.toBlocks₁₁)
+  (hs : Y.rank ≤ Fintype.card n ∨ (ComplexEstimation.partialTranspose Y).rank ≤ Fintype.card n) :
+  Y.rank = Fintype.card n ∧ (ComplexEstimation.partialTranspose Y).rank = Fintype.card n
+'CEPPT.both_ranks_eq_of_unit_lead_small_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.ppt_small_rank_sep_of_unit_lead.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ)
+  (hp : ComplexEstimation.IsPPT Y) (hi : IsUnit Y.toBlocks₁₁)
+  (hs : Y.rank ≤ Fintype.card n ∨ (ComplexEstimation.partialTranspose Y).rank ≤ Fintype.card n) :
+  ComplexEstimation.IsSEP Y
+'CEPPT.ppt_small_rank_sep_of_unit_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.ppt_face_bound_sep_of_unit_lead (Y : Matrix (Fin 3 ⊕ Fin 3) (Fin 3 ⊕ Fin 3) ℂ) (hp : ComplexEstimation.IsPPT Y)
+  (hi : IsUnit Y.toBlocks₁₁) (hb : Y.rank ^ 2 + (ComplexEstimation.partialTranspose Y).rank ^ 2 ≤ 37) :
+  ComplexEstimation.IsSEP Y
+'CEPPT.ppt_face_bound_sep_of_unit_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.traceless_direction_of_dimension.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  (P Q : Submodule ℂ (Matrix n n ℂ)) (hadj : ∀ Z ∈ P ⊓ Q, Z.conjTranspose ∈ P ⊓ Q)
+  (hd : Fintype.card n ^ 2 + 2 ≤ Module.finrank ℂ ↥P + Module.finrank ℂ ↥Q) :
+  ∃ H ∈ P ⊓ Q, H ≠ 0 ∧ H.IsHermitian ∧ H.trace = 0
+'CEPPT.traceless_direction_of_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.frameMap.{u_2, u_3} {p : Type u_2} {m : Type u_3} [Fintype p] [Fintype m] (J : Matrix p m ℂ) :
+  Matrix m m ℂ →ₗ[ℂ] Matrix p p ℂ
+'CEPPT.frameMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.frameMap_injective.{u_2, u_3} {p : Type u_2} {m : Type u_3} [Fintype p] [Fintype m] [DecidableEq m]
+  (J : Matrix p m ℂ) (hJ : J.conjTranspose * J = 1) : Function.Injective ⇑(CEPPT.frameMap J)
+'CEPPT.frameMap_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.ptLinear.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] :
+  Matrix (n ⊕ n) (n ⊕ n) ℂ →ₗ[ℂ] Matrix (n ⊕ n) (n ⊕ n) ℂ
+'CEPPT.ptLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.pt_adjoint.{u_1} {n : Type u_1} (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ) :
+  ComplexEstimation.partialTranspose Y.conjTranspose = (ComplexEstimation.partialTranspose Y).conjTranspose
+'CEPPT.pt_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.simultaneous_frame_direction.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r s : ℕ}
+  (U : Matrix (n ⊕ n) (Fin r) ℂ) (V : Matrix (n ⊕ n) (Fin s) ℂ) (hU : U.conjTranspose * U = 1)
+  (hV : V.conjTranspose * V = 1) (hd : Fintype.card (n ⊕ n) ^ 2 + 2 ≤ r ^ 2 + s ^ 2) :
+  ∃ H,
+    H ≠ 0 ∧
+      H.IsHermitian ∧
+        H.trace = 0 ∧
+          (∃ K, U * K * U.conjTranspose = H) ∧ ∃ L, V * L * V.conjTranspose = ComplexEstimation.partialTranspose H
+'CEPPT.simultaneous_frame_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.frame_diagonal_entry.{u_1, u_2} {p : Type u_1} {m : Type u_2} [Fintype p] [Fintype m] [DecidableEq m]
+  (U : Matrix p m ℂ) (v : m → ℂ) (i j : p) :
+  (CEPPT.frameMap U) (Matrix.diagonal v) i j = ∑ k, U i k * v k * star (U j k)
+'CEPPT.frame_diagonal_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.thin_positive_support.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (A : Matrix n n ℂ) (hp : A.PosSemidef) :
+  ∃ U D, U.conjTranspose * U = 1 ∧ D.PosDef ∧ (CEPPT.frameMap U) D = A
+'CEPPT.thin_positive_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.frame_comp.{u_1, u_2, u_3} {p : Type u_1} {m : Type u_2} {k : Type u_3} [Fintype p] [Fintype m] [Fintype k]
+  (U : Matrix p m ℂ) (V : Matrix m k ℂ) (A : Matrix k k ℂ) :
+  (CEPPT.frameMap (U * V)) A = (CEPPT.frameMap U) ((CEPPT.frameMap V) A)
+'CEPPT.frame_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.frame_adjoint.{u_1, u_2} {p : Type u_1} {m : Type u_2} [Fintype p] [Fintype m] (U : Matrix p m ℂ)
+  (A : Matrix m m ℂ) : ((CEPPT.frameMap U) A).conjTranspose = (CEPPT.frameMap U) A.conjTranspose
+'CEPPT.frame_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.SpectralPencil.{u_1} {p : Type u_1} [Fintype p] (Y H : Matrix p p ℂ) (r : ℕ) : Type u_1
+'CEPPT.SpectralPencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.spectralPencil_of_support.{u_1} {p : Type u_1} [Fintype p] {r : ℕ} {Y H : Matrix p p ℂ} (U : Matrix p (Fin r) ℂ)
+  (D K : Matrix (Fin r) (Fin r) ℂ) (hU : U.conjTranspose * U = 1) (hD : D.PosDef) (hY : (CEPPT.frameMap U) D = Y)
+  (hK : (CEPPT.frameMap U) K = H) (hh : H.IsHermitian) : Nonempty (CEPPT.SpectralPencil Y H r)
+'CEPPT.spectralPencil_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.SpectralPencil.affine.{u_1} {p : Type u_1} [Fintype p] {r : ℕ} {Y H : Matrix p p ℂ}
+  (P : CEPPT.SpectralPencil Y H r) (t : ℝ) :
+  (CEPPT.frameMap P.columns) (Matrix.diagonal fun i => ↑(1 + t * P.values i)) = Y + ↑t • H
+'CEPPT.SpectralPencil.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.SpectralPencil.psd.{u_1} {p : Type u_1} [Fintype p] {r : ℕ} {Y H : Matrix p p ℂ} (P : CEPPT.SpectralPencil Y H r)
+  (t : ℝ) (ht : ∀ (i : Fin r), 0 ≤ 1 + t * P.values i) : (Y + ↑t • H).PosSemidef
+'CEPPT.SpectralPencil.psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.SpectralPencil.rank_le_diagonal.{u_1} {p : Type u_1} [Fintype p] {r : ℕ} {Y H : Matrix p p ℂ}
+  (P : CEPPT.SpectralPencil Y H r) (t : ℝ) : (Y + ↑t • H).rank ≤ (Matrix.diagonal fun i => ↑(1 + t * P.values i)).rank
+'CEPPT.SpectralPencil.rank_le_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.SpectralPencil.rank_le.{u_1} {p : Type u_1} [Fintype p] {r : ℕ} {Y H : Matrix p p ℂ}
+  (P : CEPPT.SpectralPencil Y H r) (t : ℝ) : (Y + ↑t • H).rank ≤ r
+'CEPPT.SpectralPencil.rank_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.SpectralPencil.rank_lt.{u_1} {p : Type u_1} [Fintype p] {r : ℕ} {Y H : Matrix p p ℂ}
+  (P : CEPPT.SpectralPencil Y H r) (t : ℝ) (i : Fin r) (hi : 1 + t * P.values i = 0) : (Y + ↑t • H).rank < r
+'CEPPT.SpectralPencil.rank_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.SpectralPencil.both_signs.{u_1} {p : Type u_1} [Fintype p] {r : ℕ} {Y H : Matrix p p ℂ}
+  (P : CEPPT.SpectralPencil Y H r) (hn : H ≠ 0) (htr : H.trace = 0) : (∃ i, P.values i < 0) ∧ ∃ j, 0 < P.values j
+'CEPPT.SpectralPencil.both_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.pointOnLine.{u_1} {n : Type u_1} (Y H : Matrix (n ⊕ n) (n ⊕ n) ℂ) (t : ℝ) : Matrix (n ⊕ n) (n ⊕ n) ℂ
+'CEPPT.pointOnLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.point_pt.{u_1} {n : Type u_1} (Y H : Matrix (n ⊕ n) (n ⊕ n) ℂ) (t : ℝ) :
+  ComplexEstimation.partialTranspose (CEPPT.pointOnLine Y H t) =
+    CEPPT.pointOnLine (ComplexEstimation.partialTranspose Y) (ComplexEstimation.partialTranspose H) t
+'CEPPT.point_pt' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.RankEndpoint.{u_1} {n : Type u_1} [Fintype n] (Y X : Matrix (n ⊕ n) (n ⊕ n) ℂ) : Prop
+'CEPPT.RankEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.endpoint_of_weights.{u_1} {n : Type u_1} [Fintype n] (Y H : Matrix (n ⊕ n) (n ⊕ n) ℂ)
+  (P : CEPPT.SpectralPencil Y H Y.rank)
+  (Q :
+    CEPPT.SpectralPencil (ComplexEstimation.partialTranspose Y) (ComplexEstimation.partialTranspose H)
+      (ComplexEstimation.partialTranspose Y).rank)
+  (t : ℝ) (hP : ∀ (i : Fin Y.rank), 0 ≤ 1 + t * P.values i)
+  (hQ : ∀ (i : Fin (ComplexEstimation.partialTranspose Y).rank), 0 ≤ 1 + t * Q.values i)
+  (hz : (∃ i, 1 + t * P.values i = 0) ∨ ∃ j, 1 + t * Q.values j = 0) : CEPPT.RankEndpoint Y (CEPPT.pointOnLine Y H t)
+'CEPPT.endpoint_of_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.reciprocal_weight (c x : ℝ) (hc : c ≠ 0) : 1 + -(1 / c) * x = (c - x) / c
+'CEPPT.reciprocal_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.spectral_ppt_endpoints.{u_1} {n : Type u_1} [Fintype n] (Y H : Matrix (n ⊕ n) (n ⊕ n) ℂ) (hn : H ≠ 0)
+  (ht : H.trace = 0) (P : CEPPT.SpectralPencil Y H Y.rank)
+  (Q :
+    CEPPT.SpectralPencil (ComplexEstimation.partialTranspose Y) (ComplexEstimation.partialTranspose H)
+      (ComplexEstimation.partialTranspose Y).rank) :
+  ∃ l u, l < 0 ∧ 0 < u ∧ CEPPT.RankEndpoint Y (CEPPT.pointOnLine Y H l) ∧ CEPPT.RankEndpoint Y (CEPPT.pointOnLine Y H u)
+'CEPPT.spectral_ppt_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.raw_ppt_rank_endpoints.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ)
+  (hp : ComplexEstimation.IsPPT Y)
+  (hd : Fintype.card (n ⊕ n) ^ 2 + 2 ≤ Y.rank ^ 2 + (ComplexEstimation.partialTranspose Y).rank ^ 2) :
+  ∃ H,
+    H ≠ 0 ∧
+      H.IsHermitian ∧
+        H.trace = 0 ∧
+          ∃ l u,
+            l < 0 ∧
+              0 < u ∧ CEPPT.RankEndpoint Y (CEPPT.pointOnLine Y H l) ∧ CEPPT.RankEndpoint Y (CEPPT.pointOnLine Y H u)
+'CEPPT.raw_ppt_rank_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.rankSum.{u_1} {n : Type u_1} [Fintype n] (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ) : ℕ
+'CEPPT.rankSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.RankEndpoint.smaller.{u_1} {n : Type u_1} [Fintype n] {Y X : Matrix (n ⊕ n) (n ⊕ n) ℂ}
+  (h : CEPPT.RankEndpoint Y X) : CEPPT.rankSum X < CEPPT.rankSum Y
+'CEPPT.RankEndpoint.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.point_real.{u_1} {n : Type u_1} (Y H : Matrix (n ⊕ n) (n ⊕ n) ℂ) (t : ℝ) : CEPPT.pointOnLine Y H t = Y + t • H
+'CEPPT.point_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.raw_ppt_convex_split.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ)
+  (hp : ComplexEstimation.IsPPT Y)
+  (hd : Fintype.card (n ⊕ n) ^ 2 + 2 ≤ Y.rank ^ 2 + (ComplexEstimation.partialTranspose Y).rank ^ 2) :
+  ∃ A B a b, 0 < a ∧ 0 < b ∧ a + b = 1 ∧ Y = a • A + b • B ∧ CEPPT.RankEndpoint Y A ∧ CEPPT.RankEndpoint Y B
+'CEPPT.raw_ppt_convex_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.terminalPPT.{u_1} {n : Type u_1} [Fintype n] : Set (Matrix (n ⊕ n) (n ⊕ n) ℂ)
+'CEPPT.terminalPPT' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.ppt_mem_terminal_hull.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ)
+  (hp : ComplexEstimation.IsPPT Y) : Y ∈ (convexHull ℝ) CEPPT.terminalPPT
+'CEPPT.ppt_mem_terminal_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.finite_terminal_decomposition.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ)
+  (hp : ComplexEstimation.IsPPT Y) :
+  ∃ k w Z, (∀ (i : Fin k), 0 ≤ w i) ∧ ∑ i, w i = 1 ∧ (∀ (i : Fin k), Z i ∈ CEPPT.terminalPPT) ∧ ∑ i, w i • Z i = Y
+'CEPPT.finite_terminal_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.sep_real_smul.{u_1} {n : Type u_1} [Fintype n] {Y : Matrix (n ⊕ n) (n ⊕ n) ℂ} (h : ComplexEstimation.IsSEP Y)
+  (c : ℝ) (hc : 0 ≤ c) : ComplexEstimation.IsSEP (c • Y)
+'CEPPT.sep_real_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.ppt_sep_of_terminal.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  (hterm : ∀ Z ∈ CEPPT.terminalPPT, ComplexEstimation.IsSEP Z) (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ)
+  (hp : ComplexEstimation.IsPPT Y) : ComplexEstimation.IsSEP Y
+'CEPPT.ppt_sep_of_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.Bip (d : ℕ) : Type
+'CEPPT.Bip' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.sep_dim_one_of_psd (Y : CEPPT.Bip 1) (hY : Matrix.PosSemidef Y) : ComplexEstimation.IsSEP Y
+'CEPPT.sep_dim_one_of_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.SingularTerminal (d : ℕ) : Prop
+'CEPPT.SingularTerminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.two_by_two_of_singular_terminal (h₂ : CEPPT.SingularTerminal 2) (Y : CEPPT.Bip 2)
+  (hp : ComplexEstimation.IsPPT Y) : ComplexEstimation.IsSEP Y
+'CEPPT.two_by_two_of_singular_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.two_by_three_of_singular_terminal (h₃ : CEPPT.SingularTerminal 3) (Y : CEPPT.Bip 3)
+  (hp : ComplexEstimation.IsPPT Y) : ComplexEstimation.IsSEP Y
+'CEPPT.two_by_three_of_singular_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.low_dim_of_singular_terminals (h₂ : CEPPT.SingularTerminal 2) (h₃ : CEPPT.SingularTerminal 3) :
+  ComplexEstimation.LowDimPPTToSEP
+'CEPPT.low_dim_of_singular_terminals' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.coord_star.{u_1} {n : Type u_1} [DecidableEq n] (i : n) : star (Pi.single i 1) = Pi.single i 1
+'CEPPT.coord_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.psd_column_at_zero.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (Z : Matrix n n ℂ) (hp : Z.PosSemidef) (i : n)
+  (h : Z i i = 0) : Z.col i = 0
+'CEPPT.psd_column_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.pivot_nonneg.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (Z : Matrix n n ℂ) (hp : Z.PosSemidef) (i : n) :
+  0 ≤ Z i i
+'CEPPT.pivot_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.pivotTerm.{u_1} {n : Type u_1} (Z : Matrix n n ℂ) (i : n) : Matrix n n ℂ
+'CEPPT.pivotTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.pivot_column.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (Z : Matrix n n ℂ) (hp : Z.PosSemidef) (i : n) :
+  (Z - CEPPT.pivotTerm Z i).col i = 0
+'CEPPT.pivot_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.pivot_residual_psd.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (Z : Matrix n n ℂ) (hp : Z.PosSemidef)
+  (i : n) : (Z - CEPPT.pivotTerm Z i).PosSemidef
+'CEPPT.pivot_residual_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.row_eq_star_col.{u_1} {n : Type u_1} (Z : Matrix n n ℂ) (hh : Z.IsHermitian) (i : n) : Z.row i = star (Z.col i)
+'CEPPT.row_eq_star_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.common_coordinate_pivot.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ)
+  (hp : ComplexEstimation.IsPPT Y) (i : n) (hi : Y (Sum.inl i) (Sum.inl i) = 0) :
+  ∃ Z P Q,
+    ComplexEstimation.IsPPT Z ∧
+      P.PosSemidef ∧
+        Q.PosSemidef ∧ Y = ComplexEstimation.tensorBlock P Q + Z ∧ Z.col (Sum.inl i) = 0 ∧ Z.col (Sum.inr i) = 0
+'CEPPT.common_coordinate_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.omitColumn {d : ℕ} (i : Fin (d + 1)) : Matrix (Fin (d + 1)) (Fin d) ℂ
+'CEPPT.omitColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.omitColumn_projection {d : ℕ} (i : Fin (d + 1)) :
+  CEPPT.omitColumn i * (CEPPT.omitColumn i).conjTranspose = Matrix.diagonal fun a => if a = i then 0 else 1
+'CEPPT.omitColumn_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.reconstruct_omitted {d : ℕ} (Z : CEPPT.Bip (d + 1)) (hp : Matrix.PosSemidef Z) (i : Fin (d + 1))
+  (hl : Matrix.col Z (Sum.inl i) = 0) (hr : Matrix.col Z (Sum.inr i) = 0) :
+  ComplexEstimation.embedQuantum (CEPPT.omitColumn i)
+      (ComplexEstimation.embedQuantum (CEPPT.omitColumn i).conjTranspose Z) =
+    Z
+'CEPPT.reconstruct_omitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.sep_of_zero_lead_coordinate {d : ℕ}
+  (lower : ∀ (X : CEPPT.Bip d), ComplexEstimation.IsPPT X → ComplexEstimation.IsSEP X) (Y : CEPPT.Bip (d + 1))
+  (hp : ComplexEstimation.IsPPT Y) (i : Fin (d + 1)) (hi : Y (Sum.inl i) (Sum.inl i) = 0) : ComplexEstimation.IsSEP Y
+'CEPPT.sep_of_zero_lead_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.sep_of_singular_lead {d : ℕ} (lower : ∀ (X : CEPPT.Bip d), ComplexEstimation.IsPPT X → ComplexEstimation.IsSEP X)
+  (Y : CEPPT.Bip (d + 1)) (hp : ComplexEstimation.IsPPT Y) (hs : ¬IsUnit (Matrix.toBlocks₁₁ Y)) :
+  ComplexEstimation.IsSEP Y
+'CEPPT.sep_of_singular_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.two_by_two_ppt_to_sep (Y : CEPPT.Bip 2) (hp : ComplexEstimation.IsPPT Y) : ComplexEstimation.IsSEP Y
+'CEPPT.two_by_two_ppt_to_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.two_by_three_ppt_to_sep (Y : CEPPT.Bip 3) (hp : ComplexEstimation.IsPPT Y) : ComplexEstimation.IsSEP Y
+'CEPPT.two_by_three_ppt_to_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.ppt_iff_sep_two_by_two (Y : CEPPT.Bip 2) : ComplexEstimation.IsPPT Y ↔ ComplexEstimation.IsSEP Y
+'CEPPT.ppt_iff_sep_two_by_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.ppt_iff_sep_two_by_three (Y : CEPPT.Bip 3) : ComplexEstimation.IsPPT Y ↔ ComplexEstimation.IsSEP Y
+'CEPPT.ppt_iff_sep_two_by_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.low_dim_ppt_to_sep : ComplexEstimation.LowDimPPTToSEP
+'CEPPT.low_dim_ppt_to_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.blockwise_sep_reassembly.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hd : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ)
+  (Y : (s : Fin r) → Matrix (Fin (d s) ⊕ Fin (d s)) (Fin (d s) ⊕ Fin (d s)) ℂ)
+  (hPPT : ∀ (s : Fin r), ComplexEstimation.IsPPT (Y s)) :
+  ComplexEstimation.IsSEP (∑ s, ComplexEstimation.embedQuantum (J s) (Y s))
+'CEPPT.blockwise_sep_reassembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.ppt_value_is_sep.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hd : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ)
+  (hpart : ComplexEstimation.IsProjectionPartition fun s => J s * (J s).conjTranspose) (ρ E Ebar : Matrix n n ℂ)
+  (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s).conjTranspose))
+  (hcE : ∀ (s : Fin r), Commute E (J s * (J s).conjTranspose))
+  (hcEbar : ∀ (s : Fin r), Commute Ebar (J s * (J s).conjTranspose)) {v : ℝ}
+  (hv : v ∈ ComplexEstimation.pptProgramValues ρ E Ebar) : v ∈ ComplexEstimation.sepProgramValues ρ E Ebar
+'CEPPT.ppt_value_is_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.common_block_cone_value_sets.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hd : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ)
+  (hpart : ComplexEstimation.IsProjectionPartition fun s => J s * (J s).conjTranspose) (ρ E Ebar : Matrix n n ℂ)
+  (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s).conjTranspose))
+  (hcE : ∀ (s : Fin r), Commute E (J s * (J s).conjTranspose))
+  (hcEbar : ∀ (s : Fin r), Commute Ebar (J s * (J s).conjTranspose)) :
+  ComplexEstimation.sepProgramValues ρ E Ebar = ComplexEstimation.pptProgramValues ρ E Ebar
+'CEPPT.common_block_cone_value_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.finite_common_block_exactness.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hd : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ)
+  (hiso : ∀ (s : Fin r), (J s).conjTranspose * J s = 1) (horth : ∀ (s t : Fin r), s ≠ t → (J s).conjTranspose * J t = 0)
+  (hsum : ∑ s, J s * (J s).conjTranspose = 1) {ρ E₁ E₂ : Matrix n n ℂ} (hρ : ρ.PosSemidef) (hE₁ : E₁.IsHermitian)
+  (hE₂ : E₂.IsHermitian) (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s).conjTranspose))
+  (hc₁ : ∀ (s : Fin r), Commute E₁ (J s * (J s).conjTranspose))
+  (hc₂ : ∀ (s : Fin r), Commute E₂ (J s * (J s).conjTranspose))
+  (hfeas :
+    (ComplexEstimation.finitePhysicalValues ρ (ComplexEstimation.wirtingerMinus E₁ E₂)
+        (ComplexEstimation.wirtingerPlus E₁ E₂)).Nonempty) :
+  sInf
+      (ComplexEstimation.finitePhysicalValues ρ (ComplexEstimation.wirtingerMinus E₁ E₂)
+        (ComplexEstimation.wirtingerPlus E₁ E₂)) =
+    sInf (ComplexEstimation.nagaokaProgramValues ρ E₁ E₂)
+'CEPPT.finite_common_block_exactness' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.rectangularLift.{u_1, u_2} {n : Type u_1} {m : Type u_2} (J : Matrix n m ℂ) : Matrix (n ⊕ n) (m ⊕ m) ℂ
+'ComplexEstimation.rectangularLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.embedQuantum.{u_1, u_2} {n : Type u_1} {m : Type u_2} [Fintype m] (J : Matrix n m ℂ)
+  (Y : Matrix (m ⊕ m) (m ⊕ m) ℂ) : Matrix (n ⊕ n) (n ⊕ n) ℂ
+'ComplexEstimation.embedQuantum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.embedQuantum_tensorBlock.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {m : Type u_2}
+  [Fintype m] [DecidableEq m] (J : Matrix n m ℂ) (A : Matrix (Fin 2) (Fin 2) ℂ) (Q : Matrix m m ℂ) :
+  ComplexEstimation.embedQuantum J (ComplexEstimation.tensorBlock A Q) =
+    ComplexEstimation.tensorBlock A (J * Q * J.conjTranspose)
+'ComplexEstimation.embedQuantum_tensorBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.sep_quantum_embedding.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {m : Type u_2} [Fintype m]
+  [DecidableEq m] (J : Matrix n m ℂ) {Y : Matrix (m ⊕ m) (m ⊕ m) ℂ} (hY : ComplexEstimation.IsSEP Y) :
+  ComplexEstimation.IsSEP (ComplexEstimation.embedQuantum J Y)
+'ComplexEstimation.sep_quantum_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.sep_finite_sum.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ}
+  (Y : Fin r → Matrix (n ⊕ n) (n ⊕ n) ℂ) (hY : ∀ (s : Fin r), ComplexEstimation.IsSEP (Y s)) :
+  ComplexEstimation.IsSEP (∑ s, Y s)
+'ComplexEstimation.sep_finite_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.LowDimPPTToSEP : Prop
+'ComplexEstimation.LowDimPPTToSEP' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.blockwise_sep_reassembly_conditional.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  (criterion : ComplexEstimation.LowDimPPTToSEP) {r : ℕ} (d : Fin r → ℕ) (hd : ∀ (s : Fin r), d s ≤ 3)
+  (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ)
+  (Y : (s : Fin r) → Matrix (Fin (d s) ⊕ Fin (d s)) (Fin (d s) ⊕ Fin (d s)) ℂ)
+  (hPPT : ∀ (s : Fin r), ComplexEstimation.IsPPT (Y s)) :
+  ComplexEstimation.IsSEP (∑ s, ComplexEstimation.embedQuantum (J s) (Y s))
+'ComplexEstimation.blockwise_sep_reassembly_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.IsProjectionPartition.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ}
+  (P : Fin r → Matrix n n ℂ) : Prop
+'ComplexEstimation.IsProjectionPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.quantumPinch.{u_1} {n : Type u_1} [Fintype n] {r : ℕ} (P : Fin r → Matrix n n ℂ) (A : Matrix n n ℂ) :
+  Matrix n n ℂ
+'ComplexEstimation.quantumPinch' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.auxiliaryLift.{u_1} {n : Type u_1} (P : Matrix n n ℂ) : Matrix (n ⊕ n) (n ⊕ n) ℂ
+'ComplexEstimation.auxiliaryLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.subsystemPinch.{u_1} {n : Type u_1} [Fintype n] {r : ℕ} (P : Fin r → Matrix n n ℂ)
+  (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ) : Matrix (n ⊕ n) (n ⊕ n) ℂ
+'ComplexEstimation.subsystemPinch' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.auxiliaryLift_hermitian.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {P : Matrix n n ℂ}
+  (hP : P.IsHermitian) : (ComplexEstimation.auxiliaryLift P).IsHermitian
+'ComplexEstimation.auxiliaryLift_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.auxiliaryLift_conjugate_fromBlocks.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  (P A U V D : Matrix n n ℂ) :
+  ComplexEstimation.auxiliaryLift P * Matrix.fromBlocks A U V D * ComplexEstimation.auxiliaryLift P =
+    Matrix.fromBlocks (P * A * P) (P * U * P) (P * V * P) (P * D * P)
+'ComplexEstimation.auxiliaryLift_conjugate_fromBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.subsystemPinch_fromBlocks.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ}
+  (P : Fin r → Matrix n n ℂ) (A U V D : Matrix n n ℂ) :
+  ComplexEstimation.subsystemPinch P (Matrix.fromBlocks A U V D) =
+    Matrix.fromBlocks (ComplexEstimation.quantumPinch P A) (ComplexEstimation.quantumPinch P U)
+      (ComplexEstimation.quantumPinch P V) (ComplexEstimation.quantumPinch P D)
+'ComplexEstimation.subsystemPinch_fromBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.subsystemPinch_partialTranspose.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ}
+  (P : Fin r → Matrix n n ℂ) (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ) :
+  ComplexEstimation.partialTranspose (ComplexEstimation.subsystemPinch P Y) =
+    ComplexEstimation.subsystemPinch P (ComplexEstimation.partialTranspose Y)
+'ComplexEstimation.subsystemPinch_partialTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.subsystemPinch_psd.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (P : Fin r → Matrix n n ℂ)
+  (hP : ∀ (s : Fin r), (P s).IsHermitian) {Y : Matrix (n ⊕ n) (n ⊕ n) ℂ} (hY : Y.PosSemidef) :
+  (ComplexEstimation.subsystemPinch P Y).PosSemidef
+'ComplexEstimation.subsystemPinch_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.subsystemPinch_ppt.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (P : Fin r → Matrix n n ℂ)
+  (hP : ∀ (s : Fin r), (P s).IsHermitian) {Y : Matrix (n ⊕ n) (n ⊕ n) ℂ} (hY : ComplexEstimation.IsPPT Y) :
+  ComplexEstimation.IsPPT (ComplexEstimation.subsystemPinch P Y)
+'ComplexEstimation.subsystemPinch_ppt' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.quantumPinch_one.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (P : Fin r → Matrix n n ℂ)
+  (hid : ∀ (s : Fin r), P s * P s = P s) (hsum : ∑ s, P s = 1) : ComplexEstimation.quantumPinch P 1 = 1
+'ComplexEstimation.quantumPinch_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.quantumPinch_adjoint.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ}
+  (P : Fin r → Matrix n n ℂ) (hP : ∀ (s : Fin r), (P s).IsHermitian) (A : Matrix n n ℂ) :
+  (ComplexEstimation.quantumPinch P A).conjTranspose = ComplexEstimation.quantumPinch P A.conjTranspose
+'ComplexEstimation.quantumPinch_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.subsystemPinch_moment.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ}
+  (P : Fin r → Matrix n n ℂ) (hpart : ComplexEstimation.IsProjectionPartition P) (C B : Matrix n n ℂ) :
+  ComplexEstimation.subsystemPinch P (ComplexEstimation.moment C B) =
+    ComplexEstimation.moment (ComplexEstimation.quantumPinch P C) (ComplexEstimation.quantumPinch P B)
+'ComplexEstimation.subsystemPinch_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.quantumPinch_trace_preserved.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ}
+  (P : Fin r → Matrix n n ℂ) (hid : ∀ (s : Fin r), P s * P s = P s) (hsum : ∑ s, P s = 1) (D A : Matrix n n ℂ)
+  (hcomm : ∀ (s : Fin r), Commute D (P s)) : (D * ComplexEstimation.quantumPinch P A).trace = (D * A).trace
+'ComplexEstimation.quantumPinch_trace_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.common_block_pinching_preserves_data.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ}
+  (P : Fin r → Matrix n n ℂ) (hpart : ComplexEstimation.IsProjectionPartition P) (ρ E Ebar C B : Matrix n n ℂ)
+  (hcρ : ∀ (s : Fin r), Commute ρ (P s)) (hcE : ∀ (s : Fin r), Commute E (P s))
+  (hcEbar : ∀ (s : Fin r), Commute Ebar (P s)) (hPPT : ComplexEstimation.IsPPT (ComplexEstimation.moment C B))
+  (hAffine : ComplexEstimation.ComplexAffine ρ E Ebar C) :
+  ComplexEstimation.IsPPT
+      (ComplexEstimation.moment (ComplexEstimation.quantumPinch P C) (ComplexEstimation.quantumPinch P B)) ∧
+    ComplexEstimation.ComplexAffine ρ E Ebar (ComplexEstimation.quantumPinch P C) ∧
+      ComplexEstimation.realTrace (ρ * ComplexEstimation.quantumPinch P B) = ComplexEstimation.realTrace (ρ * B)
+'ComplexEstimation.common_block_pinching_preserves_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.commute_linear_tangents.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {D₁ D₂ P : Matrix n n ℂ}
+  (h₁ : Commute D₁ P) (h₂ : Commute D₂ P) (a b : ℂ) : Commute (a • D₁ + b • D₂) P
+'ComplexEstimation.commute_linear_tangents' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.common_block_pinching_from_real_data.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ}
+  (P : Fin r → Matrix n n ℂ) (hpart : ComplexEstimation.IsProjectionPartition P) (ρ E₁ E₂ C B : Matrix n n ℂ)
+  (hcρ : ∀ (s : Fin r), Commute ρ (P s)) (hc₁ : ∀ (s : Fin r), Commute E₁ (P s)) (hc₂ : ∀ (s : Fin r), Commute E₂ (P s))
+  (hPPT : ComplexEstimation.IsPPT (ComplexEstimation.moment C B))
+  (ha :
+    ComplexEstimation.ComplexAffine ρ (ComplexEstimation.wirtingerMinus E₁ E₂) (ComplexEstimation.wirtingerPlus E₁ E₂)
+      C) :
+  ComplexEstimation.IsPPT
+      (ComplexEstimation.moment (ComplexEstimation.quantumPinch P C) (ComplexEstimation.quantumPinch P B)) ∧
+    ComplexEstimation.ComplexAffine ρ (ComplexEstimation.wirtingerMinus E₁ E₂) (ComplexEstimation.wirtingerPlus E₁ E₂)
+        (ComplexEstimation.quantumPinch P C) ∧
+      ComplexEstimation.realTrace (ρ * ComplexEstimation.quantumPinch P B) = ComplexEstimation.realTrace (ρ * B)
+'ComplexEstimation.common_block_pinching_from_real_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.complexEstimator.{u_1} {n : Type u_1} (X₁ X₂ : Matrix n n ℂ) : Matrix n n ℂ
+'ComplexEstimation.complexEstimator' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.secondMoment.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (X₁ X₂ : Matrix n n ℂ) : Matrix n n ℂ
+'ComplexEstimation.secondMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.commutatorTerm.{u_1} {n : Type u_1} [Fintype n] (X₁ X₂ : Matrix n n ℂ) : Matrix n n ℂ
+'ComplexEstimation.commutatorTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.complexEstimator_adjoint.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {X₁ X₂ : Matrix n n ℂ}
+  (h₁ : X₁.IsHermitian) (h₂ : X₂.IsHermitian) :
+  (ComplexEstimation.complexEstimator X₁ X₂).conjTranspose = X₁ - Complex.I • X₂
+'ComplexEstimation.complexEstimator_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.estimator_adjoint_mul.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {X₁ X₂ : Matrix n n ℂ}
+  (h₁ : X₁.IsHermitian) (h₂ : X₂.IsHermitian) :
+  (ComplexEstimation.complexEstimator X₁ X₂).conjTranspose * ComplexEstimation.complexEstimator X₁ X₂ =
+    ComplexEstimation.secondMoment X₁ X₂ + ComplexEstimation.commutatorTerm X₁ X₂
+'ComplexEstimation.estimator_adjoint_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.estimator_mul_adjoint.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {X₁ X₂ : Matrix n n ℂ}
+  (h₁ : X₁.IsHermitian) (h₂ : X₂.IsHermitian) :
+  ComplexEstimation.complexEstimator X₁ X₂ * (ComplexEstimation.complexEstimator X₁ X₂).conjTranspose =
+    ComplexEstimation.secondMoment X₁ X₂ - ComplexEstimation.commutatorTerm X₁ X₂
+'ComplexEstimation.estimator_mul_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.secondMoment_hermitian.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {X₁ X₂ : Matrix n n ℂ}
+  (h₁ : X₁.IsHermitian) (h₂ : X₂.IsHermitian) : (ComplexEstimation.secondMoment X₁ X₂).IsHermitian
+'ComplexEstimation.secondMoment_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.commutatorTerm_hermitian.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {X₁ X₂ : Matrix n n ℂ}
+  (h₁ : X₁.IsHermitian) (h₂ : X₂.IsHermitian) : (ComplexEstimation.commutatorTerm X₁ X₂).IsHermitian
+'ComplexEstimation.commutatorTerm_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.secondMoment_psd.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {X₁ X₂ : Matrix n n ℂ}
+  (h₁ : X₁.IsHermitian) (h₂ : X₂.IsHermitian) : (ComplexEstimation.secondMoment X₁ X₂).PosSemidef
+'ComplexEstimation.secondMoment_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.isometry_projection_partition.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ) (hiso : ∀ (s : Fin r), (J s).conjTranspose * J s = 1)
+  (horth : ∀ (s t : Fin r), s ≠ t → (J s).conjTranspose * J t = 0) (hsum : ∑ s, J s * (J s).conjTranspose = 1) :
+  ComplexEstimation.IsProjectionPartition fun s => J s * (J s).conjTranspose
+'ComplexEstimation.isometry_projection_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.conditional_ppt_value_is_sep.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  (criterion : ComplexEstimation.LowDimPPTToSEP) {r : ℕ} (d : Fin r → ℕ) (hd : ∀ (s : Fin r), d s ≤ 3)
+  (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ)
+  (hpart : ComplexEstimation.IsProjectionPartition fun s => J s * (J s).conjTranspose) (ρ E Ebar : Matrix n n ℂ)
+  (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s).conjTranspose))
+  (hcE : ∀ (s : Fin r), Commute E (J s * (J s).conjTranspose))
+  (hcEbar : ∀ (s : Fin r), Commute Ebar (J s * (J s).conjTranspose)) {v : ℝ}
+  (hv : v ∈ ComplexEstimation.pptProgramValues ρ E Ebar) : v ∈ ComplexEstimation.sepProgramValues ρ E Ebar
+'ComplexEstimation.conditional_ppt_value_is_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.conditional_common_block_cone_value_sets.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  (criterion : ComplexEstimation.LowDimPPTToSEP) {r : ℕ} (d : Fin r → ℕ) (hd : ∀ (s : Fin r), d s ≤ 3)
+  (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ)
+  (hpart : ComplexEstimation.IsProjectionPartition fun s => J s * (J s).conjTranspose) (ρ E Ebar : Matrix n n ℂ)
+  (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s).conjTranspose))
+  (hcE : ∀ (s : Fin r), Commute E (J s * (J s).conjTranspose))
+  (hcEbar : ∀ (s : Fin r), Commute Ebar (J s * (J s).conjTranspose)) :
+  ComplexEstimation.sepProgramValues ρ E Ebar = ComplexEstimation.pptProgramValues ρ E Ebar
+'ComplexEstimation.conditional_common_block_cone_value_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.finite_common_block_exactness_conditional.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  (criterion : ComplexEstimation.LowDimPPTToSEP) {r : ℕ} (d : Fin r → ℕ) (hd : ∀ (s : Fin r), d s ≤ 3)
+  (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ) (hiso : ∀ (s : Fin r), (J s).conjTranspose * J s = 1)
+  (horth : ∀ (s t : Fin r), s ≠ t → (J s).conjTranspose * J t = 0) (hsum : ∑ s, J s * (J s).conjTranspose = 1)
+  {ρ E₁ E₂ : Matrix n n ℂ} (hρ : ρ.PosSemidef) (hE₁ : E₁.IsHermitian) (hE₂ : E₂.IsHermitian)
+  (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s).conjTranspose))
+  (hc₁ : ∀ (s : Fin r), Commute E₁ (J s * (J s).conjTranspose))
+  (hc₂ : ∀ (s : Fin r), Commute E₂ (J s * (J s).conjTranspose))
+  (hfeas :
+    (ComplexEstimation.finitePhysicalValues ρ (ComplexEstimation.wirtingerMinus E₁ E₂)
+        (ComplexEstimation.wirtingerPlus E₁ E₂)).Nonempty) :
+  sInf
+      (ComplexEstimation.finitePhysicalValues ρ (ComplexEstimation.wirtingerMinus E₁ E₂)
+        (ComplexEstimation.wirtingerPlus E₁ E₂)) =
+    sInf (ComplexEstimation.nagaokaProgramValues ρ E₁ E₂)
+'ComplexEstimation.finite_common_block_exactness_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.ComplexAffine.{u_1} {n : Type u_1} [Fintype n] (ρ E Ebar C : Matrix n n ℂ) : Prop
+'ComplexEstimation.ComplexAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.finitePhysicalValues.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (ρ E Ebar : Matrix n n ℂ) :
+  Set ℝ
+'ComplexEstimation.finitePhysicalValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.sepProgramValues.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (ρ E Ebar : Matrix n n ℂ) : Set ℝ
+'ComplexEstimation.sepProgramValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.physicalSecondMoment_psd.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (η : Fin r → ℂ)
+  (M : Fin r → Matrix n n ℂ) (hM : ∀ (k : Fin r), (M k).PosSemidef) :
+  (ComplexEstimation.physicalSecondMoment η M).PosSemidef
+'ComplexEstimation.physicalSecondMoment_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.sep_moment_second_psd.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {C B : Matrix n n ℂ}
+  (hY : ComplexEstimation.IsSEP (ComplexEstimation.moment C B)) : B.PosSemidef
+'ComplexEstimation.sep_moment_second_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.physical_value_is_sep.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ E Ebar : Matrix n n ℂ}
+  {v : ℝ} (hv : v ∈ ComplexEstimation.finitePhysicalValues ρ E Ebar) : v ∈ ComplexEstimation.sepProgramValues ρ E Ebar
+'ComplexEstimation.physical_value_is_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.sep_value_has_physical_lower.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  {ρ E Ebar : Matrix n n ℂ} (hρ : ρ.PosSemidef) {v : ℝ} (hv : v ∈ ComplexEstimation.sepProgramValues ρ E Ebar) :
+  ∃ u ∈ ComplexEstimation.finitePhysicalValues ρ E Ebar, u ≤ v
+'ComplexEstimation.sep_value_has_physical_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.finitePhysicalValues_bddBelow.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  {ρ E Ebar : Matrix n n ℂ} (hρ : ρ.PosSemidef) : BddBelow (ComplexEstimation.finitePhysicalValues ρ E Ebar)
+'ComplexEstimation.finitePhysicalValues_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.sepProgramValues_bddBelow.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ E Ebar : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) : BddBelow (ComplexEstimation.sepProgramValues ρ E Ebar)
+'ComplexEstimation.sepProgramValues_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.finite_tight_sep_infimum.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ E Ebar : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) (hfeas : (ComplexEstimation.finitePhysicalValues ρ E Ebar).Nonempty) :
+  sInf (ComplexEstimation.finitePhysicalValues ρ E Ebar) = sInf (ComplexEstimation.sepProgramValues ρ E Ebar)
+'ComplexEstimation.finite_tight_sep_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.nagaokaObjective.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (ρ X₁ X₂ : Matrix n n ℂ) : ℝ
+'ComplexEstimation.nagaokaObjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.nagaokaProgramValues.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (ρ E₁ E₂ : Matrix n n ℂ) : Set ℝ
+'ComplexEstimation.nagaokaProgramValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.pptProgramValues.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (ρ E Ebar : Matrix n n ℂ) : Set ℝ
+'ComplexEstimation.pptProgramValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.fixed_ppt_values_subset_program.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  {ρ E Ebar C : Matrix n n ℂ} (ha : ComplexEstimation.ComplexAffine ρ E Ebar C) :
+  ComplexEstimation.pptFixedValues ρ C ⊆ ComplexEstimation.pptProgramValues ρ E Ebar
+'ComplexEstimation.fixed_ppt_values_subset_program' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.pptProgramValues_bddBelow.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ E Ebar : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) : BddBelow (ComplexEstimation.pptProgramValues ρ E Ebar)
+'ComplexEstimation.pptProgramValues_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.nagaokaProgramValues_bddBelow.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  {ρ E₁ E₂ : Matrix n n ℂ} (hρ : ρ.PosSemidef) : BddBelow (ComplexEstimation.nagaokaProgramValues ρ E₁ E₂)
+'ComplexEstimation.nagaokaProgramValues_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.ppt_value_has_nagaoka_lower.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ E₁ E₂ : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) (hE₁ : E₁.IsHermitian) (hE₂ : E₂.IsHermitian) {v : ℝ}
+  (hv :
+    v ∈
+      ComplexEstimation.pptProgramValues ρ (ComplexEstimation.wirtingerMinus E₁ E₂)
+        (ComplexEstimation.wirtingerPlus E₁ E₂)) :
+  ∃ u ∈ ComplexEstimation.nagaokaProgramValues ρ E₁ E₂, u ≤ v
+'ComplexEstimation.ppt_value_has_nagaoka_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.nagaoka_value_bounds_ppt_infimum.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  {ρ E₁ E₂ : Matrix n n ℂ} (hρ : ρ.PosSemidef) (hE₁ : E₁.IsHermitian) (hE₂ : E₂.IsHermitian) {v : ℝ}
+  (hv : v ∈ ComplexEstimation.nagaokaProgramValues ρ E₁ E₂) :
+  sInf
+      (ComplexEstimation.pptProgramValues ρ (ComplexEstimation.wirtingerMinus E₁ E₂)
+        (ComplexEstimation.wirtingerPlus E₁ E₂)) ≤
+    v
+'ComplexEstimation.nagaoka_value_bounds_ppt_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.identity_weight_nagaoka_ppt_infimum.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  {ρ E₁ E₂ : Matrix n n ℂ} (hρ : ρ.PosSemidef) (hE₁ : E₁.IsHermitian) (hE₂ : E₂.IsHermitian)
+  (hfeas : (ComplexEstimation.nagaokaProgramValues ρ E₁ E₂).Nonempty) :
+  sInf (ComplexEstimation.nagaokaProgramValues ρ E₁ E₂) =
+    sInf
+      (ComplexEstimation.pptProgramValues ρ (ComplexEstimation.wirtingerMinus E₁ E₂)
+        (ComplexEstimation.wirtingerPlus E₁ E₂))
+'ComplexEstimation.identity_weight_nagaoka_ppt_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.partialTranspose.{u_1} {n : Type u_1} (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ) : Matrix (n ⊕ n) (n ⊕ n) ℂ
+'ComplexEstimation.partialTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.moment.{u_1} {n : Type u_1} [DecidableEq n] (C B : Matrix n n ℂ) : Matrix (n ⊕ n) (n ⊕ n) ℂ
+'ComplexEstimation.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.IsPPT.{u_1} {n : Type u_1} [Fintype n] (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ) : Prop
+'ComplexEstimation.IsPPT' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.partialTranspose_fromBlocks.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  (A U V D : Matrix n n ℂ) : ComplexEstimation.partialTranspose (Matrix.fromBlocks A U V D) = Matrix.fromBlocks A V U D
+'ComplexEstimation.partialTranspose_fromBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.partialTranspose_involutive.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ) : ComplexEstimation.partialTranspose (ComplexEstimation.partialTranspose Y) = Y
+'ComplexEstimation.partialTranspose_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.partialTranspose_add.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  (Y Z : Matrix (n ⊕ n) (n ⊕ n) ℂ) :
+  ComplexEstimation.partialTranspose (Y + Z) =
+    ComplexEstimation.partialTranspose Y + ComplexEstimation.partialTranspose Z
+'ComplexEstimation.partialTranspose_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.partialTranspose_smul.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (c : ℂ)
+  (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ) : ComplexEstimation.partialTranspose (c • Y) = c • ComplexEstimation.partialTranspose Y
+'ComplexEstimation.partialTranspose_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.moment_partialTranspose.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (C B : Matrix n n ℂ) :
+  ComplexEstimation.partialTranspose (ComplexEstimation.moment C B) = Matrix.fromBlocks 1 C.conjTranspose C B
+'ComplexEstimation.moment_partialTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.moment_hermitian.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (C B : Matrix n n ℂ)
+  (hB : B.IsHermitian) : (ComplexEstimation.moment C B).IsHermitian
+'ComplexEstimation.moment_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.normalizedPPT_iff.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (C B : Matrix n n ℂ) :
+  ComplexEstimation.IsPPT (ComplexEstimation.moment C B) ↔
+    (B - C.conjTranspose * C).PosSemidef ∧ (B - C * C.conjTranspose).PosSemidef
+'ComplexEstimation.normalizedPPT_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.estimatorPPT_iff.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {X₁ X₂ : Matrix n n ℂ}
+  (h₁ : X₁.IsHermitian) (h₂ : X₂.IsHermitian) (B : Matrix n n ℂ) :
+  ComplexEstimation.IsPPT (ComplexEstimation.moment (ComplexEstimation.complexEstimator X₁ X₂) B) ↔
+    (B - (ComplexEstimation.secondMoment X₁ X₂ + ComplexEstimation.commutatorTerm X₁ X₂)).PosSemidef ∧
+      (B - (ComplexEstimation.secondMoment X₁ X₂ - ComplexEstimation.commutatorTerm X₁ X₂)).PosSemidef
+'ComplexEstimation.estimatorPPT_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.estimatorPPT_completion_iff.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {X₁ X₂ : Matrix n n ℂ}
+  (h₁ : X₁.IsHermitian) (h₂ : X₂.IsHermitian) (B : Matrix n n ℂ) :
+  ComplexEstimation.IsPPT (ComplexEstimation.moment (ComplexEstimation.complexEstimator X₁ X₂) B) ↔
+    (B - ComplexEstimation.secondMoment X₁ X₂ - ComplexEstimation.commutatorTerm X₁ X₂).PosSemidef ∧
+      (B - ComplexEstimation.secondMoment X₁ X₂ + ComplexEstimation.commutatorTerm X₁ X₂).PosSemidef
+'ComplexEstimation.estimatorPPT_completion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.pptFixedValues.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (ρ C : Matrix n n ℂ) : Set ℝ
+'ComplexEstimation.pptFixedValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.completion_value_to_ppt_value.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  {ρ X₁ X₂ : Matrix n n ℂ} (h₁ : X₁.IsHermitian) (h₂ : X₂.IsHermitian) {v : ℝ}
+  (hv : v ∈ ComplexEstimation.completionValues ρ (ComplexEstimation.commutatorTerm X₁ X₂)) :
+  ComplexEstimation.realTrace (ρ * ComplexEstimation.secondMoment X₁ X₂) + v ∈
+    ComplexEstimation.pptFixedValues ρ (ComplexEstimation.complexEstimator X₁ X₂)
+'ComplexEstimation.completion_value_to_ppt_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.ppt_fixed_value_lower_bound.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ X₁ X₂ : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) (h₁ : X₁.IsHermitian) (h₂ : X₂.IsHermitian) {v : ℝ}
+  (hv : v ∈ ComplexEstimation.pptFixedValues ρ (ComplexEstimation.complexEstimator X₁ X₂)) :
+  ComplexEstimation.realTrace (ρ * ComplexEstimation.secondMoment X₁ X₂) +
+      ComplexEstimation.matrixTraceNorm (ComplexEstimation.sqrtSandwich ρ (ComplexEstimation.commutatorTerm X₁ X₂)) ≤
+    v
+'ComplexEstimation.ppt_fixed_value_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.ppt_fixed_estimator_infimum.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ X₁ X₂ : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) (h₁ : X₁.IsHermitian) (h₂ : X₂.IsHermitian) :
+  sInf (ComplexEstimation.pptFixedValues ρ (ComplexEstimation.complexEstimator X₁ X₂)) =
+    ComplexEstimation.realTrace (ρ * ComplexEstimation.secondMoment X₁ X₂) +
+      ComplexEstimation.matrixTraceNorm (ComplexEstimation.sqrtSandwich ρ (ComplexEstimation.commutatorTerm X₁ X₂))
+'ComplexEstimation.ppt_fixed_estimator_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.normalized_schur.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (C B : Matrix n n ℂ) :
+  (Matrix.fromBlocks 1 C C.conjTranspose B).PosSemidef ↔ (B - C.conjTranspose * C).PosSemidef
+'ComplexEstimation.normalized_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.normalized_schur_adjoint.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (C B : Matrix n n ℂ) :
+  (Matrix.fromBlocks 1 C.conjTranspose C B).PosSemidef ↔ (B - C * C.conjTranspose).PosSemidef
+'ComplexEstimation.normalized_schur_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.embedQuantum_fromBlocks.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {m : Type u_2}
+  [Fintype m] [DecidableEq m] (J : Matrix n m ℂ) (A U V D : Matrix m m ℂ) :
+  ComplexEstimation.embedQuantum J (Matrix.fromBlocks A U V D) =
+    Matrix.fromBlocks (J * A * J.conjTranspose) (J * U * J.conjTranspose) (J * V * J.conjTranspose)
+      (J * D * J.conjTranspose)
+'ComplexEstimation.embedQuantum_fromBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.embedQuantum_partialTranspose.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {m : Type u_2}
+  [Fintype m] [DecidableEq m] (J : Matrix n m ℂ) (Y : Matrix (m ⊕ m) (m ⊕ m) ℂ) :
+  ComplexEstimation.partialTranspose (ComplexEstimation.embedQuantum J Y) =
+    ComplexEstimation.embedQuantum J (ComplexEstimation.partialTranspose Y)
+'ComplexEstimation.embedQuantum_partialTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.embedQuantum_ppt.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {m : Type u_2} [Fintype m]
+  [DecidableEq m] (J : Matrix n m ℂ) {Y : Matrix (m ⊕ m) (m ⊕ m) ℂ} (hY : ComplexEstimation.IsPPT Y) :
+  ComplexEstimation.IsPPT (ComplexEstimation.embedQuantum J Y)
+'ComplexEstimation.embedQuantum_ppt' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.embedQuantum_compression.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {m : Type u_2}
+  [Fintype m] [DecidableEq m] (J : Matrix n m ℂ) (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ) :
+  ComplexEstimation.embedQuantum J (ComplexEstimation.embedQuantum J.conjTranspose Y) =
+    ComplexEstimation.auxiliaryLift (J * J.conjTranspose) * Y * ComplexEstimation.auxiliaryLift (J * J.conjTranspose)
+'ComplexEstimation.embedQuantum_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.compressed_moment_normalized.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {m : Type u_2}
+  [Fintype m] [DecidableEq m] (J : Matrix n m ℂ) (hJ : J.conjTranspose * J = 1) (C B : Matrix n n ℂ) :
+  ComplexEstimation.embedQuantum J.conjTranspose (ComplexEstimation.moment C B) =
+    ComplexEstimation.moment (J.conjTranspose * C * J) (J.conjTranspose * B * J)
+'ComplexEstimation.compressed_moment_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.realEstimatorPart.{u_1} {n : Type u_1} (C : Matrix n n ℂ) : Matrix n n ℂ
+'ComplexEstimation.realEstimatorPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.imagEstimatorPart.{u_1} {n : Type u_1} (C : Matrix n n ℂ) : Matrix n n ℂ
+'ComplexEstimation.imagEstimatorPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.realEstimatorPart_hermitian.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (C : Matrix n n ℂ) :
+  (ComplexEstimation.realEstimatorPart C).IsHermitian
+'ComplexEstimation.realEstimatorPart_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.imagEstimatorPart_hermitian.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (C : Matrix n n ℂ) :
+  (ComplexEstimation.imagEstimatorPart C).IsHermitian
+'ComplexEstimation.imagEstimatorPart_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.estimator_parts_reconstruct.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (C : Matrix n n ℂ) :
+  ComplexEstimation.complexEstimator (ComplexEstimation.realEstimatorPart C) (ComplexEstimation.imagEstimatorPart C) = C
+'ComplexEstimation.estimator_parts_reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.hermitian_trace_product_real.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {A B : Matrix n n ℂ}
+  (hA : A.IsHermitian) (hB : B.IsHermitian) : (A * B).trace = ↑(ComplexEstimation.realTrace (A * B))
+'ComplexEstimation.hermitian_trace_product_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.wirtingerMinus.{u_1} {n : Type u_1} (E₁ E₂ : Matrix n n ℂ) : Matrix n n ℂ
+'ComplexEstimation.wirtingerMinus' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.wirtingerPlus.{u_1} {n : Type u_1} (E₁ E₂ : Matrix n n ℂ) : Matrix n n ℂ
+'ComplexEstimation.wirtingerPlus' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.RealAffine.{u_1} {n : Type u_1} [Fintype n] (ρ E₁ E₂ X₁ X₂ : Matrix n n ℂ) : Prop
+'ComplexEstimation.RealAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.real_complex_affine_iff.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  {ρ E₁ E₂ X₁ X₂ : Matrix n n ℂ} (hρ : ρ.IsHermitian) (hE₁ : E₁.IsHermitian) (hE₂ : E₂.IsHermitian)
+  (hX₁ : X₁.IsHermitian) (hX₂ : X₂.IsHermitian) :
+  ComplexEstimation.ComplexAffine ρ (ComplexEstimation.wirtingerMinus E₁ E₂) (ComplexEstimation.wirtingerPlus E₁ E₂)
+      (ComplexEstimation.complexEstimator X₁ X₂) ↔
+    ComplexEstimation.RealAffine ρ E₁ E₂ X₁ X₂
+'ComplexEstimation.real_complex_affine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.auxQuantumIndex.{u_1} {n : Type u_1} : n ⊕ n → Fin 2 × n
+'ComplexEstimation.auxQuantumIndex' depends on axioms: [propext]
+ComplexEstimation.tensorBlock.{u_1} {n : Type u_1} (A : Matrix (Fin 2) (Fin 2) ℂ) (Q : Matrix n n ℂ) :
+  Matrix (n ⊕ n) (n ⊕ n) ℂ
+'ComplexEstimation.tensorBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.tensorBlock_eq_kronecker.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  (A : Matrix (Fin 2) (Fin 2) ℂ) (Q : Matrix n n ℂ) :
+  ComplexEstimation.tensorBlock A Q =
+    (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A Q).submatrix ComplexEstimation.auxQuantumIndex
+      ComplexEstimation.auxQuantumIndex
+'ComplexEstimation.tensorBlock_eq_kronecker' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.kronecker_psd.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {m : Type u_2} [Fintype m]
+  [DecidableEq m] {A : Matrix m m ℂ} {Q : Matrix n n ℂ} (hA : A.PosSemidef) (hQ : Q.PosSemidef) :
+  (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A Q).PosSemidef
+'ComplexEstimation.kronecker_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.tensorBlock_psd.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {A : Matrix (Fin 2) (Fin 2) ℂ}
+  {Q : Matrix n n ℂ} (hA : A.PosSemidef) (hQ : Q.PosSemidef) : (ComplexEstimation.tensorBlock A Q).PosSemidef
+'ComplexEstimation.tensorBlock_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.partialTranspose_tensorBlock.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  (A : Matrix (Fin 2) (Fin 2) ℂ) (Q : Matrix n n ℂ) :
+  ComplexEstimation.partialTranspose (ComplexEstimation.tensorBlock A Q) = ComplexEstimation.tensorBlock A.transpose Q
+'ComplexEstimation.partialTranspose_tensorBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.psd_finite_sum.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {ι : Type u_2} [Fintype ι]
+  (A : ι → Matrix n n ℂ) (hA : ∀ (i : ι), (A i).PosSemidef) : (∑ i, A i).PosSemidef
+'ComplexEstimation.psd_finite_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.partialTranspose_sum.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {ι : Type u_2} [Fintype ι]
+  (A : ι → Matrix (n ⊕ n) (n ⊕ n) ℂ) :
+  ComplexEstimation.partialTranspose (∑ i, A i) = ∑ i, ComplexEstimation.partialTranspose (A i)
+'ComplexEstimation.partialTranspose_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.IsSEP.{u_1} {n : Type u_1} [Fintype n] (Y : Matrix (n ⊕ n) (n ⊕ n) ℂ) : Prop
+'ComplexEstimation.IsSEP' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.sep_implies_ppt.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {Y : Matrix (n ⊕ n) (n ⊕ n) ℂ}
+  (hY : ComplexEstimation.IsSEP Y) : ComplexEstimation.IsPPT Y
+'ComplexEstimation.sep_implies_ppt' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.auxiliaryRow (η : ℂ) : Matrix Unit (Fin 2) ℂ
+'ComplexEstimation.auxiliaryRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.auxiliaryMoment (η : ℂ) : Matrix (Fin 2) (Fin 2) ℂ
+'ComplexEstimation.auxiliaryMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.auxiliaryMoment_psd (η : ℂ) : (ComplexEstimation.auxiliaryMoment η).PosSemidef
+'ComplexEstimation.auxiliaryMoment_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.auxiliaryMoment_tensor.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (η : ℂ) (M : Matrix n n ℂ) :
+  ComplexEstimation.tensorBlock (ComplexEstimation.auxiliaryMoment η) M =
+    Matrix.fromBlocks M (η • M) (star η • M) ((star η * η) • M)
+'ComplexEstimation.auxiliaryMoment_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.sum_fromBlocks.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ}
+  (A U V D : Fin r → Matrix n n ℂ) :
+  ∑ k, Matrix.fromBlocks (A k) (U k) (V k) (D k) = Matrix.fromBlocks (∑ k, A k) (∑ k, U k) (∑ k, V k) (∑ k, D k)
+'ComplexEstimation.sum_fromBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.physicalFirstMoment.{u_1} {n : Type u_1} {r : ℕ} (η : Fin r → ℂ) (M : Fin r → Matrix n n ℂ) :
+  Matrix n n ℂ
+'ComplexEstimation.physicalFirstMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.physicalSecondMoment.{u_1} {n : Type u_1} {r : ℕ} (η : Fin r → ℂ) (M : Fin r → Matrix n n ℂ) :
+  Matrix n n ℂ
+'ComplexEstimation.physicalSecondMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.physical_moment_decomposition.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (η : Fin r → ℂ)
+  (M : Fin r → Matrix n n ℂ) (hM : ∀ (k : Fin r), (M k).PosSemidef) (hnorm : ∑ k, M k = 1) :
+  ComplexEstimation.moment (ComplexEstimation.physicalFirstMoment η M) (ComplexEstimation.physicalSecondMoment η M) =
+    ∑ k, ComplexEstimation.tensorBlock (ComplexEstimation.auxiliaryMoment (η k)) (M k)
+'ComplexEstimation.physical_moment_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.physical_moment_isSEP.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (η : Fin r → ℂ)
+  (M : Fin r → Matrix n n ℂ) (hM : ∀ (k : Fin r), (M k).PosSemidef) (hnorm : ∑ k, M k = 1) :
+  ComplexEstimation.IsSEP
+    (ComplexEstimation.moment (ComplexEstimation.physicalFirstMoment η M) (ComplexEstimation.physicalSecondMoment η M))
+'ComplexEstimation.physical_moment_isSEP' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.reconstructedEstimator (α β : ℂ) : ℂ
+'ComplexEstimation.reconstructedEstimator' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.reconstructedEffect.{u_1} {n : Type u_1} (α : ℂ) (Q : Matrix n n ℂ) : Matrix n n ℂ
+'ComplexEstimation.reconstructedEffect' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.zeroComponentSlack.{u_1} {n : Type u_1} (α β : ℂ) (Q : Matrix n n ℂ) : Matrix n n ℂ
+'ComplexEstimation.zeroComponentSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.reconstruction_first_coefficient (α β : ℂ) :
+  ComplexEstimation.reconstructedEstimator α β * (star α * α) = α * star β
+'ComplexEstimation.reconstruction_first_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.reconstruction_second_coefficient (α β : ℂ) :
+  star (ComplexEstimation.reconstructedEstimator α β) * ComplexEstimation.reconstructedEstimator α β * (star α * α) =
+    if α = 0 then 0 else star β * β
+'ComplexEstimation.reconstruction_second_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.reconstructedEffect_psd.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (α : ℂ) {Q : Matrix n n ℂ}
+  (hQ : Q.PosSemidef) : (ComplexEstimation.reconstructedEffect α Q).PosSemidef
+'ComplexEstimation.reconstructedEffect_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.zeroComponentSlack_psd.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (α β : ℂ) {Q : Matrix n n ℂ}
+  (hQ : Q.PosSemidef) : (ComplexEstimation.zeroComponentSlack α β Q).PosSemidef
+'ComplexEstimation.zeroComponentSlack_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.reconstructed_first_term.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (α β : ℂ)
+  (Q : Matrix n n ℂ) :
+  ComplexEstimation.reconstructedEstimator α β • ComplexEstimation.reconstructedEffect α Q = (α * star β) • Q
+'ComplexEstimation.reconstructed_first_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.reconstructed_second_term.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (α β : ℂ)
+  (Q : Matrix n n ℂ) :
+  (star (ComplexEstimation.reconstructedEstimator α β) * ComplexEstimation.reconstructedEstimator α β) •
+        ComplexEstimation.reconstructedEffect α Q +
+      ComplexEstimation.zeroComponentSlack α β Q =
+    (β * star β) • Q
+'ComplexEstimation.reconstructed_second_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.sep_reconstruction.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ C B : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) (hY : ComplexEstimation.IsSEP (ComplexEstimation.moment C B)) :
+  ∃ r η M Qslack,
+    (∀ (k : Fin r), (M k).PosSemidef) ∧
+      ∑ k, M k = 1 ∧
+        Qslack.PosSemidef ∧
+          ComplexEstimation.physicalFirstMoment η M = C ∧
+            ComplexEstimation.physicalSecondMoment η M = B - Qslack ∧
+              ComplexEstimation.realTrace (ρ * ComplexEstimation.physicalSecondMoment η M) ≤
+                ComplexEstimation.realTrace (ρ * B)
+'ComplexEstimation.sep_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.rankOneAux (α β : ℂ) : Matrix (Fin 2) (Fin 2) ℂ
+'ComplexEstimation.rankOneAux' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.auxiliary_psd_rankOne_decomposition {A : Matrix (Fin 2) (Fin 2) ℂ} (hA : A.PosSemidef) :
+  ∃ α β, A = ∑ j, ComplexEstimation.rankOneAux (α j) (β j)
+'ComplexEstimation.auxiliary_psd_rankOne_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.tensorBlock_sum_left.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {ι : Type u_2} [Fintype ι]
+  (A : ι → Matrix (Fin 2) (Fin 2) ℂ) (Q : Matrix n n ℂ) :
+  ComplexEstimation.tensorBlock (∑ j, A j) Q = ∑ j, ComplexEstimation.tensorBlock (A j) Q
+'ComplexEstimation.tensorBlock_sum_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.sep_rankOne_refinement.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {Y : Matrix (n ⊕ n) (n ⊕ n) ℂ}
+  (hY : ComplexEstimation.IsSEP Y) :
+  ∃ r α β Q,
+    (∀ (k : Fin r), (Q k).PosSemidef) ∧
+      Y = ∑ k, ComplexEstimation.tensorBlock (ComplexEstimation.rankOneAux (α k) (β k)) (Q k)
+'ComplexEstimation.sep_rankOne_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.realTrace.{u_1} {n : Type u_1} [Fintype n] (A : Matrix n n ℂ) : ℝ
+'ComplexEstimation.realTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.hermitianTraceNorm.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {A : Matrix n n ℂ}
+  (hA : A.IsHermitian) : ℝ
+'ComplexEstimation.hermitianTraceNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.spectralAbs.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {A : Matrix n n ℂ} (hA : A.IsHermitian) :
+  Matrix n n ℂ
+'ComplexEstimation.spectralAbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.real_diag_nonneg.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {A : Matrix n n ℂ}
+  (hA : A.PosSemidef) (i : n) : 0 ≤ (A i i).re
+'ComplexEstimation.real_diag_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.spectralAbs_psd.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {A : Matrix n n ℂ}
+  (hA : A.IsHermitian) : (ComplexEstimation.spectralAbs hA).PosSemidef
+'ComplexEstimation.spectralAbs_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.spectralAbs_sub_psd.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {A : Matrix n n ℂ}
+  (hA : A.IsHermitian) : (ComplexEstimation.spectralAbs hA - A).PosSemidef
+'ComplexEstimation.spectralAbs_sub_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.spectralAbs_add_psd.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {A : Matrix n n ℂ}
+  (hA : A.IsHermitian) : (ComplexEstimation.spectralAbs hA + A).PosSemidef
+'ComplexEstimation.spectralAbs_add_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.spectralAbs_trace.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {A : Matrix n n ℂ}
+  (hA : A.IsHermitian) :
+  ComplexEstimation.realTrace (ComplexEstimation.spectralAbs hA) = ComplexEstimation.hermitianTraceNorm hA
+'ComplexEstimation.spectralAbs_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.hermitianTraceNorm_le_trace.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {A T : Matrix n n ℂ}
+  (hA : A.IsHermitian) (hm : (T - A).PosSemidef) (hp : (T + A).PosSemidef) :
+  ComplexEstimation.hermitianTraceNorm hA ≤ ComplexEstimation.realTrace T
+'ComplexEstimation.hermitianTraceNorm_le_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.unweighted_completion_minimum.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {A : Matrix n n ℂ}
+  (hA : A.IsHermitian) :
+  ∃ T,
+    (T - A).PosSemidef ∧
+      (T + A).PosSemidef ∧
+        ComplexEstimation.realTrace T = ComplexEstimation.hermitianTraceNorm hA ∧
+          ∀ (Z : Matrix n n ℂ),
+            (Z - A).PosSemidef → (Z + A).PosSemidef → ComplexEstimation.realTrace T ≤ ComplexEstimation.realTrace Z
+'ComplexEstimation.unweighted_completion_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.sqrtSandwich.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (ρ A : Matrix n n ℂ) : Matrix n n ℂ
+'ComplexEstimation.sqrtSandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.sqrtSandwich_hermitian.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ A : Matrix n n ℂ}
+  (hA : A.IsHermitian) : (ComplexEstimation.sqrtSandwich ρ A).IsHermitian
+'ComplexEstimation.sqrtSandwich_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.sqrtSandwich_psd.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ A : Matrix n n ℂ}
+  (hA : A.PosSemidef) : (ComplexEstimation.sqrtSandwich ρ A).PosSemidef
+'ComplexEstimation.sqrtSandwich_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.trace_sqrtSandwich.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ A : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) :
+  ComplexEstimation.realTrace (ComplexEstimation.sqrtSandwich ρ A) = ComplexEstimation.realTrace (ρ * A)
+'ComplexEstimation.trace_sqrtSandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.realTrace_product_nonneg.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ A : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) (hA : A.PosSemidef) : 0 ≤ ComplexEstimation.realTrace (ρ * A)
+'ComplexEstimation.realTrace_product_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.realTrace_product_mono.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ A B : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) (hBA : (B - A).PosSemidef) :
+  ComplexEstimation.realTrace (ρ * A) ≤ ComplexEstimation.realTrace (ρ * B)
+'ComplexEstimation.realTrace_product_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.weighted_completion_lower_bound.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  {ρ K T : Matrix n n ℂ} (hρ : ρ.PosSemidef) (hK : K.IsHermitian) (hm : (T - K).PosSemidef) (hp : (T + K).PosSemidef) :
+  ComplexEstimation.hermitianTraceNorm ⋯ ≤ ComplexEstimation.realTrace (ρ * T)
+'ComplexEstimation.weighted_completion_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.matrixTraceNorm.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (A : Matrix n n ℂ) : ℝ
+'ComplexEstimation.matrixTraceNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.spectralAbs_mul_self.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {A : Matrix n n ℂ}
+  (hA : A.IsHermitian) : ComplexEstimation.spectralAbs hA * ComplexEstimation.spectralAbs hA = A * A
+'ComplexEstimation.spectralAbs_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.spectralAbs_eq_sqrt.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {A : Matrix n n ℂ}
+  (hA : A.IsHermitian) : ComplexEstimation.spectralAbs hA = CFC.sqrt (A.conjTranspose * A)
+'ComplexEstimation.spectralAbs_eq_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.matrixTraceNorm_eq_eigen_sum.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {A : Matrix n n ℂ}
+  (hA : A.IsHermitian) : ComplexEstimation.matrixTraceNorm A = ComplexEstimation.hermitianTraceNorm hA
+'ComplexEstimation.matrixTraceNorm_eq_eigen_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.matrixTraceNorm_nonneg.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (A : Matrix n n ℂ) :
+  0 ≤ ComplexEstimation.matrixTraceNorm A
+'ComplexEstimation.matrixTraceNorm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.weighted_traceNorm_lower_bound.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ K T : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) (hK : K.IsHermitian) (hm : (T - K).PosSemidef) (hp : (T + K).PosSemidef) :
+  ComplexEstimation.matrixTraceNorm (ComplexEstimation.sqrtSandwich ρ K) ≤ ComplexEstimation.realTrace (ρ * T)
+'ComplexEstimation.weighted_traceNorm_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.fullrank_traceNorm_infimum.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ K : Matrix n n ℂ}
+  (hρ : ρ.PosDef) (hK : K.IsHermitian) :
+  sInf (ComplexEstimation.completionValues ρ K) = ComplexEstimation.matrixTraceNorm (ComplexEstimation.sqrtSandwich ρ K)
+'ComplexEstimation.fullrank_traceNorm_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.regularized_traceNorm_tendsto.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ K : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) :
+  Filter.Tendsto (fun ε => ComplexEstimation.matrixTraceNorm (ComplexEstimation.sqrtSandwich (ρ + ε • 1) K))
+    (nhdsWithin 0 (Set.Ioi 0)) (nhds (ComplexEstimation.matrixTraceNorm (ComplexEstimation.sqrtSandwich ρ K)))
+'ComplexEstimation.regularized_traceNorm_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.completionValues_nonempty.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ K : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) (hK : K.IsHermitian) : (ComplexEstimation.completionValues ρ K).Nonempty
+'ComplexEstimation.completionValues_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.completionValues_bddBelow.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ K : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) (hK : K.IsHermitian) : BddBelow (ComplexEstimation.completionValues ρ K)
+'ComplexEstimation.completionValues_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.traceNorm_completion_infimum.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ K : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) (hK : K.IsHermitian) :
+  sInf (ComplexEstimation.completionValues ρ K) = ComplexEstimation.matrixTraceNorm (ComplexEstimation.sqrtSandwich ρ K)
+'ComplexEstimation.traceNorm_completion_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.matrix_sqrt_tendsto.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {ι : Type u_2}
+  {l : Filter ι} {f : ι → Matrix n n ℂ} {A : Matrix n n ℂ} (hf : Filter.Tendsto f l (nhds A))
+  (hp : ∀ᶠ (x : ι) in l, 0 ≤ f x) (hA : 0 ≤ A) : Filter.Tendsto (fun x => CFC.sqrt (f x)) l (nhds (CFC.sqrt A))
+'ComplexEstimation.matrix_sqrt_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.continuous_realTrace.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] :
+  Continuous ComplexEstimation.realTrace
+'ComplexEstimation.continuous_realTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.matrixTraceNorm_tendsto.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {ι : Type u_2}
+  {l : Filter ι} {f : ι → Matrix n n ℂ} {A : Matrix n n ℂ} (hf : Filter.Tendsto f l (nhds A)) :
+  Filter.Tendsto (fun x => ComplexEstimation.matrixTraceNorm (f x)) l (nhds (ComplexEstimation.matrixTraceNorm A))
+'ComplexEstimation.matrixTraceNorm_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.completionValues.{u_1} {n : Type u_1} [Fintype n] (ρ K : Matrix n n ℂ) : Set ℝ
+'ComplexEstimation.completionValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.fullrank_completion_minimum.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ K : Matrix n n ℂ}
+  (hρ : ρ.PosDef) (hK : K.IsHermitian) :
+  ∃ T,
+    T.PosSemidef ∧
+      (T - K).PosSemidef ∧
+        (T + K).PosSemidef ∧
+          ComplexEstimation.realTrace (ρ * T) = ComplexEstimation.hermitianTraceNorm ⋯ ∧
+            ∀ (Z : Matrix n n ℂ),
+              (Z - K).PosSemidef →
+                (Z + K).PosSemidef → ComplexEstimation.realTrace (ρ * T) ≤ ComplexEstimation.realTrace (ρ * Z)
+'ComplexEstimation.fullrank_completion_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.fullrank_completion_isLeast.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ K : Matrix n n ℂ}
+  (hρ : ρ.PosDef) (hK : K.IsHermitian) :
+  IsLeast (ComplexEstimation.completionValues ρ K) (ComplexEstimation.hermitianTraceNorm ⋯)
+'ComplexEstimation.fullrank_completion_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.fullrank_completion_infimum.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ K : Matrix n n ℂ}
+  (hρ : ρ.PosDef) (hK : K.IsHermitian) :
+  sInf (ComplexEstimation.completionValues ρ K) = ComplexEstimation.hermitianTraceNorm ⋯
+'ComplexEstimation.fullrank_completion_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplexEstimation.regularized_completion_upper_bound.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  {ρ K : Matrix n n ℂ} (hρ : ρ.PosSemidef) (hK : K.IsHermitian) (ε : ℝ) (hε : 0 < ε) :
+  ∃ T,
+    T.PosSemidef ∧
+      (T - K).PosSemidef ∧
+        (T + K).PosSemidef ∧ ComplexEstimation.realTrace (ρ * T) ≤ ComplexEstimation.hermitianTraceNorm ⋯
+'ComplexEstimation.regularized_completion_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

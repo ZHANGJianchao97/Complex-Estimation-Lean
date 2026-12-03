@@ -1,0 +1,120 @@
+{
+  "lean": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "r28_manifest_sha256": "933289a20de8c0459c2bce97237a8426718fa0a33880f81a2b5289f32d461878",
+  "mathlib_revision": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+  "local_sha256": {
+    "Checkpoint.olean": "c7393e613b5df306efb4115332f1e126474c2165c5c0834c21c9ef2805c7e5ce",
+    "ScalarPOVM.olean": "f15e47654131db92f9b978ee7df5b066d0594e6ca271c7c60c4a2d56f2e0fbf1",
+    "TangentSLD.olean": "8fe8024ca0292ae8c963c0271c537211780eb9e3ab69a325077774049b31ceb4",
+    "ScalarResponse.olean": "b57f070dd34348a39c7e794d1581e0db906c468c9530e638230631ad3c6988a0",
+    "R34Checks.olean": "45471648debdc1d59995f7b6032441c09675a3bd4846d180bec0fd1ce5c3c1a1",
+    "ScalarPOVM.lean": "43256705d3e4a55b2285b2b3eb16fe9ca1ef68b203824b10959e5c3ff9106587",
+    "TangentSLD.lean": "194bd4afd6c2bd1283abf9b8ad019bbda65de70526e42dfd611b154a3610a6a5",
+    "ScalarResponse.lean": "98a180d4956cabde33c8af91e25cd8eea5d07794cf78c272998e433f8a66e760",
+    "R34Checks.lean": "c07997d9531c472f0f0a930f608e58e9d43a38ef2b9d4a1783da093475a14b5f",
+    "KernelAudit.lean": "4fae5b63b34e2e7b4a1e5261b61251cfe9b995529af47ff1dd72be7b6e9d4b3d",
+    "verify_r34.py": "2502103ce38d56d34a41d92e533be1224c67fd0da3f1cc03639c53002f8152d7",
+    "lakefile.lean": "43d93eee50c3ff34d425ec250d9d7c1166d045fa9c19de1f43455ad17d7e3195",
+    "lean-toolchain": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434",
+    "pinned-objects.json": "7350998364012ab90422c68446ea396467f79da014885e1305471d71c34be35d"
+  },
+  "axioms": {
+    "CEGeneral.kernel_compression": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEGeneral.tangent_hermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEGeneral.exists_sld": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEGeneral.exists_sld_coordinate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEGeneral.POVM.ofWeak": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEGeneral.POVM.ofWeakOperator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEGeneral.POVM.ofWeakOperator_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEGeneral.POVM.scalar_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEGeneral.POVM.scalar_univ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEGeneral.POVM.scalar_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEGeneral.POVM.law_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEGeneral.POVM.law_univ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEGeneral.score_of_cells": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEGeneral.responseFunctional": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEGeneral.responseFunctional_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEGeneral.response_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEGeneral.response_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEGeneral.POVM.coordinate_score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CEWeighted.finite_common_block_exactness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "main_reachable_project_constants": 44,
+  "kernel_replayed": 52
+}

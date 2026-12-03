@@ -1,0 +1,1461 @@
+{
+  "CEPPTAudit.auxEquiv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPTAudit.transposeFirst": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPTAudit.pt_transport": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPTAudit.psd_transport": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPTAudit.ppt_transport": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPTAudit.productSum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPTAudit.sep_transport": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPTAudit.sep_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPTAudit.sep_dim_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.V": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.phase_on_line": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.phase_in_submodule": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.prescribed_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.Vec3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.Mat3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.col": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.outer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.act": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.inner_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.col_act": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.act_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.adj_move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.trace_outer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.trace_mul_outer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.trace_outer_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.defect_grams": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.Ext": [],
+  "CEPPT.scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.completion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.col_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.col_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.scalar_adj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.column_mul_scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.scalar_gram": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.prescribed_normal_completion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.dependent_defects": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.cartesian_re_hermitian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.cartesian_im_hermitian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.cartesian_reconstruct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.cartesian_parts_commute": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.joint_basis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.normal_eigenbasis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.fin_compression_sep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.normal_compression_sep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.sep_add_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.normalized_defects_sep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.diagKerEquiv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.rank_diag_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.schur_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.psd_rank_le_one_outer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.normalizedBlock": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.normalized_defect_psd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.normalized_ranks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.zero_of_rank_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.both_defects_zero_of_small_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.both_ranks_eq_of_small_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.normalized_ppt_small_rank_sep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.normalized_ppt_rank_four_sep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.quantum_filter_comp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.quantum_filter_inverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.quantum_filter_sep_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.quantum_filter_ppt_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.quantum_filter_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.quantum_filter_pt_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.exists_quantum_whitening": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.ppt_rank_four_sep_of_unit_lead": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.both_ranks_eq_of_unit_lead_small_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.ppt_small_rank_sep_of_unit_lead": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.ppt_face_bound_sep_of_unit_lead": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.traceless_direction_of_dimension": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.frameMap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.frameMap_injective": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.ptLinear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.pt_adjoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.simultaneous_frame_direction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.frame_diagonal_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.thin_positive_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.frame_comp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.frame_adjoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.SpectralPencil": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.spectralPencil_of_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.SpectralPencil.affine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.SpectralPencil.psd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.SpectralPencil.rank_le_diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.SpectralPencil.rank_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.SpectralPencil.rank_lt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.SpectralPencil.both_signs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.pointOnLine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.point_pt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.RankEndpoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.endpoint_of_weights": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.reciprocal_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.spectral_ppt_endpoints": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.raw_ppt_rank_endpoints": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.rankSum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.RankEndpoint.smaller": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.point_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.raw_ppt_convex_split": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.terminalPPT": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.ppt_mem_terminal_hull": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.finite_terminal_decomposition": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.sep_real_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.ppt_sep_of_terminal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.Bip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.sep_dim_one_of_psd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.SingularTerminal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.two_by_two_of_singular_terminal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.two_by_three_of_singular_terminal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.low_dim_of_singular_terminals": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.coord_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.psd_column_at_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.pivot_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.pivotTerm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.pivot_column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.pivot_residual_psd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.row_eq_star_col": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.common_coordinate_pivot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.omitColumn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.omitColumn_projection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.reconstruct_omitted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.sep_of_zero_lead_coordinate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.sep_of_singular_lead": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.two_by_two_ppt_to_sep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.two_by_three_ppt_to_sep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.ppt_iff_sep_two_by_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.ppt_iff_sep_two_by_three": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.low_dim_ppt_to_sep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.blockwise_sep_reassembly": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.ppt_value_is_sep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.common_block_cone_value_sets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.finite_common_block_exactness": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.rectangularLift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.embedQuantum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.embedQuantum_tensorBlock": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.sep_quantum_embedding": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.sep_finite_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.LowDimPPTToSEP": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.blockwise_sep_reassembly_conditional": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.IsProjectionPartition": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.quantumPinch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.auxiliaryLift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.subsystemPinch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.auxiliaryLift_hermitian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.auxiliaryLift_conjugate_fromBlocks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.subsystemPinch_fromBlocks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.subsystemPinch_partialTranspose": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.subsystemPinch_psd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.subsystemPinch_ppt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.quantumPinch_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.quantumPinch_adjoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.subsystemPinch_moment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.quantumPinch_trace_preserved": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.common_block_pinching_preserves_data": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.commute_linear_tangents": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.common_block_pinching_from_real_data": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.complexEstimator": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.secondMoment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.commutatorTerm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.complexEstimator_adjoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.estimator_adjoint_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.estimator_mul_adjoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.secondMoment_hermitian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.commutatorTerm_hermitian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.secondMoment_psd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.isometry_projection_partition": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.conditional_ppt_value_is_sep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.conditional_common_block_cone_value_sets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.finite_common_block_exactness_conditional": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.ComplexAffine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.finitePhysicalValues": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.sepProgramValues": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.physicalSecondMoment_psd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.sep_moment_second_psd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.physical_value_is_sep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.sep_value_has_physical_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.finitePhysicalValues_bddBelow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.sepProgramValues_bddBelow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.finite_tight_sep_infimum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.nagaokaObjective": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.nagaokaProgramValues": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.pptProgramValues": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.fixed_ppt_values_subset_program": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.pptProgramValues_bddBelow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.nagaokaProgramValues_bddBelow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.ppt_value_has_nagaoka_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.nagaoka_value_bounds_ppt_infimum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.identity_weight_nagaoka_ppt_infimum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.partialTranspose": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.moment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.IsPPT": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.partialTranspose_fromBlocks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.partialTranspose_involutive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.partialTranspose_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.partialTranspose_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.moment_partialTranspose": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.moment_hermitian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.normalizedPPT_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.estimatorPPT_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.estimatorPPT_completion_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.pptFixedValues": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.completion_value_to_ppt_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.ppt_fixed_value_lower_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.ppt_fixed_estimator_infimum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.normalized_schur": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.normalized_schur_adjoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.embedQuantum_fromBlocks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.embedQuantum_partialTranspose": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.embedQuantum_ppt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.embedQuantum_compression": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.compressed_moment_normalized": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.realEstimatorPart": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.imagEstimatorPart": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.realEstimatorPart_hermitian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.imagEstimatorPart_hermitian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.estimator_parts_reconstruct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.hermitian_trace_product_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.wirtingerMinus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.wirtingerPlus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.RealAffine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.real_complex_affine_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.auxQuantumIndex": [
+    "propext"
+  ],
+  "ComplexEstimation.tensorBlock": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.tensorBlock_eq_kronecker": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.kronecker_psd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.tensorBlock_psd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.partialTranspose_tensorBlock": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.psd_finite_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.partialTranspose_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.IsSEP": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.sep_implies_ppt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.auxiliaryRow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.auxiliaryMoment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.auxiliaryMoment_psd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.auxiliaryMoment_tensor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.sum_fromBlocks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.physicalFirstMoment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.physicalSecondMoment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.physical_moment_decomposition": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.physical_moment_isSEP": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.reconstructedEstimator": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.reconstructedEffect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.zeroComponentSlack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.reconstruction_first_coefficient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.reconstruction_second_coefficient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.reconstructedEffect_psd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.zeroComponentSlack_psd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.reconstructed_first_term": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.reconstructed_second_term": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.sep_reconstruction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.rankOneAux": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.auxiliary_psd_rankOne_decomposition": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.tensorBlock_sum_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.sep_rankOne_refinement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.realTrace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.hermitianTraceNorm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.spectralAbs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.real_diag_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.spectralAbs_psd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.spectralAbs_sub_psd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.spectralAbs_add_psd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.spectralAbs_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.hermitianTraceNorm_le_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.unweighted_completion_minimum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.sqrtSandwich": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.sqrtSandwich_hermitian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.sqrtSandwich_psd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.trace_sqrtSandwich": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.realTrace_product_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.realTrace_product_mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.weighted_completion_lower_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.matrixTraceNorm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.spectralAbs_mul_self": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.spectralAbs_eq_sqrt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.matrixTraceNorm_eq_eigen_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.matrixTraceNorm_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.weighted_traceNorm_lower_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.fullrank_traceNorm_infimum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.regularized_traceNorm_tendsto": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.completionValues_nonempty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.completionValues_bddBelow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.traceNorm_completion_infimum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.matrix_sqrt_tendsto": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.continuous_realTrace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.matrixTraceNorm_tendsto": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.completionValues": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.fullrank_completion_minimum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.fullrank_completion_isLeast": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.fullrank_completion_infimum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ComplexEstimation.regularized_completion_upper_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.Checkpoint22.zero_pivot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.Checkpoint22.positive_pivot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.Checkpoint22.unscaled_interface": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CEPPT.Checkpoint22.finite_witness": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

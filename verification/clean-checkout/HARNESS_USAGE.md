@@ -1,0 +1,3 @@
+# Corrected signature audit harness
+
+The exact local corrected harness is retained as `TheoremAuditFixed.lean.txt` (an inert text record). Copy it to `TheoremAuditFixed.lean` in the parent directory of a separately extracted test package. From that package root run `lake env lean --root=.. ../TheoremAuditFixed.lean`. This reproduces the corrected signature and axiom output without changing any shipped build file. The five evidence records retain both the initial failed harness and corrected success. Official dependency cache and successful root build are prerequisites. This packaging step did not rerun the harness.

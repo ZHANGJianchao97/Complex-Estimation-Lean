@@ -1,0 +1,101 @@
+CEProjection.range_isometry.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (P : CEGeneral.Op n) (hH : IsHermitian P)
+  (hP : P * P = P) : ∃ J, Jᴴ * J = 1 ∧ J * Jᴴ = P
+'CEProjection.range_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEProjection.partition_isometries.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {κ : Type u_2} [Fintype κ]
+  (P : κ → CEGeneral.Op n) (hH : ∀ (s : κ), IsHermitian (P s)) (hP : ∀ (s : κ), P s * P s = P s)
+  (horth : ∀ (s t : κ), s ≠ t → P s * P t = 0) (hsum : ∑ s, P s = 1) :
+  ∃ J,
+    (∀ (s : κ), (J s)ᴴ * J s = 1) ∧
+      (∀ (s : κ), J s * (J s)ᴴ = P s) ∧ (∀ (s t : κ), s ≠ t → (J s)ᴴ * J t = 0) ∧ ∑ s, J s * (J s)ᴴ = 1
+'CEProjection.partition_isometries' depends on axioms: [propext, Classical.choice, Quot.sound]
+CETheorem.finite_feasible_change_weight.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {ρ : CEGeneral.Op n}
+  {D : Fin 2 → CEGeneral.Op n} (U W : Weight) (hf : (weightedFiniteValues U ρ D).Nonempty) :
+  (weightedFiniteValues W ρ D).Nonempty
+'CETheorem.finite_feasible_change_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+CETheorem.general_feasible_change_weight.{u, v, u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  {state : Label → CEGeneral.Op n} {der : Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivAt state der 0)
+  (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x)) (ht : ∀ᶠ (x : Label) in 𝓝 0, trace (state x) = 1) {U W : Weight}
+  (hU : PosDef U) (hW : PosDef W) (hf : (weightedGeneralValues U ⋯ fun b => der (Pi.single b 1)).Nonempty) :
+  (weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)).Nonempty
+'CETheorem.general_feasible_change_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+CETheorem.theorem_4_1.{u, v, u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {κ : Type u_2} [Fintype κ]
+  (P : κ → CEGeneral.Op n) (hH : ∀ (s : κ), IsHermitian (P s)) (hP : ∀ (s : κ), P s * P s = P s)
+  (horth : ∀ (s t : κ), s ≠ t → P s * P t = 0) (hsum : ∑ s, P s = 1) (hsmall : ∀ (s : κ), rank (P s) ≤ 3)
+  {Θ : Set Label} (hopen : IsOpen Θ) (h0 : 0 ∈ Θ) {state : Label → CEGeneral.Op n} {der : Label →L[ℝ] CEGeneral.Op n}
+  (hd : HasFDerivWithinAt state der Θ 0) (hp : ∀ x ∈ Θ, PosSemidef (state x)) (ht : ∀ x ∈ Θ, trace (state x) = 1)
+  (hcρ : ∀ (s : κ), Commute (P s) (state 0)) (hcD : ∀ (s : κ) (b : Fin 2), Commute (P s) (der (Pi.single b 1)))
+  (hfeas : (weightedGeneralValues 1 ⋯ fun b => der (Pi.single b 1)).Nonempty) (W : Weight) :
+  PosDef W →
+    sInf (weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)) =
+      sInf (weightedNagaokaValues W (state 0) fun b => der (Pi.single b 1))
+'CETheorem.theorem_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.finite_subset_general.{u, u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {state : Label → CEGeneral.Op n}
+  {der : Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivAt state der 0) (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x))
+  (W : Weight) :
+  (weightedFiniteValues W (state 0) fun b => der (Pi.single b 1)) ⊆
+    weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)
+'CEApprox.finite_subset_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.general_subset_closure_finite.{u, u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  {state : Label → CEGeneral.Op n} {der : Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivAt state der 0)
+  (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x)) (ht : ∀ᶠ (x : Label) in 𝓝 0, trace (state x) = 1) {W : Weight}
+  (hW : PosDef W) :
+  (weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)) ⊆
+    closure (weightedFiniteValues W (state 0) fun b => der (Pi.single b 1))
+'CEApprox.general_subset_closure_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.general_finite_infimum.{u, u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {state : Label → CEGeneral.Op n}
+  {der : Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivAt state der 0) (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x))
+  (ht : ∀ᶠ (x : Label) in 𝓝 0, trace (state x) = 1) {W : Weight} (hW : PosDef W) :
+  sInf (weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)) =
+    sInf (weightedFiniteValues W (state 0) fun b => der (Pi.single b 1))
+'CEApprox.general_finite_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.finite_strategy_sequence.{u_1, u_2} {n : Type u_1} [Fintype n] [DecidableEq n] {Ω : Type u_2}
+  [MeasurableSpace Ω] (M : POVM Ω n) {state : Label → CEGeneral.Op n} {der : Label →L[ℝ] CEGeneral.Op n}
+  (hd : HasFDerivAt state der 0) (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x))
+  (ht : ∀ᶠ (x : Label) in 𝓝 0, trace (state x) = 1) {W : Weight} (hW : PosDef W) (f : Ω → Label)
+  (lu : GeneralLU M ⋯ (fun b => der (Pi.single b 1)) W f) :
+  ∃ P g,
+    (∀ (k : ℕ), affine (state 0) (fun b => der (Pi.single b 1)) (coordinateMoment (g k) ((P k).effects M))) ∧
+      Tendsto (fun k => finiteRisk W (state 0) (g k) ((P k).effects M)) atTop
+        (𝓝 (∫ (x : Ω), quadratic W (f x) ∂M.law ⋯))
+'CEApprox.finite_strategy_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEApprox.general_common_block_isometries.{u, u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hsmall : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ) (hiso : ∀ (s : Fin r), (J s)ᴴ * J s = 1)
+  (horth : ∀ (s t : Fin r), s ≠ t → (J s)ᴴ * J t = 0) (hsum : ∑ s, J s * (J s)ᴴ = 1) {state : Label → CEGeneral.Op n}
+  {der : Label →L[ℝ] CEGeneral.Op n} (hd : HasFDerivAt state der 0) (hp : ∀ᶠ (x : Label) in 𝓝 0, PosSemidef (state x))
+  (ht : ∀ᶠ (x : Label) in 𝓝 0, trace (state x) = 1) {W : Weight} (hW : PosDef W)
+  (hcρ : ∀ (s : Fin r), Commute (state 0) (J s * (J s)ᴴ))
+  (hcD : ∀ (b : Fin 2) (s : Fin r), Commute (der (Pi.single b 1)) (J s * (J s)ᴴ))
+  (hfeas : (weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)).Nonempty) :
+  sInf (weightedGeneralValues W ⋯ fun b => der (Pi.single b 1)) =
+    sInf (weightedNagaokaValues W (state 0) fun b => der (Pi.single b 1))
+'CEApprox.general_common_block_isometries' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEGeneral.POVM.coordinate_score.{u_1, u_2} {Ω : Type u_1} [MeasurableSpace Ω] {n : Type u_2} [Fintype n] [DecidableEq n]
+  (M : POVM Ω n) {state : (Fin 2 → ℝ) → CEGeneral.Op n} {der : (Fin 2 → ℝ) →L[ℝ] CEGeneral.Op n}
+  (hd : HasFDerivAt state der 0) (hp : ∀ᶠ (x : Fin 2 → ℝ) in 𝓝 0, PosSemidef (state x)) (b : Fin 2) :
+  have ρ := state 0;
+  have D := der (Pi.single b 1);
+  have μ := M.law ⋯;
+  have σ := M.scalar D;
+  ∃ L,
+    IsHermitian L ∧
+      2 • D = L * ρ + ρ * L ∧
+        MeasureTheory.VectorMeasure.AbsolutelyContinuous σ μ.toENNRealVectorMeasure ∧
+          MeasureTheory.MemLp (σ.rnDeriv μ) 2 μ ∧
+            μ.withDensityᵥ (σ.rnDeriv μ) = σ ∧ ∫ (x : Ω), σ.rnDeriv μ x ^ 2 ∂μ ≤ realTrace (ρ * L ^ 2)
+'CEGeneral.POVM.coordinate_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEWeighted.finite_common_block_exactness.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hd : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ) (hiso : ∀ (s : Fin r), (J s)ᴴ * J s = 1)
+  (horth : ∀ (s t : Fin r), s ≠ t → (J s)ᴴ * J t = 0) (hsum : ∑ s, J s * (J s)ᴴ = 1) {ρ : CEWeighted.Op n}
+  (D : Fin 2 → CEWeighted.Op n) (W : Weight) (hρ : PosSemidef ρ) (hD : ∀ (j : Fin 2), IsHermitian (D j)) (hW : PosDef W)
+  (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s)ᴴ)) (hcD : ∀ (j : Fin 2) (s : Fin r), Commute (D j) (J s * (J s)ᴴ))
+  (hfeas : (weightedFiniteValues W ρ D).Nonempty) :
+  sInf (weightedFiniteValues W ρ D) = sInf (weightedNagaokaValues W ρ D)
+'CEWeighted.finite_common_block_exactness' depends on axioms: [propext, Classical.choice, Quot.sound]
+CEPPT.finite_common_block_exactness.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {r : ℕ} (d : Fin r → ℕ)
+  (hd : ∀ (s : Fin r), d s ≤ 3) (J : (s : Fin r) → Matrix n (Fin (d s)) ℂ) (hiso : ∀ (s : Fin r), (J s)ᴴ * J s = 1)
+  (horth : ∀ (s t : Fin r), s ≠ t → (J s)ᴴ * J t = 0) (hsum : ∑ s, J s * (J s)ᴴ = 1) {ρ E₁ E₂ : Matrix n n ℂ}
+  (hρ : ρ.PosSemidef) (hE₁ : E₁.IsHermitian) (hE₂ : E₂.IsHermitian) (hcρ : ∀ (s : Fin r), Commute ρ (J s * (J s)ᴴ))
+  (hc₁ : ∀ (s : Fin r), Commute E₁ (J s * (J s)ᴴ)) (hc₂ : ∀ (s : Fin r), Commute E₂ (J s * (J s)ᴴ))
+  (hfeas : (finitePhysicalValues ρ (wirtingerMinus E₁ E₂) (wirtingerPlus E₁ E₂)).Nonempty) :
+  sInf (finitePhysicalValues ρ (wirtingerMinus E₁ E₂) (wirtingerPlus E₁ E₂)) = sInf (nagaokaProgramValues ρ E₁ E₂)
+'CEPPT.finite_common_block_exactness' depends on axioms: [propext, Classical.choice, Quot.sound]
